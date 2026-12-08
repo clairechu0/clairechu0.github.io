@@ -5,349 +5,241 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-07T14:38:07Z",
+        "updated": "2026-12-08T03:55:33Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "652671",
+        "opensearch:totalResults": "653113",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.07985v1",
-                "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-                "updated": "2026-12-04T18:59:58Z",
+                "id": "http://arxiv.org/abs/2612.09237v1",
+                "title": "Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter",
+                "updated": "2026-12-05T23:15:53Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.07985v1",
+                        "@href": "https://arxiv.org/abs/2612.09237v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.07985v1",
+                        "@href": "https://arxiv.org/pdf/2612.09237v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-04T18:59:58Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Dingxi Zhang"
-                    },
-                    {
-                        "name": "Alexey Gavryushin"
-                    },
-                    {
-                        "name": "Bernt Schiele"
-                    },
-                    {
-                        "name": "Marc Pollefeys"
-                    },
-                    {
-                        "name": "Haofei Xu"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.07984v1",
-                "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-                "updated": "2026-12-04T18:59:56Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.07984v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.07984v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
-                "category": [
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-04T18:59:56Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "author": [
-                    {
-                        "name": "George Stoica"
-                    },
-                    {
-                        "name": "Yashas Samaga"
-                    },
-                    {
-                        "name": "Ali Farhadi"
-                    },
-                    {
-                        "name": "Ranjay Krishna"
-                    },
-                    {
-                        "name": "Judy Hoffman"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.07983v1",
-                "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-                "updated": "2026-12-04T18:59:52Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.07983v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.07983v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.GR",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-04T18:59:52Z",
-                "arxiv:comment": "Project page: https://stevejaehyeok.github.io/ReGIC_page/",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Jaehyeok Kim"
-                    },
-                    {
-                        "name": "Dan Xu"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.07980v1",
-                "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-                "updated": "2026-12-04T18:59:39Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.07980v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.07980v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+                "summary": "Micro aerial vehicles (MAVs) are well suited to indoor inspection because they are small and agile. In GPS- denied indoor spaces, size, weight, and power limits make a single forward RGB camera an appealing sensor. This paper presents a layered navigation system that flies a small quadrotor to a commanded position through unknown clutter using only a monocular camera. Obstacle geometry and position are not given. Each image is turned into metric depth with a learned estimator inherited from Depth Anything V2, then reduced to five range readings. A learned policy proposes a velocity; a short memory, a motion-primitive scorer, and a control-barrier filter then keep the vehicle off obstacles. In simulation, the stack reaches the goal in 72.0% of cluttered flights, versus 28.3% for a policy trained on raw RGB images and 61.0% for a keep-out filter that treats camera ranges as exact (collision-free arrivals: 64.7% versus 17.0% and 52.7%).",
                 "category": [
                     {
                         "@term": "cs.RO",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cs.AI",
+                        "@term": "cs.CV",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "eess.SY",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-04T18:59:39Z",
+                "published": "2026-12-05T23:15:53Z",
+                "arxiv:comment": "6 page, 7 figures",
                 "arxiv:primary_category": {
                     "@term": "cs.RO"
                 },
                 "author": [
                     {
-                        "name": "Jaden Park"
+                        "name": "Yasin Hasanpoor"
                     },
                     {
-                        "name": "Yiqun Mei"
-                    },
-                    {
-                        "name": "Yong Jae Lee"
-                    },
-                    {
-                        "name": "Shraman Pramanick"
+                        "name": "Hamidreza Jafarnejadsani"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.07979v1",
-                "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
-                "updated": "2026-12-04T18:59:38Z",
+                "id": "http://arxiv.org/abs/2612.09235v1",
+                "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+                "updated": "2026-12-05T23:14:17Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.07979v1",
+                        "@href": "https://arxiv.org/abs/2612.09235v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.07979v1",
+                        "@href": "https://arxiv.org/pdf/2612.09235v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
-                "category": [
-                    {
-                        "@term": "cond-mat.mtrl-sci",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "physics.chem-ph",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-04T18:59:38Z",
-                "arxiv:comment": "20 pages main manuscript, 7 figures",
-                "arxiv:primary_category": {
-                    "@term": "cond-mat.mtrl-sci"
-                },
-                "author": [
-                    {
-                        "name": "Roopshree Banchode"
-                    },
-                    {
-                        "name": "Swayam Mohta"
-                    },
-                    {
-                        "name": "Raghunathan Ramakrishnan"
-                    },
-                    {
-                        "name": "Shampa Raghunathan"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.07965v1",
-                "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
-                "updated": "2026-12-04T18:55:48Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.07965v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.07965v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
+                "summary": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and implementation cost. This paper introduces DHiDRL, a distributed hierarchical MADRL framework for safe and communication-efficient region consensus, in which each agent independently implements a two-level decision-making architecture using only local observations. The upper-level policy selects sparse, time-varying communication links subject to a windowed algebraic-connectivity constraint, while the lower-level policy controls agent motion subject to a collision-avoidance constraint. We further prove that satisfaction of each agent's local connectivity condition implies the corresponding global connectivity bound. Robotarium and quadrotor experiments show that DHiDRL cuts total communication per successful consensus task by 22-37% relative to full communication, while maintaining and restoring windowed connectivity and lowering the safety-violation rate for larger teams.",
                 "category": {
-                    "@term": "cond-mat.str-el",
+                    "@term": "cs.LG",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-04T18:55:48Z",
+                "published": "2026-12-05T23:14:17Z",
+                "arxiv:comment": "15 pages, 1 figure, 14 tables",
                 "arxiv:primary_category": {
-                    "@term": "cond-mat.str-el"
+                    "@term": "cs.LG"
                 },
                 "author": [
                     {
-                        "name": "Myron Theocharakis"
+                        "name": "Muhammad Ibrahim"
                     },
                     {
-                        "name": "Hannah Lange"
+                        "name": "Atefeh Termehchi"
                     },
                     {
-                        "name": "Tizian Blatz"
-                    },
-                    {
-                        "name": "Annabelle Bohrdt"
+                        "name": "Ekram Hossain"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.07954v1",
-                "title": "Transverse momentum dependent distributions: phenomenology",
-                "updated": "2026-12-04T18:47:18Z",
+                "id": "http://arxiv.org/abs/2612.09233v1",
+                "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+                "updated": "2026-12-05T23:12:39Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.07954v1",
+                        "@href": "https://arxiv.org/abs/2612.09233v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.07954v1",
+                        "@href": "https://arxiv.org/pdf/2612.09233v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "This chapter reviews the present status of the phenomenology of transverse momentum dependent parton distribution and fragmentation functions (TMD PDFs and FFs), emphasizing their role in uncovering the three-dimensional momentum structure of hadrons in Quantum Chromodynamics (QCD). We discuss the theoretical foundations of TMD factorization and evolution, and summarize phenomenological extractions from Semi-Inclusive Deep Inelastic Scattering (SIDIS), Drell-Yan, electroweak boson production, electron-positron annihilation, and proton-proton collisions. Particular attention is devoted to spin and azimuthal asymmetries, including the Sivers, Collins, Boer-Mulders, worm-gear, and pretzelosity effects, as well as the emerging phenomenology of gluon and nuclear TMDs. We also review recent advances in high-precision global QCD analyses, the interplay between perturbative and nonperturbative dynamics, and the growing role of lattice QCD, machine learning, existing and future experimental facilities. Together, these developments establish TMD phenomenology as a central framework for understanding the emergent multidimensional structure of hadronic matter.",
+                "summary": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery. We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation. We then construct a contemporary multi-platform corpus containing 108,579 raw social-media posts from X/Twitter, Mastodon, and Bluesky (30,000/34,683/43,896), organized around five named 2026 extreme events and a general-discourse pool, together with an independent 8,957-document web/news retrieval corpus. After cleaning, deduplication, and temporal alignment, 62,592 contemporary posts are integrated with the static corpus, yielding a 252,413-record extended corpus. The static-only model drops to 0.214 mean macro-F1 on contemporary 2026 data and exhibits majority-class prediction collapse, including negative Cohen's kappa on two tasks. Incorporating the contemporary multi-platform data raises mean macro-F1 on the 2026 evaluation subset to 0.724 while preserving performance on the original static benchmarks (0.779 vs. 0.783). These results show that robust extreme-event discourse analysis is not only a modeling problem but also a data-centric Big Data problem involving multi-source acquisition, heterogeneous schema integration, evolving distributions, and annotation veracity.",
                 "category": [
                     {
-                        "@term": "hep-ph",
+                        "@term": "cs.CL",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
-                    {
-                        "@term": "hep-ex",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "nucl-th",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-04T18:47:18Z",
-                "arxiv:comment": "29 pages, 11 figures, chapter prepared for Encyclopedia of Nuclear Physics to be published by Elsevier",
-                "arxiv:primary_category": {
-                    "@term": "hep-ph"
-                },
-                "author": {
-                    "name": "Alexei Prokudin"
-                }
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.07950v1",
-                "title": "Manifold-Weighted Neural Networks",
-                "updated": "2026-12-04T18:44:29Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.07950v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.07950v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified sense, namely, if one desires closed-form expressions for Riemannian optimization. Our manifolds are embedded as smooth submanifolds of $\\mathbb{R}^{d \\times k}$, and equipped with a Lie group action that leads to closed-form expressions in terms of standard matrix functions and matrix decompositions. We emphasize that only such matrix submanifolds, but not matrix quotient manifolds, may serve as weight space for a neural network. Our centerpiece is a universal approximation theorem: For any manifold $\\mathcal{M}$ in our catalog, real-valued $\\mathcal{M}$-weighted ReLU networks with residual connections are $L^p(K)$-universal for every compact $K$ and every $p\\in [1,\\infty)$. To prove this, we introduce two sufficient conditions corresponding to distinct approximation constructions; universality follows from verifying one or the other for each $\\mathcal{M}$ in our catalog. We also show that residual connections are generally indispensable for universality, i.e., manifold-weighted ResNets are generally universal, but manifold-weighted MLPs are generally not.",
-                "category": [
                     {
                         "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-05T23:12:39Z",
+                "arxiv:comment": "6 figures, 12 tables",
+                "arxiv:primary_category": {
+                    "@term": "cs.CL"
+                },
+                "author": [
+                    {
+                        "name": "Pouya Shaeri"
+                    },
+                    {
+                        "name": "Yasaman Mohammadpour"
+                    },
+                    {
+                        "name": "Ariane Middel"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.09231v1",
+                "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+                "updated": "2026-12-05T22:58:43Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.09231v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.09231v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS, that convert them into discrete tokens, which enables multimodal masked modeling for joint training. Out of the box, OmniDiMM can directly perform standard tasks such as novel-view image synthesis and 3D generation from images, where it matches or outperforms existing specialized methods. As an any-to-any model, it can also convert between different 3D representations, such as NeRF weights and UDFs, and generate various 3D modalities from 2D inputs, including DINOv2 features and surface normals. Joint training across 3D modalities also leads to improved transfer performance on downstream tasks such as grasping, classification, and object pose prediction. We scale to 1T tokens across 1M objects and a 1B-parameter model. Pretrained models, training code, and the multimodal dataset are available on the project page at https://omnidimm.epfl.ch/",
+                "category": [
+                    {
+                        "@term": "cs.CV",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-05T22:58:43Z",
+                "arxiv:comment": "NeurIPS 2026. Project page: https://omnidimm.epfl.ch/",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "author": [
+                    {
+                        "name": "Jason Toskov"
+                    },
+                    {
+                        "name": "Oriol Barbany"
+                    },
+                    {
+                        "name": "Rishubh Singh"
+                    },
+                    {
+                        "name": "Jinya Sakurai"
+                    },
+                    {
+                        "name": "Efe Tarhan"
+                    },
+                    {
+                        "name": "O\u011fuzhan Fatih Kar"
+                    },
+                    {
+                        "name": "Roman Bachmann"
+                    },
+                    {
+                        "name": "Amir Zadeh"
+                    },
+                    {
+                        "name": "Jesse Allardice"
+                    },
+                    {
+                        "name": "Chuan Li"
+                    },
+                    {
+                        "name": "Carme Torras"
+                    },
+                    {
+                        "name": "Afshin Dehghan"
+                    },
+                    {
+                        "name": "Amir Zamir"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.09229v1",
+                "title": "A shape overlap rule that predicts fly wiring also lets networks learn",
+                "updated": "2026-12-05T22:54:00Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.09229v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.09229v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Neurons form synapses only where their branches meet (Peters' rule), but contact does not guarantee connection. How little of a neuron's shape suffices to predict its partners, and whether shape alone could hold what a circuit learns, is unknown. Here we show that nine numbers per neuron (the position, extent and orientation of one Gaussian) predict much of fly wiring, and that the same overlap rule wires model circuits that learn. With no fitted parameters or connectivity data, Gaussian overlap separates connected from unconnected pairs in larval and adult Drosophila (area under the curve 0.925 and 0.932; distance alone, 0.904 and 0.889). In the adult, orientation adds information beyond distance (+0.04 among nearby pairs; +0.03 in a preregistered test in a second fly) and indicates which cell types connect at each place. Mouse visual cortex differs: shape adds little, even at finer resolution. The fly rule, one coefficient per sender times overlap, defines a recurrent network with no weight matrix in which Dale's principle follows from the rule and exact gradients come from replaying errors through the forward wiring. Such networks learn memory and image-recognition tasks. These results suggest that one geometric rule could link how a nervous system is wired to how it learns.",
+                "category": [
+                    {
+                        "@term": "q-bio.NC",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
@@ -355,118 +247,208 @@
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-04T18:44:29Z",
-                "arxiv:comment": "54 pages, 6 figures. Accepted at NeurIPS 2026. Code: https://github.com/7pocheR/manifold_weighted_neural_networks",
+                "published": "2026-12-05T22:54:00Z",
+                "arxiv:primary_category": {
+                    "@term": "q-bio.NC"
+                },
+                "author": {
+                    "name": "Haruki Fukuda"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.09228v1",
+                "title": "Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia",
+                "updated": "2026-12-05T22:51:20Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.09228v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.09228v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Chinese car brands are gaining share in European markets, and buyers ask AI assistants which car to choose. We asked Gemini 4 Hydrogen how Chinese newcomers and established brands fare in its recommendations for buyers in Poland and Estonia, and what moves those recommendations: the brand name, the source of the evidence or the facts in it. We collected 796 answers to 48 buyer questions in Polish, Estonian and English, with search on and off. For Polish questions about Poland, Chinese brands made up 13.5% of the Chinese and established brands named per answer, averaged over questions, without search, close to their 13.4% share of new-car registrations to October 2026, and 23.0% with search. Across all questions the Chinese share was 10.8% without search and 16.3% with it, a rise of 5.5 percentage points (95% interval 2.9 to 8.4) that held with any one make left out. For Estonia it was 7.1% and 9.0%, 1.9 and 2.4 times the 3.7% registration share. Question language had no measurable effect. Two model adjudicators put the brand matcher's precision at 99.7% to 100% and its recall at 99.5%. In 1,152 prompts that gave the evidence directly, a better value of one fact raised the target car's choice rate by 94 to 100 percentage points over a worse value, and a Chinese car priced 10% below an otherwise identical established car was chosen every time. With identical facts, real names and a stated Chinese origin had small or no effects, while the model chose the first-listed car in 378 of 384 answers. A car attributed to a known national media outlet beat cars attributed to an anonymous blog in all 192 source prompts, in any position. The data come from one model, two markets and one 69-minute collection run. For this model, most of the Chinese brands' visibility was present without search, search added about 5.5 points, and when the evidence was controlled, its facts decided the choice.",
+                "category": {
+                    "@term": "cs.IR",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-05T22:51:20Z",
+                "arxiv:comment": "15 pages, 5 tables, 2 figures. Supporting data: https://doi.org/10.5281/zenodo.24817524",
+                "arxiv:primary_category": {
+                    "@term": "cs.IR"
+                },
+                "author": {
+                    "name": "Dmitrij \u017batuchin"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.09227v1",
+                "title": "FieldMedic: On-box LLM Doctor for Linux Machines",
+                "updated": "2026-12-05T22:50:46Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.09227v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.09227v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Repairing machines in large fleets remains a challenge as hardware and software fail in various ways. Modern automated repair still relies largely on hand-written rules managed by central systems, requiring a new rule for each type of failure. Language-model agents attempt to address this challenge by diagnosing and repairing Linux machines directly, but often make confident mistakes and hallucinate. Moreover, they may take risky actions when given powerful tools, such as killing a process doing important work within the container. We designed FieldMedic, a machine programming system that runs on the machine it repairs. A fast model investigates with read-only tools and proposes commands to resolve the failure. A safety layer that shares no code with the agent examines each command and uses a deterministic risk assessor to rate it based on the machine's state. Low-risk commands run directly; medium-risk commands run only when a stronger model independently reviews the evidence and proposes the same command; high-risk commands are escalated to human engineers. On a benchmark of 37 incidents with 763 labeled decisions, the risk routing strategy made the fewest harmful decisions. With rules that rate a kill as low-risk only when there is evidence that the process is stuck, FieldMedic made no harmful decisions in 91\\% of runs on unseen incidents and successfully resolved 82\\% of them. Our comparisons of various strategies reveal that model confidence is a poor indicator of safety because it cannot distinguish harmful decisions from correct ones. Similarly, a second model reviewing the first model's proposals failed to catch any harmful ones. Safe repair must therefore rely on verifiable evidence from the machine itself.",
+                "category": {
+                    "@term": "cs.SE",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-05T22:50:46Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.SE"
+                },
+                "author": [
+                    {
+                        "name": "Angela Hu"
+                    },
+                    {
+                        "name": "Shengyuan Lu"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.09222v1",
+                "title": "An EHR foundation model for clinical decision-making in intensive care",
+                "updated": "2026-12-05T22:37:43Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.09222v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.09222v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinical events and rapidly evolving patient conditions in intensive care. Here we present DeepEHR, a longitudinal intensive care foundation model pretrained through self-supervised learning on HarmoICU. This harmonised dataset comprises 420,830 intensive care stays and more than 348 million clinical events from eight publicly available databases. DeepEHR employs a dual-branch architecture that groups clinical events by event type and time window, respectively. The event-type branch captures individual event-type trajectories and relationships across event types, while the time-window branch characterises short-term clinical states and their longitudinal evolution. DeepEHR achieves the strongest overall performance across 47 clinical tasks spanning clinical outcome prediction, disease phenotyping and clinical intervention prediction. These findings establish DeepEHR as a foundation model for intensive care with broad potential for clinical decision support.",
+                "category": [
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-05T22:37:43Z",
+                "arxiv:comment": "26 pages, 7 main figures, 4 supplementary figures, 2 supplementary tables",
                 "arxiv:primary_category": {
                     "@term": "cs.LG"
                 },
                 "author": [
                     {
-                        "name": "Junyu Ren"
+                        "name": "Xiao Yang"
                     },
                     {
-                        "name": "Lek-Heng Lim"
+                        "name": "Xuejiao Zhao"
+                    },
+                    {
+                        "name": "Zhiqi Shen"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.07946v1",
-                "title": "Invariant subspaces for operators with compact imaginary part",
-                "updated": "2026-12-04T18:42:24Z",
+                "id": "http://arxiv.org/abs/2612.09221v1",
+                "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+                "updated": "2026-12-05T22:34:58Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.07946v1",
+                        "@href": "https://arxiv.org/abs/2612.09221v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.07946v1",
+                        "@href": "https://arxiv.org/pdf/2612.09221v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "In this work we study the existence of non-trivial closed invariant subspaces for bounded linear operators with positive compact imaginary part in complex, infinite-dimensional separable Hilbert spaces encompassing, as particular instances, previous results of Foia\u015f, Hamid, Onica, and Pearcy \\cite{hamidonica}. Our approach builds on the Aronszajn and Smith invariant subspace procedure for quasitriangular operators while exploiting properties of hyponormal operators that naturally arise in the proof. Given a bounded linear operator $T$, we consider the class $$ \\mathcal{S}_T=\\{Q\\in\\mathcal{L}(\\mathcal{H}):(I-Q)TQ\\text{ is self-adjoint}\\}, $$ introduced in this framework by the authors in \\cite{clemgallard} and prove that $T$ admits a non-trivial closed invariant subspace whenever there exists a positive contraction $Q\\in\\mathcal{S}_T$ such that either the spectrum of $Q$ has zero density or $Q$ is a trace-class perturbation of a diagonal operator, analyzing, further, those $Q$'s with disconnected spectrum. As an application, we address a question posed by Foia\u015f, Hamid, Onica and Pearcy \\cite{hamidonica} when the real part of $T$ is diagonalizable, showing that, the existence of non-trivial closed invariant subspaces is characterized by the existence of a positive contraction satisfying a simple operator inequality, which, by means of Douglas theorem, singles out a factorization relation.",
-                "category": {
-                    "@term": "math.FA",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-04T18:42:24Z",
-                "arxiv:comment": "This work is part of the PhD thesis of N. Clemente. It was submitted in August 2026 and is still under review. We are making it publicly available, in part because AI tools make it easier for unpublished results to be reproduced or reused without attribution. This preprint sets the priority and authorship of our results. No generative AI tools were used in the research, analysis or writing",
-                "arxiv:primary_category": {
-                    "@term": "math.FA"
-                },
-                "author": [
-                    {
-                        "name": "Norberto Clemente"
-                    },
-                    {
-                        "name": "Eva A. Gallardo-Guti\u00e9rrez"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.07945v1",
-                "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
-                "updated": "2026-12-04T18:41:29Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.07945v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.07945v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in [0,1]. To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels' color contributions, providing layer-like control without changing geometry. We adapt HKTex's optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.",
+                "summary": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runtime speedups, and their budgeting policies may overlook substantial differences in attention characteristics across model components. We present TASC, a speedup-guided adaptive attention budgeting framework that translates user-specified speedup targets into attention computation budgets using a calibrated runtime model and dynamically adjusts sparsity through online calibration. TASC further exploits variations in attention concentration to distribute computation across groups of similar query tokens, allocating larger budgets to those with more concentrated attention distributions. Evaluations across Wan2.1, Wan2.2, and HunyuanVideo on text-to-video and image-to-video generation demonstrate that TASC consistently improves generation fidelity over existing sparse attention methods while requiring fewer exact attention computations, achieving up to 74.4$\\times$ attention computation reduction. Across multiple models and resolutions, TASC achieves a mean absolute deviation of only 1.48% from requested speedups and delivers up to 41$\\times$ per-iteration speedup over dense attention for 4K video generation. The code will be released upon acceptance.",
                 "category": [
                     {
                         "@term": "cs.CV",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cs.GR",
+                        "@term": "cs.LG",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-04T18:41:29Z",
-                "arxiv:comment": "Our code is publicly available at https://github.com/lhyfst/CutTex",
+                "published": "2026-12-05T22:34:58Z",
                 "arxiv:primary_category": {
                     "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Heyuan Li"
+                        "name": "Hossein Entezari Zarch"
                     },
                     {
-                        "name": "Xiaoning Huang"
+                        "name": "Lingyi Liu"
                     },
                     {
-                        "name": "Shujian Yu"
+                        "name": "Binh Tang"
                     },
                     {
-                        "name": "Fan Yang"
+                        "name": "Baolin Li"
                     },
                     {
-                        "name": "Xiao Cao"
+                        "name": "Shaojing Li"
                     },
                     {
-                        "name": "Haolin Liu"
-                    },
-                    {
-                        "name": "Chunchao Guo"
-                    },
-                    {
-                        "name": "Yuda Qiu"
-                    },
-                    {
-                        "name": "Xiaoguang Han"
+                        "name": "Murali Annavaram"
                     }
                 ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.09213v1",
+                "title": "Monopoly Pricing when Consumers Use a Misspecified Model",
+                "updated": "2026-12-05T22:12:55Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.09213v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.09213v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Consumers often evaluate product quality using a misspecified utility model and learn from market feedback. I study a monopolist's screening problem in which consumers' beliefs are determined by a Berk-Nash fit under vanishing experimentation, while the monopolist chooses prices based on the worst equilibrium payoff. Misspecification can make pooling on the low-quality product optimal and raise profit above the correctly specified benchmark. The examples show how the perceived incentive-compatible markup and the dispersion of perceived utility across equilibrium purchases shape profit.",
+                "category": {
+                    "@term": "econ.TH",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-05T22:12:55Z",
+                "arxiv:comment": "53 pages, 3 figures",
+                "arxiv:primary_category": {
+                    "@term": "econ.TH"
+                },
+                "author": {
+                    "name": "Parco Wong"
+                }
             }
         ]
     }
