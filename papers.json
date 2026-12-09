@@ -5,469 +5,286 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-09T01:34:44Z",
+        "updated": "2026-12-09T14:03:02Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "653887",
+        "opensearch:totalResults": "654505",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.11716v1",
-                "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-                "updated": "2026-12-07T18:59:56Z",
+                "id": "http://arxiv.org/abs/2612.13700v1",
+                "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+                "updated": "2026-12-08T18:59:55Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.11716v1",
+                        "@href": "https://arxiv.org/abs/2612.13700v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.11716v1",
+                        "@href": "https://arxiv.org/pdf/2612.13700v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-07T18:59:56Z",
-                "arxiv:comment": "Project page: https://anantarb.github.io/evatalk",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Ananta R. Bhattarai"
-                    },
-                    {
-                        "name": "Helge Rhodin"
-                    },
-                    {
-                        "name": "Vladislav Golyanik"
-                    },
-                    {
-                        "name": "Kaede Shiohara"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.11712v1",
-                "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
-                "updated": "2026-12-07T18:59:32Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.11712v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.11712v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+                "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
                 "category": {
                     "@term": "cs.CV",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-07T18:59:32Z",
-                "arxiv:comment": "Project page: https://dyfcalid.github.io/code-any-shape/",
+                "published": "2026-12-08T18:59:55Z",
+                "arxiv:comment": "Oline Demo: https://wearact-streaming-demo.alibaba-inc.com Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
                 "arxiv:primary_category": {
                     "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Zehan Zheng"
+                        "name": "Mengting Chen"
                     },
                     {
-                        "name": "Wei Cao"
+                        "name": "Zuan Gao"
                     },
                     {
-                        "name": "Chenlong Wang"
+                        "name": "Taihang Hu"
                     },
                     {
-                        "name": "Xingrui Wang"
+                        "name": "Yefeng Shen"
                     },
                     {
-                        "name": "Esther Xu Fei"
+                        "name": "Xingjian Wang"
                     },
                     {
-                        "name": "Jianwen Xie"
+                        "name": "Zhao Wang"
                     },
                     {
-                        "name": "Yaoyao Liu"
+                        "name": "Zhengtao Wu"
                     },
                     {
-                        "name": "Jieneng Chen"
+                        "name": "Hao Yan"
                     },
                     {
-                        "name": "Alan Yuille"
+                        "name": "Ge Wu"
+                    },
+                    {
+                        "name": "Hao Sun"
+                    },
+                    {
+                        "name": "Tao Liu"
+                    },
+                    {
+                        "name": "Yaqi Cai"
+                    },
+                    {
+                        "name": "Wei Li"
+                    },
+                    {
+                        "name": "Bo Zheng"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.11711v1",
-                "title": "Action Decision Models for Computer Use",
-                "updated": "2026-12-07T18:59:22Z",
+                "id": "http://arxiv.org/abs/2612.13697v1",
+                "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+                "updated": "2026-12-08T18:59:35Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.11711v1",
+                        "@href": "https://arxiv.org/abs/2612.13697v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.11711v1",
+                        "@href": "https://arxiv.org/pdf/2612.13697v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\\%$ through offline preference training and by up to $8\\%$ over outcome-only baselines in online RL on Online-Mind2Web.",
+                "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. The same camera interface supports RGB-only inference through learned queries, allowing scene reconstruction and spatial reasoning directly from images. Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone. GeoCompass achieves the highest RE-VSI average among the evaluated models below 7B and the highest MindCube score among the compared methods. Our code, checkpoints, and data will be publicly available soon.",
+                "category": {
+                    "@term": "cs.CV",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-08T18:59:35Z",
+                "arxiv:comment": "15 pages, 4 figures, 6 tables",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "author": [
+                    {
+                        "name": "Yunshan Li"
+                    },
+                    {
+                        "name": "Runyi Yang"
+                    },
+                    {
+                        "name": "Qiaoyu Zhu"
+                    },
+                    {
+                        "name": "Zihao Yan"
+                    },
+                    {
+                        "name": "Zhongang Qi"
+                    },
+                    {
+                        "name": "Kanzhi Wu"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.13694v1",
+                "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+                "updated": "2026-12-08T18:59:23Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.13694v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.13694v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits. Using classical networking alone, this latency may be reached for moderate $m$ via Eker\u00e5's multi-run tradeoffs, but this requires a large fleet in which each machine independently executes the pre-key phase, and the lattice-based post-processing limits the scaling in $m$ for fixed $w$. For arbitrary $m$, the fleet size can be reduced by using a quantum network to entangle ${\\sim}\\,m/w$ machines prior to priming. Once this initial entanglement is established, no further quantum communication is needed. The computation reduces to a single-machine run split across the fleet, and the pre-key phase executes almost as quickly as the post-key phase. In both cases, once the machines have been primed, the primed state may be re-used to target many distinct private keys one at a time at the cost of executing only the post-key phase for each target. We estimate that at most 13 quantumly networked machines or at most 37 classically networked machines are sufficient to cut the private-key recovery time down to ${\\sim}\\,21$ seconds on a fast-clock superconducting architecture for the secp256k1 elliptic curve group used by major cryptocurrencies. This increases the success probability of on-spend attacks in Bitcoin from ${\\sim}\\,61\\%$ to ${\\sim}\\,96\\%$ and, for the first time, brings the specter of on-spend attacks to Ethereum.",
+                "category": {
+                    "@term": "quant-ph",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-08T18:59:23Z",
+                "arxiv:comment": "21 pages, 4 figures, 2 tables",
+                "arxiv:primary_category": {
+                    "@term": "quant-ph"
+                },
+                "author": [
+                    {
+                        "name": "Tanuj Khattar"
+                    },
+                    {
+                        "name": "Adam Zalcman"
+                    },
+                    {
+                        "name": "Martin Eker\u00e5"
+                    },
+                    {
+                        "name": "Ryan Babbush"
+                    },
+                    {
+                        "name": "Craig Gidney"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.13691v1",
+                "title": "Static systems with many black holes and positive cosmological constant",
+                "updated": "2026-12-08T18:58:46Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.13691v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.13691v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We construct static vacuum spacetimes with positive cosmological constant that contain any number of non-degenerate black holes inside a cosmological horizon. In particular, we show that static black hole uniqueness fails in the case of a positive cosmological constant. In de Sitter space, any number of small black holes with arbitrary mass ratios can be placed on a line through the centre of the static patch, with their mutual attraction balanced by the cosmological expansion. The black holes are of small mass since the argument is a gluing construction, and it relies on the infinitesimal rigidity of Schwarzschild--de Sitter among axially symmetric static deformations with fixed surface gravities. Using the same construction, we also obtain static solutions with one large black hole and many small ones, by gluing small black holes into a sub-extremal Schwarzschild--de Sitter solution.",
+                "category": [
+                    {
+                        "@term": "gr-qc",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.DG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-08T18:58:46Z",
+                "arxiv:comment": "37 pages, 2 figures. Significant AI use in preparation of the article. Comments welcome!",
+                "arxiv:primary_category": {
+                    "@term": "gr-qc"
+                },
+                "author": {
+                    "name": "Stephen McCormick"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.13675v1",
+                "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+                "updated": "2026-12-08T18:54:25Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.13675v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.13675v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
                 "category": {
                     "@term": "cs.AI",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-07T18:59:22Z",
+                "published": "2026-12-08T18:54:25Z",
+                "arxiv:comment": "18 pages. Project page: https://zyy182.github.io/OSCP/, Code: https://github.com/zyy182/OSCP",
                 "arxiv:primary_category": {
                     "@term": "cs.AI"
                 },
                 "author": [
                     {
-                        "name": "Zixian Ma"
+                        "name": "Yaoyin Zhang"
                     },
                     {
-                        "name": "Piotr Teterwak"
+                        "name": "Chongjun Tu"
                     },
                     {
-                        "name": "David An"
+                        "name": "Zhibo Wang"
                     },
                     {
-                        "name": "Jiayuan Yan"
+                        "name": "Wei Cheng"
                     },
                     {
-                        "name": "Qijia He"
+                        "name": "Shuang Li"
                     },
                     {
-                        "name": "Xunmei Liu"
+                        "name": "Difan Zou"
                     },
                     {
-                        "name": "Arijit Ray"
-                    },
-                    {
-                        "name": "Shaoxuan Li"
-                    },
-                    {
-                        "name": "Linxin Song"
-                    },
-                    {
-                        "name": "Bryan A. Plummer"
-                    },
-                    {
-                        "name": "Kate Saenko"
-                    },
-                    {
-                        "name": "Zihan Wang"
-                    },
-                    {
-                        "name": "Jason Ren"
-                    },
-                    {
-                        "name": "Ranjay Krishna"
+                        "name": "Gang Yu"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.11710v1",
-                "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-                "updated": "2026-12-07T18:59:22Z",
+                "id": "http://arxiv.org/abs/2612.13673v1",
+                "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+                "updated": "2026-12-08T18:53:15Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.11710v1",
+                        "@href": "https://arxiv.org/abs/2612.13673v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.11710v1",
+                        "@href": "https://arxiv.org/pdf/2612.13673v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.RO",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-07T18:59:22Z",
-                "arxiv:comment": "NeurIPS 2026 (Evaluations and Datasets Track). Project page: https://tts-eval-visgen.github.io",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Shantanu Jaiswal"
-                    },
-                    {
-                        "name": "Mihir Prabhudesai"
-                    },
-                    {
-                        "name": "Nikash Bhardwaj"
-                    },
-                    {
-                        "name": "Zheyang Qin"
-                    },
-                    {
-                        "name": "Amir Zadeh"
-                    },
-                    {
-                        "name": "Chuan Li"
-                    },
-                    {
-                        "name": "Katerina Fragkiadaki"
-                    },
-                    {
-                        "name": "Deepak Pathak"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.11706v1",
-                "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
-                "updated": "2026-12-07T18:58:55Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.11706v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.11706v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and visual quality. Motivated by the observation that, during denoising, structure and motion emerge before detailed appearance, PALA separates physics-based selection from aesthetic refinement. Many independent trajectories are explored but ranked and pruned early with the help of a learned surrogate function for a physics reward, derived from a latent world model. Pruning avoids completing implausible candidates, thus enabling a larger initial candidate pool under the same inference budget. PALA then applies late denoising steps with aesthetic gradients only to the best candidate trajectory, limiting interference with structure and motion. Both stages adapt reward stitching to score noisy video latents directly and avoid intermediate video decoding, while keeping the generator parameters fixed. Experiments with Wan2.2 and Cosmos3-Nano demonstrate that PALA improves both physical plausibility and aesthetic quality, while at the same time reducing inference cost. Systematic analyses further support PALA's staged alignment strategy across denoising stages.",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-07T18:58:55Z",
-                "arxiv:comment": "Project page: https://pala-video.github.io",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Zixiang Zhao"
-                    },
-                    {
-                        "name": "Yanfei Gong"
-                    },
-                    {
-                        "name": "Hyojun Go"
-                    },
-                    {
-                        "name": "Ping Liu"
-                    },
-                    {
-                        "name": "Konrad Schindler"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.11705v1",
-                "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
-                "updated": "2026-12-07T18:58:35Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.11705v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.11705v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.",
-                "category": {
-                    "@term": "cs.RO",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-07T18:58:35Z",
-                "arxiv:comment": "Project page: https://contactforge.github.io",
-                "arxiv:primary_category": {
-                    "@term": "cs.RO"
-                },
-                "author": [
-                    {
-                        "name": "Lifang Liang"
-                    },
-                    {
-                        "name": "Leiyao Cui"
-                    },
-                    {
-                        "name": "Lecheng Ruan"
-                    },
-                    {
-                        "name": "Zihang Zhao"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.11704v1",
-                "title": "Data-Aware Inductive Miner (Extended Version)",
-                "updated": "2026-12-07T18:58:19Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.11704v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.11704v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut to have a synthesized guard over the recorded data that clears an accuracy threshold, so the data can reject a decomposition that the activity ordering supports. A portfolio of SMT-based syntax-guided synthesis and decision-tree learning synthesizes the guards from examples, and DAIM records each guard's accuracy on the log. On three real-world logs, the best DAIM configuration per log matches or exceeds the fitness of expert-built DPNs, and its guards reduce decision ambiguity by 20% on average. On a log of road traffic fines, DAIM rejects a choice that would let cases bypass the penalty decision, so its guard on adding a penalty applies to every case, whereas fitting guards after discovery keeps the choice and lets cases bypass the guard.",
-                "category": {
-                    "@term": "cs.AI",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-07T18:58:19Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.AI"
-                },
-                "author": [
-                    {
-                        "name": "Margarida Ferreira"
-                    },
-                    {
-                        "name": "In\u00eas Lynce"
-                    },
-                    {
-                        "name": "Ruben Martins"
-                    },
-                    {
-                        "name": "Alessandro Gianola"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.11702v1",
-                "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
-                "updated": "2026-12-07T18:57:21Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.11702v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.11702v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-07T18:57:21Z",
-                "arxiv:comment": "22 pages, 12 figures, including supplementary material",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Chaofan Luo"
-                    },
-                    {
-                        "name": "Zihao Yang"
-                    },
-                    {
-                        "name": "Wangbo Yu"
-                    },
-                    {
-                        "name": "Wenbo Hu"
-                    },
-                    {
-                        "name": "Xiao-Lei Li"
-                    },
-                    {
-                        "name": "Yiran Wang"
-                    },
-                    {
-                        "name": "Zhihang Zhong"
-                    },
-                    {
-                        "name": "Shaofeng Zhang"
-                    },
-                    {
-                        "name": "Ying Shan"
-                    },
-                    {
-                        "name": "Yanyong Zhang"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.11691v1",
-                "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-                "updated": "2026-12-07T18:54:29Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.11691v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.11691v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability $p$ with which the student already gives a label. We prove that imitation pulls a label with weight $1-p$, hardest where the student never gives it, while every learner that selects among the student's own samples pulls with a weight that vanishes at $p=0$. Distillation therefore imports mistakes the student never made. Selection cannot import. It entrenches the mistakes a student shares with its teacher, by blocking the correction the rest of the data would deliver, while accuracy holds or rises. Auditing the labels a student partly agrees with removes 79% of the extra wrong labels it keeps on training problems, against 21% for auditing where it disagrees, and cuts +5.0 points more on new problems under RL. Across GSM8K, MATH and code, distillation imports without a sample, while selection acts only on what the student samples.",
+                "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
                 "category": [
                     {
                         "@term": "cs.LG",
@@ -482,70 +299,179 @@
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-07T18:54:29Z",
-                "arxiv:comment": "26 pages, 10 figures, 20 tables. Code and data: https://github.com/liyu2195/imitation-and-selection",
+                "published": "2026-12-08T18:53:15Z",
+                "arxiv:comment": "48 pages, 3 figures. Accepted at the NeurIPS 2026 Workshop on AI and the Self",
                 "arxiv:primary_category": {
                     "@term": "cs.LG"
                 },
                 "author": [
                     {
-                        "name": "Liang Yue"
+                        "name": "Laurentiu-Georgian Vasilescu"
                     },
                     {
-                        "name": "Lekai Chen"
+                        "name": "Ritvik Gupta"
                     },
                     {
-                        "name": "Alvaro Velasquez"
-                    },
-                    {
-                        "name": "Eric A. Vance"
-                    },
-                    {
-                        "name": "Ashutosh Trivedi"
+                        "name": "Pavlos Andreadis"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.11681v1",
-                "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
-                "updated": "2026-12-07T18:52:31Z",
+                "id": "http://arxiv.org/abs/2612.13667v1",
+                "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+                "updated": "2026-12-08T18:46:57Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.11681v1",
+                        "@href": "https://arxiv.org/abs/2612.13667v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.11681v1",
+                        "@href": "https://arxiv.org/pdf/2612.13667v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified backdoor attack framework for both node and graph classification that operates exclusively through learnable node-feature perturbations, leaving topology intact. The core of BadGNN is a novel multi-class conditional (MCC) trigger generator that combines class-conditional auxiliary graph augmentation with a graph encoder-decoder model, enabling the generation of target-aware and neighboring-context adaptive backdoor triggers across variable-sized graph structures. To further improve attack stealthiness and robustness, we design a gradient-based adaptive mask generator that selects the most attack-effective features while preserving local neighborhood similarity. Comprehensive experiments spanning eleven benchmark datasets, three victim GNN models and multiple defense pipelines demonstrate that BadGNN delivers state-of-the-art performance across diverse settings.",
+                "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced training examples to predict the label. On the test set, hypothesis-end balanced accuracy is 91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct. Both results exceed the performance of the models' behavioral answers. Llama itself predicts No for every test item (50.0% balanced accuracy), providing a dissociation between the behavior and the representation. This is also seen with Qwen, as its answers are near chance (53%, 95% interval 50.6-55.4%). These findings show that the answer is available to a linear decoder in both models, even when it is not reflected in their answers.",
                 "category": [
                     {
                         "@term": "cs.LG",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cs.CR",
+                        "@term": "cs.CL",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-07T18:52:31Z",
-                "arxiv:comment": "This is the extended version of the paper accepted at AAAI 2027, which includes all technical appendices and additional experimental details",
+                "published": "2026-12-08T18:46:57Z",
+                "arxiv:comment": "Accepted at the New in ML (NewInML) workshop at NeurIPS 2026. Non-archival",
                 "arxiv:primary_category": {
                     "@term": "cs.LG"
                 },
-                "author": [
+                "author": {
+                    "name": "Mina Mikhael"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.13660v1",
+                "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+                "updated": "2026-12-08T18:41:26Z",
+                "link": [
                     {
-                        "name": "Md Nabi Newaz Khan"
+                        "@href": "https://arxiv.org/abs/2612.13660v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
                     },
                     {
-                        "name": "Yu Bi"
+                        "@href": "https://arxiv.org/pdf/2612.13660v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.",
+                "category": {
+                    "@term": "cs.LG",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-08T18:41:26Z",
+                "arxiv:comment": "74 pages, 10 figures, 6 tables. Standalone Lean 4 proofs (0 sorry), 12 empirical suites with Google Colab notebooks, and companion site at https://github.com/grad13/coherent-fitting",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": {
+                    "name": "Takuo Hamaguchi"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.13657v1",
+                "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+                "updated": "2026-12-08T18:38:55Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.13657v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.13657v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. We introduce a region-aware framework that conditions a shared backbone on the signal region definition, so that signal detection, parameter inference, and region ranking come from a single model. This is amortized over both candidate regions and candidate parameters, so a single trained model serves any in-distribution candidate region without retraining. Its backbone also provides a starting point that can be adapted to a chosen region by fine-tuning with far less data than training from scratch. We test the approach on an idealized Gaussian bump-hunt, and on a more realistic non-resonant mono-jet dark matter search at the Large Hadron Collider. These results thus motivate a unified learning approach with collider simulations as we head towards building a foundation model for collider analysis in the near future.",
+                "category": [
+                    {
+                        "@term": "hep-ph",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-08T18:38:55Z",
+                "arxiv:comment": "46 pages, 25 figures, 18 tables. Code, models and datasets: https://github.com/kys-sheng/racnn-meraao",
+                "arxiv:primary_category": {
+                    "@term": "hep-ph"
+                },
+                "author": [
+                    {
+                        "name": "Yong Sheng Koay"
+                    },
+                    {
+                        "name": "Thorsten Gl\u00fcsenkamp"
+                    },
+                    {
+                        "name": "Stefano Moretti"
+                    },
+                    {
+                        "name": "Prashant Singh"
                     }
                 ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.13652v1",
+                "title": "Bound-Optimized Randomized Kaczmarz for Least-Squares Problems",
+                "updated": "2026-12-08T18:35:25Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.13652v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.13652v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We study a relaxed Randomized Kaczmarz (RK) method for inconsistent least-squares problems whose learning rate is chosen at each step to minimize an upper bound on the expected squared error. The resulting method converges in expectation to the least-squares solution: its error bound decays nearly exponentially, as for standard RK, before transitioning to an $\\mathcal{O}(1/k)$ rate. Numerical experiments illustrate the results.",
+                "category": [
+                    {
+                        "@term": "math.NA",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.PR",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "stat.ML",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-08T18:35:25Z",
+                "arxiv:comment": "24 pages, 6 figures",
+                "arxiv:primary_category": {
+                    "@term": "math.NA"
+                },
+                "author": {
+                    "name": "Wyatt Whiting"
+                }
             }
         ]
     }
