@@ -5,487 +5,500 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-14T15:07:40Z",
+        "updated": "2026-12-15T12:23:02Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "656199",
+        "opensearch:totalResults": "657412",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.19038v1",
-                "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-                "updated": "2026-12-11T18:59:59Z",
+                "id": "http://arxiv.org/abs/2612.22962v1",
+                "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+                "updated": "2026-12-14T18:59:51Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.19038v1",
+                        "@href": "https://arxiv.org/abs/2612.22962v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.19038v1",
+                        "@href": "https://arxiv.org/pdf/2612.22962v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-11T18:59:59Z",
-                "arxiv:comment": "The code is available at \\url{https://github.com/ArcheOne-AI/ArcheOne-3D}",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Dingkang Liang"
-                    },
-                    {
-                        "name": "Sifan Tu"
-                    },
-                    {
-                        "name": "Yilin Zhao"
-                    },
-                    {
-                        "name": "Luofei Tan"
-                    },
-                    {
-                        "name": "Xin Zhou"
-                    },
-                    {
-                        "name": "Xianjin Wu"
-                    },
-                    {
-                        "name": "Yiran Guan"
-                    },
-                    {
-                        "name": "Xiang Bai"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.19034v1",
-                "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-                "updated": "2026-12-11T18:59:41Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.19034v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.19034v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+                "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/",
                 "category": [
                     {
                         "@term": "cs.RO",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cs.AI",
+                        "@term": "cs.LG",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cs.CV",
+                        "@term": "eess.SY",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-11T18:59:41Z",
-                "arxiv:comment": "Project page: https://www.di.ens.fr/willow/research/plami/",
+                "published": "2026-12-14T18:59:51Z",
                 "arxiv:primary_category": {
                     "@term": "cs.RO"
                 },
                 "author": [
                     {
-                        "name": "Sara Pieri"
+                        "name": "Sangli Teng"
                     },
                     {
-                        "name": "Paul Pacaud"
+                        "name": "Huixuan Cheng"
                     },
                     {
-                        "name": "Josef Sivic"
+                        "name": "Andy Yat Ho Liu"
                     },
                     {
-                        "name": "Shizhe Chen"
+                        "name": "Qiayuan Liao"
                     },
                     {
-                        "name": "Cordelia Schmid"
+                        "name": "Koushil Sreenath"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.19032v1",
-                "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
-                "updated": "2026-12-11T18:59:17Z",
+                "id": "http://arxiv.org/abs/2612.22960v1",
+                "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+                "updated": "2026-12-14T18:59:41Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.19032v1",
+                        "@href": "https://arxiv.org/abs/2612.22960v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.19032v1",
+                        "@href": "https://arxiv.org/pdf/2612.22960v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
-                "category": {
-                    "@term": "cs.RO",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-11T18:59:17Z",
-                "arxiv:comment": "28 pages, 13 figures. Project page: https://visual-thought-action-model.github.io/",
-                "arxiv:primary_category": {
-                    "@term": "cs.RO"
-                },
-                "author": [
-                    {
-                        "name": "Juncheng Mu"
-                    },
-                    {
-                        "name": "Chengyu Bai"
-                    },
-                    {
-                        "name": "Longfei Li"
-                    },
-                    {
-                        "name": "Chenxiao Zhang"
-                    },
-                    {
-                        "name": "Youliang Zhang"
-                    },
-                    {
-                        "name": "Shaoting Qiao"
-                    },
-                    {
-                        "name": "Heyuan Yao"
-                    },
-                    {
-                        "name": "Hao Luo"
-                    },
-                    {
-                        "name": "Zhilong Zhang"
-                    },
-                    {
-                        "name": "Guanghao Li"
-                    },
-                    {
-                        "name": "Shanghang Zhang"
-                    },
-                    {
-                        "name": "Boyi Li"
-                    },
-                    {
-                        "name": "Huazhe Xu"
-                    },
-                    {
-                        "name": "Qian Wang"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.19031v1",
-                "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-                "updated": "2026-12-11T18:59:07Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.19031v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.19031v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.",
+                "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limit equivalence and the input-cancellation identities. Two three-story shear-building benchmarks are investigated: a linear mechanical system with unknown stiffness and damping, and a system with first-story Bouc--Wen hysteresis in which the internal state and three shape parameters are additionally estimated. Both algorithms are independently tuned on training records and evaluated on four held-out realizations per damage and noise condition. All 64 held-out runs complete successfully. Stiffness identification is comparable, while the unscented method reduces the mean final joint parameter error from 13.025% to 10.696% in the damaged hysteretic benchmark under elevated noise. The Jacobian method performs better in the healthy hysteretic benchmark under baseline noise. These preliminary results demonstrate feasibility and scenario-dependent trade-offs, rather than universal superiority. The detailed derivation distinguishes exact input cancellation from approximate nonlinear statistical moments.",
                 "category": [
-                    {
-                        "@term": "cs.MA",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-11T18:59:07Z",
-                "arxiv:comment": "Accepted at AAAI-27",
-                "arxiv:primary_category": {
-                    "@term": "cs.MA"
-                },
-                "author": [
-                    {
-                        "name": "Yining Yuan"
-                    },
-                    {
-                        "name": "Weiru Liu"
-                    },
-                    {
-                        "name": "Nirav Ajmeri"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.19030v1",
-                "title": "EigenMark : Robust and Undetectable Image Watermarking",
-                "updated": "2026-12-11T18:59:06Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.19030v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.19030v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion.\n  Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions.\n  EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.",
-                "category": [
-                    {
-                        "@term": "cs.CR",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
                     {
                         "@term": "cs.LG",
                         "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "eess.SY",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.OC",
+                        "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-11T18:59:06Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.CR"
-                },
-                "author": [
-                    {
-                        "name": "Syamantak Kumar"
-                    },
-                    {
-                        "name": "Brian Jiang"
-                    },
-                    {
-                        "name": "Noah Golowich"
-                    },
-                    {
-                        "name": "Purnamrita Sarkar"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.19029v1",
-                "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-                "updated": "2026-12-11T18:59:04Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.19029v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.19029v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
-                "category": {
-                    "@term": "cs.LG",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-11T18:59:04Z",
+                "published": "2026-12-14T18:59:41Z",
+                "arxiv:comment": "27 pages, 19 figures, 4 tables",
                 "arxiv:primary_category": {
                     "@term": "cs.LG"
                 },
                 "author": [
                     {
-                        "name": "Daniel Sanchez"
+                        "name": "Ibrahim Engin Taze"
                     },
                     {
-                        "name": "Tolga Birdal"
+                        "name": "Martin Masanes Didyk"
                     },
                     {
-                        "name": "Stefanos Zafeiriou"
-                    },
-                    {
-                        "name": "Simone Foti"
-                    },
-                    {
-                        "name": "Massimiliano Esposito"
+                        "name": "Yashar Eftekhar Azam"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.19027v1",
-                "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
-                "updated": "2026-12-11T18:58:56Z",
+                "id": "http://arxiv.org/abs/2612.22953v1",
+                "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+                "updated": "2026-12-14T18:59:16Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.19027v1",
+                        "@href": "https://arxiv.org/abs/2612.22953v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.19027v1",
+                        "@href": "https://arxiv.org/pdf/2612.22953v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+                "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents.",
                 "category": {
-                    "@term": "cs.CL",
+                    "@term": "cs.LG",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-11T18:58:56Z",
+                "published": "2026-12-14T18:59:16Z",
+                "arxiv:comment": "Accepted at AAAI 2027",
                 "arxiv:primary_category": {
-                    "@term": "cs.CL"
-                },
-                "author": {
-                    "name": "Jenny Kunz"
-                }
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.19021v1",
-                "title": "Individualized predictive uncertainty via distributional random forests",
-                "updated": "2026-12-11T18:57:30Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.19021v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.19021v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Reliable prediction requires knowing not only what to predict but how much to trust each prediction. Yet, under latent heterogeneity, conformal methods targeting marginal coverage can undercover where predictions are least reliable, yield unnecessarily wide intervals where predictions are accurate, or both. Pretrained foundation models offer distributional predictions but lack calibration guarantees and are black boxes, preventing users from inspecting, assessing, or tuning uncertainty estimates.\n  We propose distributional random forest prediction intervals (DRF-PI), a method for constructing prediction intervals around any base model without parametric distributional assumptions. DRF-PI fits a single forest to construct and locally recalibrate intervals, requiring no additional data splitting or model fitting. Our construction uses scalar-valued forest weights that capture similarity in conditional residual distributions between test points and observed data points, revealing subgroups with similar uncertainty. Our theory guarantees asymptotic conditional coverage at any given test point, uniformly over miscoverage levels. Across simulations, real-world benchmarks, and a large pan-cancer study, DRF-PI adapts to unknown heterogeneity, achieving more reliable coverage across test points than competing methods while consistently producing narrower intervals where the base model predicts accurately.",
-                "category": [
-                    {
-                        "@term": "stat.ME",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "stat.ML",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-11T18:57:30Z",
-                "arxiv:primary_category": {
-                    "@term": "stat.ME"
+                    "@term": "cs.LG"
                 },
                 "author": [
                     {
-                        "name": "Erin Craig"
+                        "name": "Bihe Zhao"
                     },
                     {
-                        "name": "Jeffrey N\u00e4f"
+                        "name": "Xun Wang"
                     },
                     {
-                        "name": "Snigdha Panigrahi"
+                        "name": "Franziska Boenisch"
+                    },
+                    {
+                        "name": "Adam Dziedzic"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.19018v1",
-                "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-                "updated": "2026-12-11T18:56:09Z",
+                "id": "http://arxiv.org/abs/2612.22951v1",
+                "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+                "updated": "2026-12-14T18:59:05Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.19018v1",
+                        "@href": "https://arxiv.org/abs/2612.22951v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.19018v1",
+                        "@href": "https://arxiv.org/pdf/2612.22951v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+                "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
                 "category": [
+                    {
+                        "@term": "cs.CV",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
                     {
                         "@term": "cs.AI",
                         "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-11T18:56:09Z",
-                "arxiv:comment": "Extended version of the paper accepted at AAAI-27. 19 pages, 3 figures",
+                "published": "2026-12-14T18:59:05Z",
+                "arxiv:comment": "Homepage: https://volcverse.github.io/JiT-World, Code: https://github.com/volcverse/JiT-World",
                 "arxiv:primary_category": {
-                    "@term": "cs.AI"
+                    "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Jo\u00e3o Viterbo Vieira"
+                        "name": "Canyu Zhao"
                     },
                     {
-                        "name": "Jos\u00e9 P. Carvalho"
+                        "name": "Xunzhi Xiang"
                     },
                     {
-                        "name": "A. Pedro Aguiar"
+                        "name": "Zhu Yu"
+                    },
+                    {
+                        "name": "Wenbo Hu"
+                    },
+                    {
+                        "name": "Kunhao Liu"
+                    },
+                    {
+                        "name": "Hao Chen"
+                    },
+                    {
+                        "name": "Mingyu Liu"
+                    },
+                    {
+                        "name": "Weijie Wang"
+                    },
+                    {
+                        "name": "Hua Geng"
+                    },
+                    {
+                        "name": "Duochao Shi"
+                    },
+                    {
+                        "name": "Liyang Li"
+                    },
+                    {
+                        "name": "Ying Shan"
+                    },
+                    {
+                        "name": "Chunhua Shen"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.19017v1",
-                "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
-                "updated": "2026-12-11T18:56:07Z",
+                "id": "http://arxiv.org/abs/2612.22942v1",
+                "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+                "updated": "2026-12-14T18:58:06Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.19017v1",
+                        "@href": "https://arxiv.org/abs/2612.22942v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.19017v1",
+                        "@href": "https://arxiv.org/pdf/2612.22942v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+                "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
                 "category": {
-                    "@term": "cs.AI",
+                    "@term": "cs.CV",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-11T18:56:07Z",
+                "published": "2026-12-14T18:58:06Z",
+                "arxiv:comment": "Project page: https://cvlab-kaist.github.io/TAM",
                 "arxiv:primary_category": {
-                    "@term": "cs.AI"
+                    "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Sabrina Reguyal"
+                        "name": "Jini Yang"
                     },
                     {
-                        "name": "Noah D. Goodman"
+                        "name": "Chenglin Cui"
+                    },
+                    {
+                        "name": "Seungryong Kim"
+                    },
+                    {
+                        "name": "Changjae Oh"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.22936v1",
+                "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+                "updated": "2026-12-14T18:57:45Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.22936v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.22936v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Robot-use-agents (RUAs) built on multimodal large language models (MLLMs) can reason about tasks and generate control programs. However, manipulation tasks often involve complex physical interactions that are difficult to specify explicitly in natural language or code. Action foundation models learn such behaviors from interaction data but may struggle with complex task reasoning and failure recovery. We introduce PRIORA, a RUA harness built around an MLLM. PRIORA integrates multimodal reasoning and learned action priors through a shared action interface. Motion proposals from the action foundation model serve both as executable trajectories and as a basis for the MLLM's own action reasoning and generation. Using multimodal action representations, external tools, and skills, the agent iteratively reasons over candidate motions in the context of the observed environment. It selectively retains, refines, or replaces proposed actions and dynamically adapts language instructions to guide subsequent action generation. With GPT-6.3 Astra and WALL-OSS 1.0 Lite, PRIORA-Full averages 85.28% success across RoboDojo's five capability dimensions and exceeds 80% on 34 of 42 tasks. Across the four non-Open dimensions, mean success rates are 89.31% for PRIORA-Full and 85.42% for PRIORA-RGB, a variant designed for the RoboDojo Agent Track.",
+                "category": {
+                    "@term": "cs.RO",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-14T18:57:45Z",
+                "arxiv:comment": "15 pages, 2 figures, 8 tables",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Yuanzhe Ni"
+                    },
+                    {
+                        "name": "Zhangzheng Tu"
+                    },
+                    {
+                        "name": "Yao Mu"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.22931v1",
+                "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+                "updated": "2026-12-14T18:57:03Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.22931v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.22931v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings. Contact pressure provides a representation of these interactions and can guide their transfer from humans to robots. We present ImPress, a framework built around contact pressure for learning dexterous robot manipulation from immersive virtual reality (VR) human demonstrations. First, the ImPress demonstration collection pipeline lets operators demonstrate manipulation tasks directly inside a physics simulator, recording dense contact pressure fields without instrumenting the hands or objects. The resulting ImPress dataset contains 7,100 demonstrations of 71 contact-rich manipulation tasks. Each demonstration records hand-object and, where present, object-object contact pressure, and can be replayed directly in simulation. Second, the ImPress retargeting pipeline uses the recorded pressure to guide where each robot makes contact during model predictive path integral (MPPI) control, without requiring correspondence between human and robot hand parts. Across eight tasks and three robot end effectors, it achieves a success rate of 72.4% compared with 32.0% for the strongest baseline and leads on every task-embodiment pair. Third, the ImPress policy learning pipeline trains diffusion policies on the retargeted trajectories and fine-tunes them with reinforcement learning, using a reward that preserves the robot's contacts from its own successful executions. On unseen object configurations, contact-guided reinforcement learning improves average success from 32.9% with behavior cloning to 55.7%, versus 52.1% for motion-guided RL, with higher average success on all tasks. Project videos are at https://vr-impress.github.io/.",
+                "category": {
+                    "@term": "cs.RO",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-14T18:57:03Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Yuemin Mao"
+                    },
+                    {
+                        "name": "Richard Xu"
+                    },
+                    {
+                        "name": "Uksang Yoo"
+                    },
+                    {
+                        "name": "Romina Mir"
+                    },
+                    {
+                        "name": "Kalie Ching"
+                    },
+                    {
+                        "name": "Jonathan Francis"
+                    },
+                    {
+                        "name": "Jeffrey Ichnowski"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.22929v1",
+                "title": "The minimax regret of convex bandits on an interval",
+                "updated": "2026-12-14T18:56:14Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.22929v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.22929v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals.",
+                "category": {
+                    "@term": "cs.LG",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-14T18:56:14Z",
+                "arxiv:comment": "14 pages, with Lean 4 source in the ancillary files",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": [
+                    {
+                        "name": "Andrew Gao",
+                        "arxiv:affiliation": "Stanford University"
+                    },
+                    {
+                        "name": "William Gao",
+                        "arxiv:affiliation": "Stanford University"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.22925v1",
+                "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+                "updated": "2026-12-14T18:55:41Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.22925v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.22925v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything models spanning 0.3B to 6.7B. After further training on the same datasets as MapAnything (Apache), our 14B model achieves the best pointmap accuracy in MapAnything's published benchmark, surpassing VGGT-$\u03a9$, Depth Anything 3, and MapAnything in both two- and four-view reconstruction. It reduces average pointmap error by over 30% relative to MapAnything (Apache) while seeing substantially fewer training images. These results establish video generative pretraining as a practical foundation for scaling feed-forward 3D reconstruction. Project page: https://gen-map.github.io/",
+                "category": {
+                    "@term": "cs.CV",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-14T18:55:41Z",
+                "arxiv:comment": "Project page: https://gen-map.github.io/",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "author": [
+                    {
+                        "name": "Qi Wu"
+                    },
+                    {
+                        "name": "Tarasha Khurana"
+                    },
+                    {
+                        "name": "Deva Ramanan"
+                    },
+                    {
+                        "name": "Khiem Vuong"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.22923v1",
+                "title": "FiberField: Adaptive information theory-guided neural fields for white matter microstructure",
+                "updated": "2026-12-14T18:55:20Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.22923v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.22923v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Diffusion magnetic resonance imaging (MRI) allows for modeling and estimation of white matter microstructural properties allowing us to study biological variation related to age, neurodegeneration, and trauma. Most of these models provide voxel-level diffusion properties and/or fiber-level geometry, and typically fit each voxel independently, ignoring regional context. Instead, we introduce FiberField, a two-stage model that first estimates the number of fibers in a voxel and their directions and next estimates microstructural parameters for each of the fibers. FiberField uses a neural field to incorporate spatial context and fit multiple candidate models based on different numbers of fibers. Then, it uses the Bayesian information criterion to select the number of fibers in each voxel. FiberField estimates Standard Model parameters and fiber directions accurately in simulation (angular error: $3.0 \\pm 3.9\u00b0$, intra-axonal diffusivity: $5.6 \\times 10^{-4} \\pm 5.6 \\times 10^{-4} \\text{mm}^2/\\text{s}$), and it resolves fiber crossings up to $10\u00b0$ smaller angular separation than MRtrix3's fod2fixel, which uses a peak finding on fiber orientation distributions calculated from constrained spherical deconvolution. On acquired diffusion MRI from the Human Connectome Project, FiberField's estimates of fiber-level properties show significantly more consistency along tracts than typical voxel-level estimates of the Standard Model within the intra-axonal compartment, though it was not significantly more consistent in the extra-axonal compartment. FiberField provides diffusivities per fiber instead of per voxel, and FiberField's adaptive learning framework provides a self-supervised method for discriminating the number of fibers.",
+                "category": {
+                    "@term": "eess.IV",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-14T18:55:20Z",
+                "arxiv:comment": "18 pages, 8 figures. Submitted to Medical Image Analysis",
+                "arxiv:primary_category": {
+                    "@term": "eess.IV"
+                },
+                "author": [
+                    {
+                        "name": "Adam M. Saunders"
+                    },
+                    {
+                        "name": "Gaurav Rudravaram"
+                    },
+                    {
+                        "name": "Elyssa M. McMaster"
+                    },
+                    {
+                        "name": "Michael E. Kim"
+                    },
+                    {
+                        "name": "Trent Schwartz"
+                    },
+                    {
+                        "name": "Yimeng Dou"
+                    },
+                    {
+                        "name": "Lianrui Zuo"
+                    },
+                    {
+                        "name": "Adam W. Anderson"
+                    },
+                    {
+                        "name": "Bennett A. Landman"
                     }
                 ]
             }
