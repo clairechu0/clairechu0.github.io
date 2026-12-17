@@ -5,483 +5,561 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-16T23:41:39Z",
+        "updated": "2026-12-17T04:14:02Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "658014",
+        "opensearch:totalResults": "658544",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.25145v1",
-                "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
-                "updated": "2026-12-15T18:59:02Z",
+                "id": "http://arxiv.org/abs/2612.26949v1",
+                "title": "Robust Cross-Validation for Regression under Covariate Perturbations",
+                "updated": "2026-12-16T16:53:28Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.25145v1",
+                        "@href": "https://arxiv.org/abs/2612.26949v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.25145v1",
+                        "@href": "https://arxiv.org/pdf/2612.26949v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or \"2.6D\" reconstructions. Our key insight is that instead of supervising individual 3D point predictions, we can instead predict 3D (Gaussian) primitives that can be differentiably rendered into depth maps and supervised with depth map losses beyond the visible extent. Because our 3D primitives are no longer individually supervised via a 1:1 mapping, they can potentially learn to model occluded geometry. To encourage this behavior, we train our models with rendering losses across N input views and K additional nearby views. From this perspective, differentiable rendering can be seen as a mechanism for \"cheaply\" scaling multi-view geometry predictions from N views into as if it were N+K inputs. In practice, we train MapSplat by adding a lightweight Gaussian prediction head to an existing N-view geometry predictor (MapAnything) and efficiently applying N+K depth rendering losses via splatting. While only requiring a small-scale training on ScanNet++V2, MapSplat achieves a 24% improvement in novel-region depth estimation over existing geometry estimators when evaluated on ScanNet++V2, ETH3D, and TartanAirV2.",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-15T18:59:02Z",
-                "arxiv:comment": "Project page: https://meharkhurana03.github.io/mapsplat Code: https://github.com/meharkhurana03/mapsplat",
+                "summary": "In sensor monitoring, cybersecurity, and artificial intelligence, covariate perturbations from measurement noise or deliberate manipulation can severely degrade regression predictions. Ordinary cross-validation evaluates models only on clean data and can select procedures whose risk deteriorates sharply under perturbation. Yet despite extensive work on robust estimation and weighted cross-validation, model selection under covariate perturbations remains largely unexplored, because perturbations alter the target risk and, in adversarial settings, entangle validation noise with worst-case evaluation. We establish a unified cross-validation framework for stochastic and adversarial perturbations. In the stochastic regime, perturbing validation covariates yields stochastic robust cross-validation (SRCV), achieving selection consistency and oracle inequalities for growing candidate families. In the adversarial regime, two direct error-law-free criteria (worst-case and endpoint-averaged validation) satisfy sharp risk bounds via a center--radius error decomposition, yet can be inconsistent. Incorporating error-law corrections yields aligned adversarial cross-validation (AACV), restoring pairwise consistency and growing-family oracle bounds. We also construct finite-sample certificates for adversarial risk differences and prove a sharp certification threshold under variance uncertainty in a two-candidate model. Nested-linear and power-plant studies illustrate robust selection, misspecification effects, and certification boundaries.",
+                "category": [
+                    {
+                        "@term": "stat.ME",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.ST",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "stat.ML",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-16T16:53:28Z",
+                "arxiv:comment": "72 pages, 13 figures",
                 "arxiv:primary_category": {
-                    "@term": "cs.CV"
+                    "@term": "stat.ME"
                 },
                 "author": [
                     {
-                        "name": "Mehar Khurana"
+                        "name": "Deqi Zheng"
                     },
                     {
-                        "name": "Nikhil Keetha"
+                        "name": "Xiaoyang Xu"
                     },
                     {
-                        "name": "Khiem Vuong"
-                    },
-                    {
-                        "name": "Marcel Schreiber"
-                    },
-                    {
-                        "name": "Tarasha Khurana"
-                    },
-                    {
-                        "name": "Deva Ramanan"
+                        "name": "Yuhong Yang"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.25141v1",
-                "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-                "updated": "2026-12-15T18:58:43Z",
+                "id": "http://arxiv.org/abs/2612.26948v1",
+                "title": "Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates",
+                "updated": "2026-12-16T16:52:39Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.25141v1",
+                        "@href": "https://arxiv.org/abs/2612.26948v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.25141v1",
+                        "@href": "https://arxiv.org/pdf/2612.26948v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities.",
+                "summary": "Quantum spin liquids lack conventional magnetic order, and are instead characterized by long range entanglement, emergent gauge structure and, in gapped phases, topological order. Capturing these non local properties with numerical methods remains difficult, since a low variational energy alone does not guarantee a correct representation. Here, we introduce Gutzwiller projected hidden fermion determinant states (G-HFDS) for spin $1/2$ systems. On exactly diagonalizable $J_1$-$J_2$ square lattice Heisenberg models, the G-HFDS matches the variational energies of a vision transformer with about half the number of parameters, while learning the non-trivial sign structure more accurately and reaching a lower infidelity. It shows entanglement consistent with a volume-law scaling already at random initialization and reproduces the entanglement spectrum of the ground state with almost uniform accuracy. Finally, its quantum geometric tensor is less affected by sampling noise, which allows for weaker regularization during optimization. We apply the G-HFDS to the chiral spin liquid phase of the triangular lattice $J_1$-$J_\u03c7$ model. On a $9\\times6$ torus, we obtain both quasi degenerate ground states and follow them under flux insertion, finding a quantized spin quantum Hall response $\u03c3^s_{xy}$. Using Bennett's acceptance ratio estimator, we evaluate the entanglement of arbitrary superpositions within the ground state manifold from a single set of samples. The resulting minimally entangled states show semionic statistics, consistent with a Kalmeyer-Laughlin state. Our work paves the way for accurate large scale simulations of quantum spin liquid states and their characterization.",
                 "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CL",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-15T18:58:43Z",
-                "arxiv:comment": "Project page: https://viettmab.github.io/safeumm-page/",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Viet Nguyen"
-                    },
-                    {
-                        "name": "Chi Tran"
-                    },
-                    {
-                        "name": "Anh Nguyen"
-                    },
-                    {
-                        "name": "Vishal M. Patel"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.25140v1",
-                "title": "Tour the World Using Internet Photos",
-                "updated": "2026-12-15T18:58:38Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.25140v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.25140v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-15T18:58:38Z",
-                "arxiv:comment": "Project page: https://tour-the-world.net/",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Laith Tahboub"
-                    },
-                    {
-                        "name": "Vinayak Gupta"
-                    },
-                    {
-                        "name": "Hadi Alzayer"
-                    },
-                    {
-                        "name": "Jia-Bin Huang"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.25139v1",
-                "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-                "updated": "2026-12-15T18:58:23Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.25139v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.25139v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-15T18:58:23Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Walter Simoncini"
-                    },
-                    {
-                        "name": "Dheeraj Varghese"
-                    },
-                    {
-                        "name": "Pedro M. P. Curvo"
-                    },
-                    {
-                        "name": "Gertjan J. Burghouts"
-                    },
-                    {
-                        "name": "Cees G. M. Snoek"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.25138v1",
-                "title": "Classical Verification of Quantum Computation without Structure",
-                "updated": "2026-12-15T18:58:09Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.25138v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.25138v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "We show that a public random oracle alone suffices for classical verification of quantum computation. An untrusted quantum prover sends a single classical string that anyone can check. To our knowledge, prior single-prover protocols with a classical verifier and no quantum setup rely on structured assumptions such as learning with errors, or primitives such as homomorphic encryption and obfuscation.\n  In the quantum random oracle model, we give publicly verifiable one-message classical protocols for BQP and SampBQP, sound against computationally unbounded quantum provers making up to 2^\u03bbqueries for security parameter \u03bb. The verifier's check is deterministic. For SampBQP, the verifier uses fresh public coins to output a sample within any inverse-polynomial trace distance, averaged over oracle and coins, of an ideal sample independent of any external quantum reference.\n  For QMA, we give a publicly verifiable NIZK argument of quantum knowledge with classical proofs, whose honest prover uses polynomially many witness copies. Given one copy of an efficient prover's state and black-box access to its unitaries, inverses, and controlled versions, an expected polynomial-time extractor outputs a witness, up to complex conjugation, accepted by an amplified verifier with probability at least the prover's minus negligible loss. A variant gives strict polynomial-time extraction on fixed statements.\n  Our prover runs a variant of the Yamakawa-Zhandry algorithm [FOCS 2022] on encoded copies of a Feynman-Kitaev history state. The codeword's oracle bits are distributed, up to small error, as outcomes of one fixed measurement estimating both X and Z, so no state commitment is needed. We also prove that, in this model, no classical qubit commitment in the syntax of Gunn et al. [STOC 2025] is binding against computationally unbounded committers making polynomially many quantum queries.",
-                "category": {
-                    "@term": "quant-ph",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-15T18:58:09Z",
-                "arxiv:primary_category": {
-                    "@term": "quant-ph"
-                },
-                "author": {
-                    "name": "Atul Mantri"
-                }
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.25135v1",
-                "title": "The Case for Machine Cognition",
-                "updated": "2026-12-15T18:57:25Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.25135v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.25135v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence. As a result, findings are difficult to compare and sometimes contradictory, and proposals to improve their rigour have themselves developed largely in parallel. We argue that \\textbf{machine cognition}, the study of the cognitive processes (if any) underlying the behaviour of learnt machines, should be established as a branch of cognitive science, complementary to the study of human and non-human animal cognition. Evidence suggests that machines are not wholly distinct from biological cognisers. Yet their characteristics (they can be copied, reset, ensembled, and inspected at will) mean that theories built for organisms account for only part of their behaviour, and that methods built for organisms do not transfer automatically. The remainder must be studied on its own terms, with methods that neither presuppose nor rule out human-like processes. Bringing existing efforts under shared levels of analysis and principles, and building a community around them, would make results easier to interpret, compare, and build upon. To this end, we propose (i) a scope defined by an explanatory gap rather than by contested notions such as intelligence or consciousness; (ii) Marr's levels of analysis, extended with a learning level, as a common framework for stating claims; (iii) methodological principles adapted from cognitive science and related fields; (iv) an agenda of open problems; and (v) concrete changes to how claims about machine cognition are reported and reviewed.",
-                "category": [
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CL",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-15T18:57:25Z",
-                "arxiv:comment": "Working paper. Comments welcome",
-                "arxiv:primary_category": {
-                    "@term": "cs.AI"
-                },
-                "author": [
-                    {
-                        "name": "Adrian de Wynter"
-                    },
-                    {
-                        "name": "Mervat Abassy"
-                    },
-                    {
-                        "name": "Dominika Agnieszka D\u0142ugosz"
-                    },
-                    {
-                        "name": "Xiangjue Dong"
-                    },
-                    {
-                        "name": "Karolina Dro\u017cd\u017c"
-                    },
-                    {
-                        "name": "Anubhav Jangra"
-                    },
-                    {
-                        "name": "Jiseon Kim"
-                    },
-                    {
-                        "name": "Wei Li"
-                    },
-                    {
-                        "name": "Afra Mashhadi"
-                    },
-                    {
-                        "name": "Trung V. Phan"
-                    },
-                    {
-                        "name": "Kunal Samanta"
-                    },
-                    {
-                        "name": "Sunayana Samavedam"
-                    },
-                    {
-                        "name": "Tangming Yuan"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.25133v1",
-                "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-                "updated": "2026-12-15T18:56:58Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.25133v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.25133v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open ColliderML dataset, on simulated top-quark pair events at a pileup of 200, with one common evaluation. We first establish which published models scale to this high-luminosity environment out of the box. To improve performance, we then explore 37 configurations at a pileup of 0, across graph-based models, object condensation, binned track parameters, MaskFormers and others. We select three representative MaskFormers and train them at a pileup of 200. With a matching that requires a track-particle overlap of at least 90%, the most performant of the configurations achieves 93.31% efficiency, compared with 92.73% for the GNN pipeline and 82.92% for the CKF tracks. At high transverse momentum, the CKF tracks are still the most efficient. We release the code, the trained models and the evaluation.",
-                "category": [
-                    {
-                        "@term": "hep-ex",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "physics.ins-det",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-15T18:56:58Z",
-                "arxiv:comment": "59 pages, 24 figures, 19 tables. Code: https://github.com/OpenDataDetector/Track-And-Field-Public. Trained models: https://doi.org/10.5281/zenodo.25206338",
-                "arxiv:primary_category": {
-                    "@term": "hep-ex"
-                },
-                "author": [
-                    {
-                        "name": "Benjamin Huth"
-                    },
-                    {
-                        "name": "Daniel Murnane"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.25128v1",
-                "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-                "updated": "2026-12-15T18:56:04Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.25128v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.25128v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
-                "category": [
-                    {
-                        "@term": "cs.SD",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CL",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-15T18:56:04Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.SD"
-                },
-                "author": {
-                    "name": "Haochen Luo Qi Liu"
-                }
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.25126v1",
-                "title": "Bulk Strong Zero Modes at Infinite-Randomness Criticality",
-                "updated": "2026-12-15T18:55:52Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.25126v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.25126v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Majorana zero modes are conventionally a hallmark of gapped topological phases, bound to the edges of the system and lost at criticality. Here we show that disorder can overturn both expectations: at the infinite-randomness critical point of the random transverse-field Ising chain, the Majorana zero modes are typically localized deep in the bulk. The associated spin degrees of freedom keep memory of their initial polarization at infinite temperature for times that grow stretched-exponentially with system size. In each sample, these sites can be read off directly from the disorder configuration as the extremal points of an associated random walk. Combining this geometric picture with the strong-disorder renormalization group, we predict the probabilities of finding such long-lived bulk spins, confirmed with exact numerics on large chains. Our results reveal the persistence of {\\it{bulk}} local quantum memory at a gapless quantum critical point induced solely by the disorder.",
-                "category": [
-                    {
-                        "@term": "cond-mat.dis-nn",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cond-mat.stat-mech",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
                     {
                         "@term": "cond-mat.str-el",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
+                        "@term": "cond-mat.dis-nn",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cond-mat.quant-gas",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
                         "@term": "quant-ph",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-15T18:55:52Z",
-                "arxiv:comment": "9 pages, 6 figures + Supplementary Materials (9 pages, 1 figure)",
+                "published": "2026-12-16T16:52:39Z",
                 "arxiv:primary_category": {
-                    "@term": "cond-mat.dis-nn"
+                    "@term": "cond-mat.str-el"
                 },
                 "author": [
                     {
-                        "name": "Saurav Kantha"
+                        "name": "Fabian D\u00f6schl"
                     },
                     {
-                        "name": "Cecile Monthus"
+                        "name": "Francesco Conoscenti"
                     },
                     {
-                        "name": "Nicolas Laflorencie"
+                        "name": "Hannah Lange"
+                    },
+                    {
+                        "name": "Juan Carrasquilla"
+                    },
+                    {
+                        "name": "Ashvin Vishwanath"
+                    },
+                    {
+                        "name": "Clemens Kuhlenkamp"
+                    },
+                    {
+                        "name": "Annabelle Bohrdt"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.25118v1",
-                "title": "Krylov Complexity of Wilson Loops: From Scalar Fields to Yang-Mills Theory",
-                "updated": "2026-12-15T18:52:48Z",
+                "id": "http://arxiv.org/abs/2612.26945v1",
+                "title": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+                "updated": "2026-12-16T16:50:35Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.25118v1",
+                        "@href": "https://arxiv.org/abs/2612.26945v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.25118v1",
+                        "@href": "https://arxiv.org/pdf/2612.26945v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Krylov complexity is a leading probe of operator growth and quantum chaos. To learn what it reveals about gauge theories, we compute it at finite temperature for Wilson loops and their scalar and Maxwell counterparts. This is, to our knowledge, the first direct computation of Krylov complexity in Yang-Mills field theory and its first study for Wilson loops, extended for a small loop to next-to-leading order, $g^{6}$. We find clear imprints of both the operator and the theory, while in every case the growth rate tends to the universal value $2\u03c0/\u03b2$. Larger loops begin their exponential growth later, and an oscillation of the Lanczos coefficients reveals their size. In the weakly coupled scalar theory the even-odd splitting of the coefficients equals the thermal mass, which holds the growth rate below $2\u03c0/\u03b2$ for a long time. The free Maxwell loop, a magnetic flux, also approaches $2\u03c0/\u03b2$ from below, so slower growth need not signal weaker chaos. At leading order, a Yang-Mills loop always has at least twice the complexity of this flux, and gluon interactions make small loops begin their growth earlier. Finally, we propose an infinite-volume diagnostic of deconfinement: for local single-trace operators at large $N$, the even-odd splitting should tend to the mass of the lightest glueball they create in the confined phase, and to zero in the plasma.",
+                "summary": "At close range, a robot has little time to intercept a thrown object. Even if the palm arrives in time, a rigid object can rebound before the fingers close. Using the first few frames from one fixed RGB camera, MonoCatch predicts where and when to intercept the object. Its intercept prediction module combines a learned depth prior with a gravity-based trajectory fit. We train the arm and hand with multi-agent reinforcement learning. The palm moves with the object to cushion impact. The hand uses the current arm action to time finger closure. A toss into a basket tests whether the grasp holds through the swing. Sparse ray tracing models occlusion in 25,000 parallel environments on one GPU. Trained on 40 objects, MonoCatch achieves a mean catch rate of 79.55% on ten unseen objects. The catch rate falls to 62.52% without intercept prediction, 73.40% without the pre-contact cushioning reward, and 70.38\\% without arm-action conditioning. We calibrate joint dynamics, object-palm contact, and visual delay through real-to-sim system identification. Without further training, the real robot catches 88 of 120 throws across 12 objects and completes the catch and toss in 78 trials.",
+                "category": {
+                    "@term": "cs.RO",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-16T16:50:35Z",
+                "arxiv:comment": "8 pages, 8 figures, 3 tables. Project page and video: https://richadoxy.github.io/monocatch/",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Xiyue Dong"
+                    },
+                    {
+                        "name": "Ke Zhang"
+                    },
+                    {
+                        "name": "Jie Tan"
+                    },
+                    {
+                        "name": "Lixin Xu"
+                    },
+                    {
+                        "name": "Jiaju Yin"
+                    },
+                    {
+                        "name": "Menghao Yin"
+                    },
+                    {
+                        "name": "Senming Tan"
+                    },
+                    {
+                        "name": "Renjing Xu"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.26944v1",
+                "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+                "updated": "2026-12-16T16:50:31Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.26944v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.26944v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating heterogeneous agents and jointly managing sensing, communication, computing, and control under changing task requirements and resource constraints remain key challenges. To address these challenges, this article presents an event-driven multi-agent framework for healthcare IoT that combines agent-side local intelligence with base-station-side global coordination. We introduce the framework's main characteristics, hierarchical architecture, and key enabling technologies, and discuss how large language models support task understanding and autonomous execution within local teams. We further examine dynamic team formation, task and resource orchestration, and world-model-enabled prediction, together with feedback-driven updates to models and strategy libraries. A healthcare monitoring case study is presented to demonstrate the effectiveness of the proposed framework in supporting local autonomy and intra-team resource coordination. Finally, open problems and future research directions are discussed.",
                 "category": [
                     {
-                        "@term": "hep-th",
+                        "@term": "cs.LG",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "quant-ph",
+                        "@term": "eess.SP",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-15T18:52:48Z",
-                "arxiv:comment": "76 pages, 18 figures, 1 table; ancillary data file included",
+                "published": "2026-12-16T16:50:31Z",
                 "arxiv:primary_category": {
-                    "@term": "hep-th"
+                    "@term": "cs.LG"
                 },
-                "author": {
-                    "name": "Tomer Hadad"
-                }
+                "author": [
+                    {
+                        "name": "Zhonghao Liu"
+                    },
+                    {
+                        "name": "Kangjie Feng"
+                    },
+                    {
+                        "name": "Mohammad Shikh-Bahaei"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.26939v1",
+                "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+                "updated": "2026-12-16T16:49:08Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.26939v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.26939v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Adapting large video models to robot world modeling requires action following and interaction consistency to persist over minutes. We present EtherWM, which adapts 33B MiniMax-H3 through explicit transition prediction and learned flow correction. A lightweight Motion Tower forecasts latent state changes from visual history and execution trajectories. Transition disagreement with H3's clean-video estimate yields an analytic denoising correction with learned strength. Corrected flow matching jointly trains the Motion Tower, correction gate, and H3 adapters while keeping the backbone frozen. Shared short-term references, a long-term archive, and generated-prefix training sustain this process across autoregressive chunks. On 200 held-out DROID and AgiBot episodes covering 110 seconds, EtherWM reaches 20.2 dB PSNR in the final 90-110-second window versus 17.6 for MiniWorld. Across 8,654 episodes, Trajectory Accuracy is 61.02 under cross-episode transfer versus 63.51 under matched pairing. EtherWM leads on five of seven WorldArena metrics and achieves a single-view score of 81.79 on WorldOracle-Core (AgiBot G2), the highest reported among 18 entries. Real-robot candidate-trajectory reranking with the same $\u03c0_{0.5}$ policy improves success over MiniWorld by 25 percentage points on both cloth placement and tabletop cleanup.",
+                "category": [
+                    {
+                        "@term": "cs.RO",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-16T16:49:08Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Shiqin Nie"
+                    },
+                    {
+                        "name": "Junyu Wu"
+                    },
+                    {
+                        "name": "Youyi Kou"
+                    },
+                    {
+                        "name": "Xiang Liu"
+                    },
+                    {
+                        "name": "Brian Qiu"
+                    },
+                    {
+                        "name": "Yinchen Tian"
+                    },
+                    {
+                        "name": "Baohua Yin"
+                    },
+                    {
+                        "name": "Jiajun Liu"
+                    },
+                    {
+                        "name": "Jingheng Ma"
+                    },
+                    {
+                        "name": "Shiji Zhou"
+                    },
+                    {
+                        "name": "Guocai Yao"
+                    },
+                    {
+                        "name": "Zhiwei Yu"
+                    },
+                    {
+                        "name": "Pengwei Wang"
+                    },
+                    {
+                        "name": "Zeyu Zhang"
+                    },
+                    {
+                        "name": "Zhaoxin Fan"
+                    },
+                    {
+                        "name": "Mengdi Xu"
+                    },
+                    {
+                        "name": "Miao Liu"
+                    },
+                    {
+                        "name": "TieLin Shi"
+                    },
+                    {
+                        "name": "Sen Cui"
+                    },
+                    {
+                        "name": "Changshui Zhang"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.26938v1",
+                "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
+                "updated": "2026-12-16T16:48:35Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.26938v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.26938v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Deep learning models for endoscopic image analysis must cope with degradations such as blur, noise and uneven illumination, which often affect only part of the frame. Robustness benchmarks in medical imaging, however, mostly corrupt the whole image and report only the impact on the task metric. They cannot tell whether the damage from a local degradation depends on its extent or position, how it alters a pretrained backbone's representation, or whether the feature drift is large enough to matter for the task. We address these questions with a spatially aware, feature-level robustness analysis. First, we propose a framework that applies synthetic corruptions within masks of controlled area and geometry and measures the feature drift inside and outside the corrupted region, without annotations. Then, to give this drift a task-level scale, we compare it with the certified feature-space radius of a linear head, within which no prediction can change, and derive worst-case bounds on the accuracy and Dice drop. Experiments on three backbones, two tasks, four fine-tuning settings and eight endoscopic datasets show that, at equal corrupted area, scattered corruptions cause more damage than peripheral ones, and that the drift is never confined to the corrupted region. Moreover, the bound is often vacuous with a frozen backbone but becomes informative under suitable fine-tuning. These results indicate that robustness should be evaluated beyond whole-image corruptions, and that our analysis can serve as a pre-deployment tool showing for which backbones and fine-tuning strategies the bound reflects the observed behavior.",
+                "category": [
+                    {
+                        "@term": "cs.CV",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-16T16:48:35Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "author": [
+                    {
+                        "name": "Alberto Dorizza"
+                    },
+                    {
+                        "name": "Giulia Marchiori Pietrosanti"
+                    },
+                    {
+                        "name": "Giulio Rossolini"
+                    },
+                    {
+                        "name": "Alessandro Biondi"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.26931v1",
+                "title": "2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design",
+                "updated": "2026-12-16T16:45:12Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.26931v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.26931v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in experimentally viable two-dimensional (2D) crystals remains challenging. In this connection, we discuss our Structural and Symmetry-constrained Two-Dimensional Crystal Generation (2D-S$^{2}$CG) framework, which is a diffusion-based scheme that generates 2D crystals while simultaneously enforcing layer-group symmetries and prescribed structural motifs. We apply 2D-S$^{2}$CG to the CuO$_2$ plane, Lieb lattice, and kagome lattice motifs, identifying over 1,000 structurally valid, unique, and stable candidates through a seven-stage prescreening. Following structural relaxation using machine-learning interatomic potentials, subsequent density functional theory relaxation confirms 70 structures that preserve or even enhance their layer-group symmetry. Band-structure calculations for selected candidates from each motif recover the characteristic expected electronic features associated with the prescribed lattices, while also revealing additional emergent features in some cases, demonstrating the feasibility of symmetry-preserving motif realization in 2D materials. 2D-S$^{2}$CG provides a foundation for future engineering of motif-derived electronic structures, including heterostructures based on the stacking and twisting of 2D layers.",
+                "category": [
+                    {
+                        "@term": "cond-mat.mtrl-sci",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "physics.comp-ph",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-16T16:45:12Z",
+                "arxiv:comment": "32 pages, 7 figures, 2 tables",
+                "arxiv:primary_category": {
+                    "@term": "cond-mat.mtrl-sci"
+                },
+                "author": [
+                    {
+                        "name": "Yi-Chun Hung"
+                    },
+                    {
+                        "name": "Ting-Wei Hsu"
+                    },
+                    {
+                        "name": "Qimin Yan"
+                    },
+                    {
+                        "name": "Arun Bansil"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.26930v1",
+                "title": "Improving Video Generation with Learned Dense Rewards",
+                "updated": "2026-12-16T16:44:51Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.26930v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.26930v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Reinforcement learning (RL) improves video generation, but a single clip-level reward provides little guidance about when and where errors occur. We introduce DenseReward, a framework that learns regional quality preferences and uses them to guide video post-training. We first study clip-level, temporal, and spatiotemporal credit assignment, demonstrating the benefits of preserving spatial and temporal quality differences during optimization. Then, we train a dense reward model from aligned short-window video comparisons to score both temporal windows and spatial crops. Finally, we propose spatiotemporal credit assignment methods tailored to DPO, DiffusionNFT, and reward-weighted DMD covering multiple post-training stages including offline preference optimization, on-policy RL, and reward-guided distillation. Experiments on Cosmos 3 Nano show that spatiotemporal credit assignment outperforms clip-level and temporal-only supervision across all three paradigms, achieving higher VBench T2V total scores and higher overall quality scores in GPT-6 Astra based evaluations on 346 difficult prompts.",
+                "category": {
+                    "@term": "cs.CV",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-16T16:44:51Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "author": [
+                    {
+                        "name": "Hongchi Xia"
+                    },
+                    {
+                        "name": "Zhonghao Wang"
+                    },
+                    {
+                        "name": "Xiang Li"
+                    },
+                    {
+                        "name": "Akash Gokul"
+                    },
+                    {
+                        "name": "Jinwei Gu"
+                    },
+                    {
+                        "name": "Chen-Hsuan Lin"
+                    },
+                    {
+                        "name": "Ming-Yu Liu"
+                    },
+                    {
+                        "name": "Qianli Ma"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.26924v1",
+                "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
+                "updated": "2026-12-16T16:42:10Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.26924v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.26924v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Nobody reads the code anymore, or soon nobody will. AI agents write it, other agents review it, and in a growing number of teams it ships without a person reading the diff. Researchers and practitioners respond by adapting code review, governance, and quality control so that a person stays in control of every change. We argue that, for business and consumer software, it is time to let go: stop guarding the code and price the remaining risk, as businesses price most other risks. How much checking a change needs should then depend on what its failure would cost. If we let go, human code review loses its point, technical debt needs a second look now that agents do the reading, and requirements debt becomes the one that people can manage. We propose three ways to measure requirements debt. We also describe an alternative to pull requests, where people agree on what the software should do and agents write and review the code. Software engineers then use independent evidence to check that the software meets its requirements. With these proposals, we aim to start a discussion about a fundamental change in software engineering. We expect software engineers to keep their jobs. Junior engineers would spend less time perfecting code and more time learning a domain.",
+                "category": [
+                    {
+                        "@term": "cs.SE",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.CY",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-16T16:42:10Z",
+                "arxiv:comment": "6 pages, submitted to the Communications of the ACM",
+                "arxiv:primary_category": {
+                    "@term": "cs.SE"
+                },
+                "author": [
+                    {
+                        "name": "Giuseppe Destefanis"
+                    },
+                    {
+                        "name": "Daniel Graziotin"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.26922v1",
+                "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+                "updated": "2026-12-16T16:41:07Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.26922v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.26922v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Looped language models enable latent reasoning by repeatedly applying a shared set of parameters, yet the implications of this design for safety remain largely unexplored. In particular, it is unclear whether parameter sharing across loops gives rise to shared safety mechanisms, and how repeated computation affects their robustness. In this work, we investigate the localization, stability, and robustness of safety-related neurons in looped language models. We extend neuron-level attacks to looped architectures by constructing a shared safety template, a compact set of refusal-related neurons aggregated across loops, and use it to analyze safety at the level of neurons, layers, and loops. By targeting only 0.8% of multilayer perceptron neurons, we achieve attack success rates (ASR) up to approximately 82%. Our results show that, despite parameter sharing, safety-related neurons differ substantially across loops in most evaluated models. Furthermore, we find that later loops can recover refusal behavior following interventions in earlier loops. To circumvent this recovery, we propose a targeted first-loop attack, increasing ASR by 35.9 to 57.7 percentage points in four of the five evaluated configurations. Our findings show that parameter sharing does not imply shared safety mechanisms across loops, and that the robustness of refusal recovery depends critically on architectural design, indicating a higher stability of models with a re-read design.",
+                "category": {
+                    "@term": "cs.LG",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-16T16:41:07Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": [
+                    {
+                        "name": "Alan \u0110ur\u0111evi\u0107"
+                    },
+                    {
+                        "name": "Petar \u0160tika"
+                    },
+                    {
+                        "name": "Laura Majer"
+                    },
+                    {
+                        "name": "Jona te Lintelo"
+                    },
+                    {
+                        "name": "Pin-Yu Chen"
+                    },
+                    {
+                        "name": "Stjepan Picek"
+                    }
+                ]
             }
         ]
     }
