@@ -5,306 +5,284 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-21T01:45:36Z",
+        "updated": "2026-12-21T08:15:54Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "659271",
+        "opensearch:totalResults": "659885",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.29448v1",
-                "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-                "updated": "2026-12-17T18:59:58Z",
+                "id": "http://arxiv.org/abs/2612.31363v1",
+                "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+                "updated": "2026-12-18T18:59:56Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.29448v1",
+                        "@href": "https://arxiv.org/abs/2612.31363v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.29448v1",
+                        "@href": "https://arxiv.org/pdf/2612.31363v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.",
+                "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
                 "category": {
                     "@term": "cs.CV",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-17T18:59:58Z",
-                "arxiv:comment": "AAAI'27 Main Conference",
+                "published": "2026-12-18T18:59:56Z",
+                "arxiv:comment": "25 pages, 10 figures, 6 tables. Project page: https://dekuliutesla.github.io/delta3r.github.io/",
                 "arxiv:primary_category": {
                     "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Connor Dunlop"
+                        "name": "Yang Liu"
                     },
                     {
-                        "name": "Pinar Yanardag"
+                        "name": "Zhenwei Wang"
+                    },
+                    {
+                        "name": "Yijia Guo"
+                    },
+                    {
+                        "name": "Pengfei Wang"
+                    },
+                    {
+                        "name": "Chenjie Cao"
+                    },
+                    {
+                        "name": "Junta Wu"
+                    },
+                    {
+                        "name": "Penghao Zhao"
+                    },
+                    {
+                        "name": "Jinhao Zhang"
+                    },
+                    {
+                        "name": "Junran Peng"
+                    },
+                    {
+                        "name": "Tengfei Wang"
+                    },
+                    {
+                        "name": "Chunchao Guo"
+                    },
+                    {
+                        "name": "Zhaoxiang Zhang"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.29447v1",
-                "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-                "updated": "2026-12-17T18:59:58Z",
+                "id": "http://arxiv.org/abs/2612.31362v1",
+                "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+                "updated": "2026-12-18T18:59:52Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.29447v1",
+                        "@href": "https://arxiv.org/abs/2612.31362v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.29447v1",
+                        "@href": "https://arxiv.org/pdf/2612.31362v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\\times$ faster exact search on CPU and $3.1\\times$ faster on GPU, with a $10\\times$ smaller index.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-17T18:59:58Z",
-                "arxiv:comment": "ICLR 2027",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Shravan Venkatraman"
-                    },
-                    {
-                        "name": "Abdelrahman Shaker"
-                    },
-                    {
-                        "name": "Rao Muhammad Anwer"
-                    },
-                    {
-                        "name": "Salman Khan"
-                    },
-                    {
-                        "name": "Fahad Khan"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.29446v1",
-                "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-                "updated": "2026-12-17T18:59:57Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.29446v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.29446v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
+                "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
                 "category": {
                     "@term": "cs.CV",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-17T18:59:57Z",
-                "arxiv:comment": "Accepted at ICLR 2027. Project page: https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/",
+                "published": "2026-12-18T18:59:52Z",
+                "arxiv:comment": "A handbook. 662 pages, 163 figures, 78 tables. Project page: https://spatial-agi.github.io",
                 "arxiv:primary_category": {
                     "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Ritesh Thawkar"
+                        "name": "Shengqiong Wu"
                     },
                     {
-                        "name": "Sara Ghaboura"
+                        "name": "Yu Zhao"
                     },
                     {
-                        "name": "Omkar Thawakar"
+                        "name": "Tianjie Ju"
                     },
                     {
-                        "name": "Salman Khan"
+                        "name": "Jundong Xu"
                     },
                     {
-                        "name": "Fahad Shahbaz Khan"
+                        "name": "Bobo Li"
                     },
                     {
-                        "name": "Jorma Laaksonen"
+                        "name": "Jingkang Yang"
                     },
                     {
-                        "name": "Rao Muhammad Anwer"
+                        "name": "Shulin Tian"
+                    },
+                    {
+                        "name": "Daoan Zhang"
+                    },
+                    {
+                        "name": "Yanguang Zhao"
+                    },
+                    {
+                        "name": "Xuan Ju"
+                    },
+                    {
+                        "name": "Haoyu Zhao"
+                    },
+                    {
+                        "name": "Yuchen Zhou"
+                    },
+                    {
+                        "name": "Xiangtai Li"
+                    },
+                    {
+                        "name": "Zhedong Zheng"
+                    },
+                    {
+                        "name": "Joy Hsu"
+                    },
+                    {
+                        "name": "Xin Kong"
+                    },
+                    {
+                        "name": "Ruining Li"
+                    },
+                    {
+                        "name": "Cheng Zhang"
+                    },
+                    {
+                        "name": "Chengzu Li"
+                    },
+                    {
+                        "name": "Jiafei Duan"
+                    },
+                    {
+                        "name": "Yu Bryan Zhou"
+                    },
+                    {
+                        "name": "Kenneth Li"
+                    },
+                    {
+                        "name": "Chuanxia Zheng"
+                    },
+                    {
+                        "name": "Lei Cui"
+                    },
+                    {
+                        "name": "Furu Wei"
+                    },
+                    {
+                        "name": "Elisa Ricci"
+                    },
+                    {
+                        "name": "Nanyun Peng"
+                    },
+                    {
+                        "name": "Paul Pu Liang"
+                    },
+                    {
+                        "name": "Ziwei Liu"
+                    },
+                    {
+                        "name": "Heng Ji"
+                    },
+                    {
+                        "name": "Steven K. Feiner"
+                    },
+                    {
+                        "name": "Kai-Wei Chang"
+                    },
+                    {
+                        "name": "Jianfei Cai"
+                    },
+                    {
+                        "name": "Jiebo Luo"
+                    },
+                    {
+                        "name": "Yong Jae Lee"
+                    },
+                    {
+                        "name": "Nicu Sebe"
+                    },
+                    {
+                        "name": "Andrew J. Davison"
+                    },
+                    {
+                        "name": "Ming-Hsuan Yang"
+                    },
+                    {
+                        "name": "Hao Fei"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.29443v1",
-                "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
-                "updated": "2026-12-17T18:59:51Z",
+                "id": "http://arxiv.org/abs/2612.31361v1",
+                "title": "CaRP: Confidence and Reliability in Parsing",
+                "updated": "2026-12-18T18:59:47Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.29443v1",
+                        "@href": "https://arxiv.org/abs/2612.31361v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.29443v1",
+                        "@href": "https://arxiv.org/pdf/2612.31361v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity. The benchmark provides scene-level splits and fixed evaluation protocols across multiple source-view counts. We also propose Wild-NVS, a feed-forward model that synthesizes target views from latent representations. It combines bottlenecked appearance conditioning with a learned transient prediction head that guides source-feature suppression before decoding. Experiments on Wild-NVS and PhotoTourism demonstrate consistent improvements over existing deterministic feed-forward methods for in-the-wild NVS, with improved appearance modeling and reduced transient artifacts. Our models and dataset will be made public.",
+                "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.\n  We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For blocks, we use normalized character similarity for calibration and apply a similarity threshold to identify errors.\n  Reviewing words with confidence below 0.95 would have flagged 36.17% of scored words and missed 16.82% of observed word errors for one parser. For another, the same cutoff would have flagged 0.19% of scored words and missed 96.05% of errors.",
                 "category": {
-                    "@term": "cs.CV",
+                    "@term": "cs.LG",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-17T18:59:51Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Jameel Hassan"
-                    },
-                    {
-                        "name": "Vishal M. Patel"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.29439v1",
-                "title": "The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets",
-                "updated": "2026-12-17T18:59:43Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.29439v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.29439v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Characterisations of sodium (Na) in exoplanets are nearly synonymous with transit spectroscopy of the 589\\,nm doublet. Meanwhile in thermal emission, the lower planet-to-star flux contrast in the optical makes the doublet challenging to probe. At higher temperatures, however, additional atomic transitions become accessible in the near-infrared where the flux contrast is more favourable. To investigate the feasibility of detecting Na in exoplanetary atmospheres via emission spectroscopy in the near-infrared. We analyse previously published IGRINS dayside observations of the hot giant exoplanets WASP-77\\,A\\,b, WASP-121\\,b and WASP-189\\,b, and apply the cross-correlation method to search for Na signals in the $H$ and $K$-bands. In addition to H$_2$O and CO detected on all three planets, we find Na emission signals in the atmospheres of the ultra-hot Jupiters WASP-121\\,b and WASP-189\\,b, but not in the hot Jupiter WASP-77\\,A\\,b. While H$_2$O and CO are well-matched by forward models, the observed Na signals are both stronger than expected and redshifted. While the continuous wavelength coverage of IGRINS enables two prominent Na near-infrared doublets at 2.207 and 2.337\\,$\u03bc$m to be detected, similar observations with CRIRES+ in K2166 mode notably cannot reproduce the Na detection on WASP-121b due to key spectral features falling in wavelength gaps. Dayside observations of Na spectral features in the near-infrared provide an alternative avenue for probing Na in exoplanets beyond the 589\\,nm doublet. This novel characterisation of Na lines forming deeper in the atmosphere where ionisation and NLTE effects are less significant opens new possibilities for learning about planetary climate, composition, and chemistry.",
-                "category": {
-                    "@term": "astro-ph.EP",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-17T18:59:43Z",
-                "arxiv:comment": "6 pages, 5 figures, submitted to A&A",
-                "arxiv:primary_category": {
-                    "@term": "astro-ph.EP"
-                },
-                "author": [
-                    {
-                        "name": "Stefan Pelletier"
-                    },
-                    {
-                        "name": "David Ehrenreich"
-                    },
-                    {
-                        "name": "Michael R. Line"
-                    },
-                    {
-                        "name": "Valentina Vaulato"
-                    },
-                    {
-                        "name": "Matteo Brogi"
-                    },
-                    {
-                        "name": "Krishna Kanumalla"
-                    },
-                    {
-                        "name": "Jorge A. S\u00e0nchez"
-                    },
-                    {
-                        "name": "Peter C. B. Smith"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.29437v1",
-                "title": "Joint Discrete Diffusion",
-                "updated": "2026-12-17T18:59:35Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.29437v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.29437v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a $1.7\\times$ slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly $1.2\\times$ faster --- tasks where sampling multiple tokens per step is inherently difficult.",
-                "category": [
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CL",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-17T18:59:35Z",
-                "arxiv:comment": "Accepted at ICLR 2027. Code: https://github.com/yhsure/joint-discrete-diffusion",
+                "published": "2026-12-18T18:59:47Z",
                 "arxiv:primary_category": {
                     "@term": "cs.LG"
                 },
                 "author": [
                     {
-                        "name": "Andreas Bjerregaard"
+                        "name": "Morgan Fung"
                     },
                     {
-                        "name": "Ole Winther"
+                        "name": "Mohammed Wazir Adain"
+                    },
+                    {
+                        "name": "Ritvik Pandey"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.29435v1",
-                "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-                "updated": "2026-12-17T18:59:19Z",
+                "id": "http://arxiv.org/abs/2612.31360v1",
+                "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+                "updated": "2026-12-18T18:59:31Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.29435v1",
+                        "@href": "https://arxiv.org/abs/2612.31360v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.29435v1",
+                        "@href": "https://arxiv.org/pdf/2612.31360v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression, versus 28% for a parameter-matched Bernoulli mixture. On frozen BitDance-B and H, the gated eight-channel head generates single images about four times as fast as official 20-step diffusion on an RTX 4090 at a cost of about one ImageNet-1k FID point.",
+                "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each reference into the target view. These projections form two complementary conditioning inputs: a merged query warp (Q-Warp) providing a target-aligned estimate, and separate reference warps (R-Warps) retaining view-specific details and disagreements that merging would discard. WEAVE combines these inputs with the original references to resolve cross-view discrepancies and synthesize the missing content. Experiments on MegaDepth and RealBench show consistent improvements with both MM-DiT and U-Net backbones. WEAVE achieves state-of-the-art reconstruction performance on both benchmarks, outperforming scene-finetuned methods on RealBench without test-time optimization.",
                 "category": [
                     {
                         "@term": "cs.CV",
@@ -315,210 +293,689 @@
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-17T18:59:19Z",
-                "arxiv:comment": "25 pages, 9 figures, 22 tables",
+                "published": "2026-12-18T18:59:31Z",
+                "arxiv:comment": "Accepted to ICLR 2027. Project page: https://plan-lab.github.io/weave",
                 "arxiv:primary_category": {
                     "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Zehao Chen"
+                        "name": "Kiet A. Nguyen"
                     },
                     {
-                        "name": "Guojun Liu"
+                        "name": "Aneesh Vartakavi"
+                    },
+                    {
+                        "name": "Serdar Cellat"
+                    },
+                    {
+                        "name": "Ismini Lourentzou"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.29429v1",
-                "title": "Hybrid Analytic Differentiability for Physics Simulation",
-                "updated": "2026-12-17T18:58:36Z",
+                "id": "http://arxiv.org/abs/2612.31359v1",
+                "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+                "updated": "2026-12-18T18:58:48Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.29429v1",
+                        "@href": "https://arxiv.org/abs/2612.31359v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.29429v1",
+                        "@href": "https://arxiv.org/pdf/2612.31359v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over accelerations, for which the resulting dynamics are analytically differentiable. In practice, however, MuJoCo XLA, which implements MuJoCo in the tensor framework JAX, differentiates its constraint solve in reverse mode by unrolling a fixed number of solver iterations. This differentiates the path the solver took rather than the solution it reached, with memory cost that grows with the iteration count, and empirically requires further modification to obtain stable and useful gradients. We introduce \\emph{hybrid analytic differentiability}, which composes implicit differentiation, auto-differentiation, and custom analytic derivatives to compute gradients of the full MuJoCo simulation step. Implicit differentiation of the converged solution takes one linear solve with the forward solver's own Hessian, at constant memory. Autodiff covers the loop-free kernels and the replayed contact geometry, while custom analytic derivatives handle kinematic and inertial tree recursions, where autodiff misses. Without modifying the forward dynamics in either code or formulation, we implement an efficient opt-in backward pass for MuJoCo Warp, a GPU-batched rewrite of MuJoCo in NVIDIA Warp, a framework that defines a kernel domain-specific language for physical simulation. Our experiments demonstrate their use in initial value problems, trajectory optimization, and system identification.",
+                "summary": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.",
+                "category": {
+                    "@term": "cs.RO",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-18T18:58:48Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Yifan Lin"
+                    },
+                    {
+                        "name": "Bowen Li"
+                    },
+                    {
+                        "name": "Ziyong Ma"
+                    },
+                    {
+                        "name": "Patrick Yin"
+                    },
+                    {
+                        "name": "Wenshan Wang"
+                    },
+                    {
+                        "name": "Sebastian Scherer"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.31356v1",
+                "title": "Optimal Sequential Calibration",
+                "updated": "2026-12-18T18:58:13Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.31356v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.31356v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We exactly characterize the minimax exponent $\u03b3^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\\ell_1$ calibration error is at most $T^{\u03b3^*+o(1)}$ in expectation and with high probability. It randomizes over at most two forecasts per round, takes logarithmic time per round in the worst case and uses $O(T^{1/3})$ space through round $T$.\n  We next construct an oblivious adversary that forces expected error of at least $T^{\u03b3^*-o(1)}$, even if the forecaster knows the joint distribution of the outcome probabilities in advance and sees each probability before forecasting. Thus adaptivity does not change the minimax calibration exponent.\n  Finally, by deriving and analyzing two further characterizations of $\u03b3^*$, we show that \\[\n  0.58008 < \u03b3^* < 0.60791 . \\]",
+                "category": {
+                    "@term": "cs.LG",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-18T18:58:13Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": {
+                    "name": "Georgy Noarov"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.31350v1",
+                "title": "Tracing Semantic Table Annotations at Scale with MammoTab 2026",
+                "updated": "2026-12-18T18:55:17Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.31350v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.31350v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We present MammoTab 2026 (v3.0 alpha), a dataset of 1,640,075 English Wikipedia tables for semantic table interpretation. Its annotations link 43,244,466 cells to Wikidata entities, assign classes to 1,903,853 columns and specify Wikidata properties for 524,932 ordered pairs of columns. The dataset contains 1.67 times as many tables as the 2022 edition and 1.95 times as many as the 2025 edition. Earlier editions relied on Wikipedia links spanning entire cells to identify entities. The 2026 edition also uses repeated mentions and column context to resolve unlinked or ambiguous names. Each table record includes the cell text, retained links, entity resolution decisions and direct type information. We used these records to examine whether agreement with Wikipedia and Wikidata is sufficient to establish semantic correctness. In a retrospective experiment, we masked Wikipedia links on validation pages. Using other occurrences of the same name, we predicted entities for 34.83% of eligible repeated mentions. Of these predictions, 99.94% matched the hidden entities and all coincided with direct title lookup. In a separate AI-assisted review, we judged 46 of 301 previously flagged property assignments incompatible with the roles of the columns, even though Wikidata supported each property for a majority of eligible entity pairs. MammoTab thus enables researchers to examine where annotations agree with the source data yet misrepresent the table's meaning. Estimating accuracy across the dataset requires independent human assessment.",
+                "category": {
+                    "@term": "cs.DB",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-18T18:55:17Z",
+                "arxiv:comment": "33 pages, 6 figures, 14 tables",
+                "arxiv:primary_category": {
+                    "@term": "cs.DB"
+                },
+                "author": {
+                    "name": "Marco Cremaschi"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.31348v1",
+                "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+                "updated": "2026-12-18T18:54:15Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.31348v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.31348v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimensionality reduction techniques construct models by preserving structure in the measured high-dimensional data along low-dimensional spaces. However, the nonlinearities can produce excess distortions that lead to model parameters that are difficult to interpret, and to inaccurate predictions for new out-of-distribution (OOD) data from previously unseen conditions. We address these limitations through a process we term Structural Curvature Decomposition (SCD). SCD produces a mathematically complete decomposition of all distortions in dimensionality reduction, and selectively regularizes them to model and extrapolate the structure of not only the data, but also of the underlying physical processes that generate the data for accurate OOD prediction. To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outperforms other methods in predicting gene expression profiles in unseen conditions and time points, and more importantly it provides consistent latent embeddings that preserving both local and global structure, and recovers known single-gene and gene program drivers. Broadly, we anticipate that applying SCD to data-driven models will enable more robust, predictive, and generalizable models in any high-dimensional system with emergent low-dimensional behavior.",
+                "category": [
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.DG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "q-bio.GN",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-18T18:54:15Z",
+                "arxiv:comment": "17 pages, 5 figures. https://github.com/jtest154/scdae for code; https://github.com/jtest154/scdae_paper to duplicate analysis of this paper",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": [
+                    {
+                        "name": "Jason Z. Kim"
+                    },
+                    {
+                        "name": "Nicolas Perrin-Gilbert"
+                    },
+                    {
+                        "name": "Erkan Narmanli"
+                    },
+                    {
+                        "name": "Alexandre Lanau"
+                    },
+                    {
+                        "name": "Philippe Martin"
+                    },
+                    {
+                        "name": "Christopher R. Myers"
+                    },
+                    {
+                        "name": "Itai Cohen"
+                    },
+                    {
+                        "name": "Joshua J. Waterfall"
+                    },
+                    {
+                        "name": "James P. Sethna"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.31345v1",
+                "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+                "updated": "2026-12-18T18:53:37Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.31345v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.31345v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50$\\times$ faster than prior methods with extensive reasoning.",
                 "category": [
                     {
                         "@term": "cs.RO",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cs.LG",
+                        "@term": "cs.AI",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-17T18:58:36Z",
-                "arxiv:comment": "27 pages, 8 figures, 2 tables",
+                "published": "2026-12-18T18:53:37Z",
+                "arxiv:comment": "Project page: https://auro-rua.github.io/",
                 "arxiv:primary_category": {
                     "@term": "cs.RO"
                 },
                 "author": [
                     {
-                        "name": "Eliot Xing"
+                        "name": "Rui Li"
                     },
                     {
-                        "name": "Eric Heiden"
+                        "name": "Zexin He"
                     },
                     {
-                        "name": "Miles Macklin"
+                        "name": "Chengkai Jin"
+                    },
+                    {
+                        "name": "Zhi Hou"
+                    },
+                    {
+                        "name": "Xingang Pan"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.29424v1",
-                "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-                "updated": "2026-12-17T18:58:00Z",
+                "id": "http://arxiv.org/abs/2612.31343v1",
+                "title": "Flexible quantum error correction in silicon",
+                "updated": "2026-12-18T18:53:17Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.29424v1",
+                        "@href": "https://arxiv.org/abs/2612.31343v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.29424v1",
+                        "@href": "https://arxiv.org/pdf/2612.31343v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead.",
+                "summary": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
                 "category": {
-                    "@term": "cs.AI",
+                    "@term": "quant-ph",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-17T18:58:00Z",
-                "arxiv:comment": "26 pages, 9 figures, 7 tables. Project page: https://lab.einsia.ai/frontiercutbench",
+                "published": "2026-12-18T18:53:17Z",
                 "arxiv:primary_category": {
-                    "@term": "cs.AI"
+                    "@term": "quant-ph"
                 },
                 "author": [
                     {
-                        "name": "Qingle Liu"
+                        "name": "IBM Silicon Spin Qubit Team"
                     },
                     {
-                        "name": "Chunyu Liu"
+                        "name": "Michael Abraham"
                     },
                     {
-                        "name": "Wenyi Li"
+                        "name": "Edwin Acuna"
                     },
                     {
-                        "name": "Deyao Hong"
+                        "name": "Moonmoon Akmal"
                     },
                     {
-                        "name": "Yong Yan"
+                        "name": "Carter Andrews"
                     },
                     {
-                        "name": "Kaicheng Yang"
+                        "name": "Hussein P. Anton"
                     },
                     {
-                        "name": "Kaituo Feng"
+                        "name": "Katherine M. Beech"
                     },
                     {
-                        "name": "Mingju Gao"
+                        "name": "Aaron J. Bluestone"
                     },
                     {
-                        "name": "Zheng Jiang"
+                        "name": "Jacob Z. Blumoff"
                     },
                     {
-                        "name": "Yizhe Chi"
+                        "name": "Matthew G. Borselli"
                     },
                     {
-                        "name": "Youjie Zheng"
+                        "name": "Brydon Boyd"
                     },
                     {
-                        "name": "Zhikai Wang"
+                        "name": "Jacob T. Boyer"
                     },
                     {
-                        "name": "Jinxi Li"
+                        "name": "Peter D. Brewer"
                     },
                     {
-                        "name": "Cheng Qian"
+                        "name": "Steven L. Brown"
                     },
                     {
-                        "name": "Shulin Tian"
+                        "name": "Joseph D. Broz"
                     },
                     {
-                        "name": "Bingxiang He"
+                        "name": "Steven S. Bui"
                     },
                     {
-                        "name": "Xiangyang Wang"
+                        "name": "Tyler A. Cain"
                     },
                     {
-                        "name": "Lang Feng"
+                        "name": "John B. Carpenter"
                     },
                     {
-                        "name": "Siqi Zhong"
+                        "name": "Stephen Carr"
                     },
                     {
-                        "name": "Qiran Liu"
+                        "name": "Brittany E. Carter"
                     },
                     {
-                        "name": "Calvin Xiao"
+                        "name": "Faustin W. Carter"
                     },
                     {
-                        "name": "Kaisen Yang"
+                        "name": "Matthew D. Chambers"
                     },
                     {
-                        "name": "Huan-ang Gao"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.29421v1",
-                "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-                "updated": "2026-12-17T18:57:40Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.29421v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
+                        "name": "James M. Chappell"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.29421v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
+                        "name": "Kevin C. Chen"
                     },
                     {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
+                        "name": "Maxwell D. Choi"
                     },
                     {
-                        "@term": "cs.CL",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-17T18:57:40Z",
-                "arxiv:comment": "21 pages with 16 figures and 9 tables; project page at https://3dlg-hcvc.github.io/atom/",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Tommaso Galliena"
+                        "name": "Matthew N. H. Chow"
                     },
                     {
-                        "name": "Austin T. Wang"
+                        "name": "Justin E. Christensen"
                     },
                     {
-                        "name": "Angel X. Chang"
+                        "name": "Aaron M. Chronister"
+                    },
+                    {
+                        "name": "Andrew M. Clapper"
+                    },
+                    {
+                        "name": "Abigail A. Coker"
+                    },
+                    {
+                        "name": "Michael D. Cornelius"
+                    },
+                    {
+                        "name": "Gregory M. Crosswhite"
+                    },
+                    {
+                        "name": "Garrison M. Crouch"
+                    },
+                    {
+                        "name": "Stanislav Culaclii"
+                    },
+                    {
+                        "name": "Erik S. Daniel"
+                    },
+                    {
+                        "name": "Dominic Daprano"
+                    },
+                    {
+                        "name": "John K. David"
+                    },
+                    {
+                        "name": "Genalyn S. Devera"
+                    },
+                    {
+                        "name": "J. P. Dodson"
+                    },
+                    {
+                        "name": "Charles R. Elliott"
+                    },
+                    {
+                        "name": "Kevin Eng"
+                    },
+                    {
+                        "name": "Colin P. Feeney"
+                    },
+                    {
+                        "name": "David J. Fialkow"
+                    },
+                    {
+                        "name": "Dylan H. Finestone"
+                    },
+                    {
+                        "name": "Micha N. Fireman"
+                    },
+                    {
+                        "name": "Bryan H. Fong"
+                    },
+                    {
+                        "name": "Trevor M. Fowler"
+                    },
+                    {
+                        "name": "Richie Y. Fu"
+                    },
+                    {
+                        "name": "Zachary A. Geiger"
+                    },
+                    {
+                        "name": "Bradley W. Greene"
+                    },
+                    {
+                        "name": "Rafael Guerra Fuentes"
+                    },
+                    {
+                        "name": "Hrayr K. Gurgenian"
+                    },
+                    {
+                        "name": "Alex Hamill"
+                    },
+                    {
+                        "name": "Brooke M. Hardesty"
+                    },
+                    {
+                        "name": "Jim W. Harrington"
+                    },
+                    {
+                        "name": "Ben M. Harrison"
+                    },
+                    {
+                        "name": "Alex Hirman"
+                    },
+                    {
+                        "name": "Donald A. Hitko"
+                    },
+                    {
+                        "name": "Dominic M. Holloman"
+                    },
+                    {
+                        "name": "Daniel R. Hulbert"
+                    },
+                    {
+                        "name": "Jake M. Hundley"
+                    },
+                    {
+                        "name": "Eric B. Isaacs"
+                    },
+                    {
+                        "name": "Clayton A. C. Jackson"
+                    },
+                    {
+                        "name": "Paul C. Jerger"
+                    },
+                    {
+                        "name": "Barry Johnson"
+                    },
+                    {
+                        "name": "Aaron M. Jones"
+                    },
+                    {
+                        "name": "Michael P. Jura"
+                    },
+                    {
+                        "name": "Adour V. Kabakian"
+                    },
+                    {
+                        "name": "Tyler Keating"
+                    },
+                    {
+                        "name": "Joseph Kerckhoff"
+                    },
+                    {
+                        "name": "Andrey A. Kiselev"
+                    },
+                    {
+                        "name": "Patrick W. Krantz"
+                    },
+                    {
+                        "name": "Thaddeus D. Ladd"
+                    },
+                    {
+                        "name": "Sanaaya Lakdawala"
+                    },
+                    {
+                        "name": "Elias Lawson-Fox"
+                    },
+                    {
+                        "name": "Alwina R. Liu"
+                    },
+                    {
+                        "name": "Manny R. Macias"
+                    },
+                    {
+                        "name": "Theodore K. Macioce"
+                    },
+                    {
+                        "name": "Ryan M. Martin"
+                    },
+                    {
+                        "name": "Daniel S. Matic"
+                    },
+                    {
+                        "name": "Gavin C. Mazur"
+                    },
+                    {
+                        "name": "Ryan McGeehan"
+                    },
+                    {
+                        "name": "Olivia F. Means"
+                    },
+                    {
+                        "name": "Austin E. Meyer"
+                    },
+                    {
+                        "name": "Ivan Milosavljevic"
+                    },
+                    {
+                        "name": "Samuel Mumford"
+                    },
+                    {
+                        "name": "Tina Niknejad"
+                    },
+                    {
+                        "name": "Rebecca N. Nishide"
+                    },
+                    {
+                        "name": "Travis J. Norton"
+                    },
+                    {
+                        "name": "Andrew Pan"
+                    },
+                    {
+                        "name": "Winston Pouse"
+                    },
+                    {
+                        "name": "Eric M. Prophet"
+                    },
+                    {
+                        "name": "Megan Quach"
+                    },
+                    {
+                        "name": "Matthew D. Reed"
+                    },
+                    {
+                        "name": "Marcus D. Rentie"
+                    },
+                    {
+                        "name": "Alec T. Roberson"
+                    },
+                    {
+                        "name": "Zechariah Rogers"
+                    },
+                    {
+                        "name": "Golam Sabbir"
+                    },
+                    {
+                        "name": "Spencer A. Sager"
+                    },
+                    {
+                        "name": "Christopher D. Sanborn"
+                    },
+                    {
+                        "name": "Jonathan S. Sanchez"
+                    },
+                    {
+                        "name": "Rachel H. Sarmiento"
+                    },
+                    {
+                        "name": "Christian J. Schnaible"
+                    },
+                    {
+                        "name": "Cole Scott"
+                    },
+                    {
+                        "name": "Shay M. Seguin"
+                    },
+                    {
+                        "name": "Aaron Smith"
+                    },
+                    {
+                        "name": "Daniel E. Smith"
+                    },
+                    {
+                        "name": "James D. Soash"
+                    },
+                    {
+                        "name": "Kevin C. Staley"
+                    },
+                    {
+                        "name": "Andrea F. Su"
+                    },
+                    {
+                        "name": "June Suh"
+                    },
+                    {
+                        "name": "Bo Sun"
+                    },
+                    {
+                        "name": "Christopher M. Swank"
+                    },
+                    {
+                        "name": "Noah Swimmer"
+                    },
+                    {
+                        "name": "Mariano J. Taboada"
+                    },
+                    {
+                        "name": "Bryan J. Thomas"
+                    },
+                    {
+                        "name": "Yessica Torres"
+                    },
+                    {
+                        "name": "Alan Tran"
+                    },
+                    {
+                        "name": "Ivan Tran"
+                    },
+                    {
+                        "name": "Tommy P. Tran"
+                    },
+                    {
+                        "name": "James R. van Meter"
+                    },
+                    {
+                        "name": "Franklin Vartanian"
+                    },
+                    {
+                        "name": "Daniel Volya"
+                    },
+                    {
+                        "name": "Annette L. Wagner"
+                    },
+                    {
+                        "name": "Daniel R. Ward"
+                    },
+                    {
+                        "name": "Aaron J. Weinstein"
+                    },
+                    {
+                        "name": "Abigail L. Wessels"
+                    },
+                    {
+                        "name": "Thomas V. Westrick"
+                    },
+                    {
+                        "name": "Evan T. White"
+                    },
+                    {
+                        "name": "Randall M. White"
+                    },
+                    {
+                        "name": "Parker Williams"
+                    },
+                    {
+                        "name": "Catrina E. Wilson"
+                    },
+                    {
+                        "name": "Courtney P. Wilt"
+                    },
+                    {
+                        "name": "Matthew C. Wingert"
+                    },
+                    {
+                        "name": "Jacob H. Yeh"
+                    },
+                    {
+                        "name": "Clifford S. YoungSciortino"
+                    },
+                    {
+                        "name": "Andrew Ziegler"
                     }
                 ]
             }
