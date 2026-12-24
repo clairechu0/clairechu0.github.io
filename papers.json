@@ -5,430 +5,517 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-23T21:45:58Z",
+        "updated": "2026-12-24T09:43:55Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "661771",
+        "opensearch:totalResults": "662333",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.37755v1",
-                "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
-                "updated": "2026-12-22T18:59:59Z",
+                "id": "http://arxiv.org/abs/2612.39768v1",
+                "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+                "updated": "2026-12-23T18:59:52Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.37755v1",
+                        "@href": "https://arxiv.org/abs/2612.39768v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.37755v1",
+                        "@href": "https://arxiv.org/pdf/2612.39768v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same local filters, the receptive field grows with every pass, with no additional layers or parameters. We introduce Looped ConvNeXt, a ConvNeXt V2 backbone in which we choose, stage by stage, how many distinct blocks to learn and how often to apply them. At comparable parameter counts, Looped ConvNeXt outperforms the strongest ViT we evaluate on ImageNet-1K at every pass count from one to six. At roughly 10 GFLOPs per image, our 12M-parameter model achieves 81.53% top-1 accuracy, compared with 79.50% for the looped ViT. Under DINO self-supervision, our 3.39M-parameter backbone achieves higher $k$-NN accuracy (67.72% vs. 66.66%) with 38% fewer inference FLOPs. For class-conditional ImageNet generation at $256 \\times 256$, our 104M-parameter ConvNeXt outperforms a parameter-matched looped SiT both without classifier-free guidance (18.93 vs. 24.97) and with guidance (3.80 vs. 4.67).",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-22T18:59:59Z",
-                "arxiv:comment": "Project page: https://looped-convnext.github.io/",
+                "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+                "category": [
+                    {
+                        "@term": "cs.RO",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "eess.SY",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-23T18:59:52Z",
+                "arxiv:comment": "19 pages, 9 figures, 18 tables",
                 "arxiv:primary_category": {
-                    "@term": "cs.CV"
+                    "@term": "cs.RO"
                 },
                 "author": [
                     {
-                        "name": "Chaohao Yang"
+                        "name": "Yen-Jen Wang"
                     },
                     {
-                        "name": "Jin Hong Moon"
+                        "name": "Shuying Deng"
                     },
                     {
-                        "name": "Anand Bhattad"
+                        "name": "Haozhe Jiang"
+                    },
+                    {
+                        "name": "S. Shankar Sastry"
+                    },
+                    {
+                        "name": "Haozhi Qi"
+                    },
+                    {
+                        "name": "Pieter Abbeel"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.37745v1",
-                "title": "Learning to Control Topological Correlations in Superconducting Neural Fields",
-                "updated": "2026-12-22T18:59:13Z",
+                "id": "http://arxiv.org/abs/2612.39766v1",
+                "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+                "updated": "2026-12-23T18:59:41Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.37745v1",
+                        "@href": "https://arxiv.org/abs/2612.39766v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.37745v1",
+                        "@href": "https://arxiv.org/pdf/2612.39766v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "We control vortex pairing in simulated multiterminal Josephson junction arrays while keeping the distribution of global coherence close to a prescribed target. A neural controller inspects each phase configuration before choosing a perturbation. Its task is to set how often every possible pairing of vortices and antivortices requires at least one long link. Near the ordering crossover, the controller can make this event more frequent in fields of lower coherence or reverse the ordering. For both requests at two gate settings, simultaneous error bounds establish an advantage over every field-independent mixture of the same perturbations. An affine softmax controller with the same inputs performs comparably. The policies transfer between gates at the tested array size and crossover scale. Changing the size or temperature reduces their accuracy. We also prove an exact limit on inference from a binary phase measurement. Local readings predict vortex activity, yet reflection symmetry hides the direction of circulation even from a complete ideal binary snapshot. The array thus provides a model for topological neural network field theory in which the measurement limits and the attainable control can both be quantified.",
+                "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
                 "category": [
                     {
-                        "@term": "cond-mat.supr-con",
+                        "@term": "cs.CL",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cond-mat.stat-mech",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "quant-ph",
+                        "@term": "cs.SE",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-22T18:59:13Z",
-                "arxiv:comment": "75 pages, 41 figures including the Supplemental Material. Ancillary files include a trained controller, a field generator, summary data and statistical checks",
+                "published": "2026-12-23T18:59:41Z",
+                "arxiv:comment": "Project page: https://website-bench.com/",
                 "arxiv:primary_category": {
-                    "@term": "cond-mat.supr-con"
+                    "@term": "cs.CL"
+                },
+                "author": [
+                    {
+                        "name": "Yuxuan Zhang"
+                    },
+                    {
+                        "name": "Yiwen Xie"
+                    },
+                    {
+                        "name": "Haoxiang Cao"
+                    },
+                    {
+                        "name": "Shaoyong Li"
+                    },
+                    {
+                        "name": "Hao Zhang"
+                    },
+                    {
+                        "name": "Dingjie Song"
+                    },
+                    {
+                        "name": "Junwen Miao"
+                    },
+                    {
+                        "name": "Tianlin Qu"
+                    },
+                    {
+                        "name": "Xinyang Bai"
+                    },
+                    {
+                        "name": "Yuxuan Wu"
+                    },
+                    {
+                        "name": "Jiarong Liang"
+                    },
+                    {
+                        "name": "Songcheng Cai"
+                    },
+                    {
+                        "name": "Qiulin Shang"
+                    },
+                    {
+                        "name": "Qiqi Lin"
+                    },
+                    {
+                        "name": "Rui-Jie Zhu"
+                    },
+                    {
+                        "name": "Cong Wei"
+                    },
+                    {
+                        "name": "Ruoxi Ning"
+                    },
+                    {
+                        "name": "Ziyang Wu"
+                    },
+                    {
+                        "name": "Yubo Wang"
+                    },
+                    {
+                        "name": "Cheng Luo"
+                    },
+                    {
+                        "name": "Haowen Xue"
+                    },
+                    {
+                        "name": "Yanfu Chen"
+                    },
+                    {
+                        "name": "Yulin Qiu"
+                    },
+                    {
+                        "name": "Liya Zhu"
+                    },
+                    {
+                        "name": "Zonglin Wu"
+                    },
+                    {
+                        "name": "Yipeng Zhu"
+                    },
+                    {
+                        "name": "Xinrui Qin"
+                    },
+                    {
+                        "name": "Xiangchao Chen"
+                    },
+                    {
+                        "name": "Zelin Zhao"
+                    },
+                    {
+                        "name": "Zining Huang"
+                    },
+                    {
+                        "name": "Yueyang Wang"
+                    },
+                    {
+                        "name": "Zehao Jin"
+                    },
+                    {
+                        "name": "Wenlong Deng"
+                    },
+                    {
+                        "name": "Jingyuan Zhang"
+                    },
+                    {
+                        "name": "Mingyang Gao"
+                    },
+                    {
+                        "name": "Jingzhe Ding"
+                    },
+                    {
+                        "name": "Xingwei Qu"
+                    },
+                    {
+                        "name": "Jiajun Shi"
+                    },
+                    {
+                        "name": "Keming Wu"
+                    },
+                    {
+                        "name": "Ziyan Jiang"
+                    },
+                    {
+                        "name": "Weicheng Gu"
+                    },
+                    {
+                        "name": "Xian Wu"
+                    },
+                    {
+                        "name": "Xueguang Ma"
+                    },
+                    {
+                        "name": "Wentao Ma"
+                    },
+                    {
+                        "name": "Yi Lu"
+                    },
+                    {
+                        "name": "Yuyu Zhang"
+                    },
+                    {
+                        "name": "Jimmy Lin"
+                    },
+                    {
+                        "name": "Haodong Duan"
+                    },
+                    {
+                        "name": "Rui Meng"
+                    },
+                    {
+                        "name": "Ge Zhang"
+                    },
+                    {
+                        "name": "Dongfu Jiang"
+                    },
+                    {
+                        "name": "Wenhu Chen"
+                    },
+                    {
+                        "name": "Ping Nie"
+                    },
+                    {
+                        "name": "Shen Yan"
+                    },
+                    {
+                        "name": "Kelsey R. Allen"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.39758v1",
+                "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+                "updated": "2026-12-23T18:58:51Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.39758v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.39758v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains largely unexplored. In this paper, we propose a principled framework that answers both questions. For any prespecified query strategy, we first derive the optimal way to augment the gold-standard labels with the queried synthetic ones, and show that it achieves the semiparametric efficiency bound. We then derive the optimal query strategy, which takes the form of a water-filling rule that prioritizes units whose synthetic labels are most informative. We construct the resulting estimator and show that it indeed attains the optimal semiparametric efficiency bound. We also characterize the tradeoff between efficiency gain and the budget. Interestingly, our analyses show that, querying only a small fraction of the unlabeled data usually can recover most of the efficiency gain from querying all of them, so exhaustive querying is largely unnecessary. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.",
+                "category": [
+                    {
+                        "@term": "stat.ME",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "stat.ML",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-23T18:58:51Z",
+                "arxiv:primary_category": {
+                    "@term": "stat.ME"
+                },
+                "author": [
+                    {
+                        "name": "Jiawei Shan"
+                    },
+                    {
+                        "name": "Chi-Shian Dai"
+                    },
+                    {
+                        "name": "Jiwei Zhao"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.39750v1",
+                "title": "Tight examples for the Szemer\u00e9di--Trotter theorem",
+                "updated": "2026-12-23T18:57:00Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.39750v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.39750v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We give a simple construction of $n$ points and $n$ lines in the plane with $\u0398(n^{4/3})$ incidences. This configuration is symmetric under point-line duality and, unlike previous constructions, the point set cannot be written as a Cartesian product. We show this in a strong sense: any Cartesian product of size $n$ intersects the point set in at most $n^{5/6+o(1)}$ points, even after applying a projective transformation.\n  We show that this construction is part of a 2-dimensional family of tight examples for the Szemer\u00e9di--Trotter theorem. This family interpolates between Erd\u0151s's construction, Elekes's construction, and this new symmetric construction. We also show that there is an analogous family of tight examples defined over each algebraic number field with a real embedding.\n  Inspired by these constructions, we state a precise conjecture that describes the structure of configurations of $n$ points and $m$ lines with $\u0398(n^{2/3}m^{2/3})$ incidences. Very recently this structural conjecture was resolved by AI.",
+                "category": [
+                    {
+                        "@term": "math.CO",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.MG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-23T18:57:00Z",
+                "arxiv:comment": "11 pages",
+                "arxiv:primary_category": {
+                    "@term": "math.CO"
+                },
+                "author": [
+                    {
+                        "name": "J\u00f3zsef Solymosi"
+                    },
+                    {
+                        "name": "Jonathan Tidor"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.39749v1",
+                "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+                "updated": "2026-12-23T18:56:11Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.39749v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.39749v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.",
+                "category": [
+                    {
+                        "@term": "physics.chem-ph",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-23T18:56:11Z",
+                "arxiv:comment": "42 pages, 4 figures, 22 tables. Code and data: https://github.com/LlIishang/femoco-rc",
+                "arxiv:primary_category": {
+                    "@term": "physics.chem-ph"
+                },
+                "author": [
+                    {
+                        "name": "Shang Li"
+                    },
+                    {
+                        "name": "Muheng Li"
+                    },
+                    {
+                        "name": "Mohan Jiang"
+                    },
+                    {
+                        "name": "Dequan Wang"
+                    },
+                    {
+                        "name": "Wenlong Mou"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.39747v1",
+                "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+                "updated": "2026-12-23T18:54:28Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.39747v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.39747v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flows. Re-extracting a day of CIC-IDS2017 from packets reproduces the leak, and patching only this fault removes it. On identical splits with leaky and fixed features, the leak distorts results in both directions. At a 1% false-positive rate, XGBoost's detection of unseen attacks rises from 13.7% to 58.6% on one release and falls from 93.7% to 23.6% on another. The sign depends on when the held-out attacks were captured, and one release is almost unaffected, so leaky results cannot be corrected afterwards. On our main testbed, tree ensembles exploit the leak under every input transform we tried, and neural models only under a quantile transform. Fixing the leak does not remove the capture schedule: benign traffic recorded during attacks remains distinguishable in four of the six releases, and detectors exploit this in two. We contribute a leak checker, a reporting checklist and a leak-free unseen-attack baseline for the testbed.",
+                "category": [
+                    {
+                        "@term": "cs.CR",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-23T18:54:28Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.CR"
                 },
                 "author": {
-                    "name": "A. Bar\u0131\u015f \u00d6zg\u00fcler"
+                    "name": "Kamrul Hasan"
                 }
             },
             {
-                "id": "http://arxiv.org/abs/2612.37744v1",
-                "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-                "updated": "2026-12-22T18:59:11Z",
+                "id": "http://arxiv.org/abs/2612.39744v1",
+                "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+                "updated": "2026-12-23T18:53:43Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.37744v1",
+                        "@href": "https://arxiv.org/abs/2612.39744v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.37744v1",
+                        "@href": "https://arxiv.org/pdf/2612.39744v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
+                "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambiguating contacts while the belief is uncertain. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
+                "category": [
+                    {
+                        "@term": "cs.RO",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-23T18:53:43Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Lennart R\u00f6stel"
+                    },
+                    {
+                        "name": "Johannes Pitz"
+                    },
+                    {
+                        "name": "Leon Sievers"
+                    },
+                    {
+                        "name": "Berthold B\u00e4uml"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.39741v1",
+                "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+                "updated": "2026-12-23T18:53:21Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.39741v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.39741v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, and \\textit{(ii)} substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (\\textbf{D}elivered-\\textbf{E}nergy \\textbf{S}pectral \\textbf{A}llocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget. Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery. Our results identify explicit delivered-energy allocation as a key ingredient for merging RL-trained experts. Code has been released at https://github.com/bjzhb666/DESA.",
                 "category": [
                     {
                         "@term": "cs.LG",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-22T18:59:11Z",
-                "arxiv:comment": "45 pages, 9 figures and 32 tables, including appendices. Project page at https://transl9.github.io/Nested-MoE/",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "author": [
-                    {
-                        "name": "Chongjun Tu"
-                    },
-                    {
-                        "name": "Wei Cheng"
-                    },
-                    {
-                        "name": "Peng Ye"
-                    },
-                    {
-                        "name": "Yicheng Rong"
-                    },
-                    {
-                        "name": "Gang Yu"
-                    },
-                    {
-                        "name": "Difan Zou"
-                    },
-                    {
-                        "name": "Tao Chen"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.37742v1",
-                "title": "The Asymmetric Nuclear AGN Outflows in the Hyper-Luminous Obscured Quasar WISE J224607.6-052634.9",
-                "updated": "2026-12-22T18:59:07Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.37742v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.37742v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "WISE J224607.6-052634.9 (W2246-0526) is one of the most luminous obscured quasars known and therefore an ideal laboratory for probing active galactic nucleus (AGN) feedback. In this work, we aim to characterize the nuclear gas dynamics traced by [C II] 157.7um emission, with emphasis on the spatial extent, energetics, and potential impact of the nuclear outflows. We use recently reported ALMA high-resolution [C II] observations (0.07\" (460 pc) beam), and previously reported ALMA moderate-resolution [C II] observations, as well as new ALMA deep but low-resolution [C II] ALMA observations. We find spatially resolved nulcear asymmetric [C II] outflows are observed within a radius of 1.5 kpc. Although their velocities are relatively low ($400\\lesssim v_{\\mathrm{out}}\\lesssim800~\\mathrm{km\\,s^{-1}}$), they are among the most powerful [C II] outflows known given their compact extent. Comparison with moderate-resolution (0.35\" (2.3 kpc) beam) observations shows that the galaxy-scale velocity gradient reported in a previous study is most likely due to these outflows and not rotation. The nuclear blue-shifted outflows are found along the direction towards the northwestern merging companion galaxy C1, which is located at a projected distance of 7.5 kpc from the center of W2246-0526. A combination of high-resolution and deep, low-resolution observations shows the blue-shifted gas extends as far as the companion galaxy C1 whereas the red-shifted gas remain trapped near the nucleus. However we cannot clearly separate the dynamical contribution of the merger from these extended blue outflows at present. We speculate that the tidal interaction between the quasar host and its northwestern merging companion galaxy may be responsible for lowering the ISM density in the northwest direction and allowing the blue-shifted nuclear outflows to reach larger scales than red-shifted nuclear outflows.",
-                "category": {
-                    "@term": "astro-ph.GA",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-22T18:59:07Z",
-                "arxiv:comment": "16 pages, 12 figures, 5 tables, Submitted Astronomy \\& Astrophysics and Welcome comments",
-                "arxiv:primary_category": {
-                    "@term": "astro-ph.GA"
-                },
-                "author": [
-                    {
-                        "name": "Mai Liao"
-                    },
-                    {
-                        "name": "Roberto J. Assef"
-                    },
-                    {
-                        "name": "Chao-Wei Tsai"
-                    },
-                    {
-                        "name": "Manuel Aravena"
-                    },
-                    {
-                        "name": "Rom\u00e1n Fern\u00e1ndez Aranda"
-                    },
-                    {
-                        "name": "Andrew W. Blain"
-                    },
-                    {
-                        "name": "Tanio D\u00edaz-Santos"
-                    },
-                    {
-                        "name": "Peter Eisenhardt"
-                    },
-                    {
-                        "name": "J. Gonz\u00e1lez-L\u00f3pez"
-                    },
-                    {
-                        "name": "Hyunsung D. Jun"
-                    },
-                    {
-                        "name": "Xiaofeng Li"
-                    },
-                    {
-                        "name": "Guodong Li"
-                    },
-                    {
-                        "name": "Lee R. Martin"
-                    },
-                    {
-                        "name": "Ana Posses"
-                    },
-                    {
-                        "name": "Devika Shobhana"
-                    },
-                    {
-                        "name": "Manuel Solimano"
-                    },
-                    {
-                        "name": "Daniel Stern"
-                    },
-                    {
-                        "name": "Andrey Vayner"
-                    },
-                    {
-                        "name": "Jingwen Wu"
-                    },
-                    {
-                        "name": "Dejene Zewdie"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.37736v1",
-                "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-                "updated": "2026-12-22T18:58:03Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.37736v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.37736v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.GR",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.RO",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-22T18:58:03Z",
-                "arxiv:comment": "Project website: https://www.lix.polytechnique.fr/vista/projects/2026_closeencounters_courant/",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Robin Courant"
-                    },
-                    {
-                        "name": "Vicky Kalogeiton"
-                    },
-                    {
-                        "name": "Iasonas Kokkinos"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.37734v1",
-                "title": "An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An $M_{\\rm UV}=-22.5$ Galaxy Candidate at $z\\approx 10$",
-                "updated": "2026-12-22T18:57:32Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.37734v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.37734v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "The James Webb Space Telescope has found surprisingly luminous galaxies at $z\\gtrsim10$ that exceed many pre-launch empirical and model expectations. Whether even more extreme early galaxies exist is unclear, as the modest survey volumes probed by JWST are limited to $M_{\\rm UV}\\gtrsim-22$ galaxies. Here we exploit the wide-area imaging capabilities of the Roman Space Telescope to search for ultra-luminous $z>8.5$ galaxies in the public commissioning images covering 0.66 deg$^{2}$ of the Euclid Deep Field South. We identify one candidate, Roman-EDFS-z10, at $z_{\\rm phot}=9.97\\pm0.16$ with $M_{\\rm UV}=-22.5$, which is also independently detected in Euclid DR1 $J_{\\rm E}$ and $H_{\\rm E}$. Roman-EDFS-z10 is marginally spatially resolved ($r_{\\rm e,maj}\\approx400$ pc) and we infer a star formation rate of approximately $30\\,M_\\odot\\,{\\rm yr}^{-1}$, possibly pointing to a strong starburst. If confirmed, Roman-EDFS-z10 would be the most luminous galaxy known to date at $z>9.5$, being approximately 1 mag brighter than GN-z11. The implied number density of $4.1^{+9.4}_{-3.4}\\times10^{-7}\\,{\\rm Mpc^{-3}\\,mag^{-1}}$ (dropping to $1.1^{+2.4}_{-0.9}\\times10^{-7}\\,{\\rm Mpc^{-3}\\,mag^{-1}}$ if Roman-EDFS-z10 is unique across the $\\sim$2.5 deg$^2$ searched by JWST and Roman) is consistent only with the shallower extrapolations of the JWST UVLF. Roman-EDFS-z10 is most readily explained by recent models that reduce dust attenuation, weaken stellar feedback, or adopt a top-heavy initial mass function, whereas models without these changes predict fewer than 0.1 galaxies this luminous in this volume. Spectroscopic confirmation of Roman-EDFS-z10 will be critical to firmly establish this first estimate of the bright end of the luminosity function and validate the photometric selection on which these larger samples will rely, and to reveal the physical processes powering extremely luminous early galaxies.",
-                "category": {
-                    "@term": "astro-ph.GA",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-22T18:57:32Z",
-                "arxiv:comment": "10 pages, 5 figures. Submitted to A&A. Comments welcome",
-                "arxiv:primary_category": {
-                    "@term": "astro-ph.GA"
-                },
-                "author": [
-                    {
-                        "name": "Thomas Harvey"
-                    },
-                    {
-                        "name": "Anna de Graaff"
-                    },
-                    {
-                        "name": "Rohan P. Naidu"
-                    },
-                    {
-                        "name": "Pascal Oesch"
-                    },
-                    {
-                        "name": "Gabriel Brammer"
-                    },
-                    {
-                        "name": "Eduardo Ba\u00f1ados"
-                    },
-                    {
-                        "name": "Silvia Belladitta"
-                    },
-                    {
-                        "name": "Rebecca A. A. Bowler"
-                    },
-                    {
-                        "name": "Daniela Carollo"
-                    },
-                    {
-                        "name": "Christopher J. Conselice"
-                    },
-                    {
-                        "name": "Pratika Dayal"
-                    },
-                    {
-                        "name": "Carys J. E. Gilbert"
-                    },
-                    {
-                        "name": "Zhaoran Liu"
-                    },
-                    {
-                        "name": "Jorryt Matthee"
-                    },
-                    {
-                        "name": "Alberto Torralba"
-                    },
-                    {
-                        "name": "Sune Toft"
-                    },
-                    {
-                        "name": "John R. Weaver"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.37729v1",
-                "title": "Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination",
-                "updated": "2026-12-22T18:56:10Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.37729v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.37729v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Spatial entanglement provides a valuable resource for accessing high dimensional quantum correlations, with potential applications in quantum information processing and computing. Here, we experimentally demonstrate a measurement scheme for estimating the distance between different patterns, using the spatial correlations of spontaneous parametric down-conversion (SPDC) biphotons. We define a heuristic distance between randomly rotated Hermite--Gaussian mode bases, which is calculated by experimentally measuring the coincidence to accidental ratio and is consistent with the theoretical distance calculation. The protocol is sensitive to small fluctuations of the projected modes, and compresses the measured information into a compact distance metric without any filtering or correction. We further show that the distortion of the compressed distance follows the Johnson--Lindenstrauss scaling and reaches the experimental noise floor at $K_{\\min} \\approx 20$ projections. The distance information can act as a building block of a kernel function with the projection matrix playing the role of the learned feature map, which opens a pathway to quantum enhanced machine learning algorithms.",
-                "category": {
-                    "@term": "quant-ph",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-22T18:56:10Z",
-                "arxiv:comment": "35 pages, 9 figures",
-                "arxiv:primary_category": {
-                    "@term": "quant-ph"
-                },
-                "author": [
-                    {
-                        "name": "Michail Katidis"
-                    },
-                    {
-                        "name": "Santosh Kumar"
-                    },
-                    {
-                        "name": "Yuping Huang"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.37726v1",
-                "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-                "updated": "2026-12-22T18:55:53Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.37726v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.37726v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical techniques such as Holm correction spiked in 2027 as sharply as recent breakthroughs like agent harnesses. Unlike 99% of spiking tools in past years, however, 30% of tools in 2027 cannot be traced to a recent paper that popularized them, suggesting that LLMs recommended them. We find that the 28 tools that don't originate from recent work are a core contribution in 10% of the papers that use them. Our findings suggest that LLMs already heavily influence evaluation practices and are beginning to shape the design of new methods.",
-                "category": [
                     {
                         "@term": "cs.AI",
                         "@scheme": "http://arxiv.org/schemas/atom"
@@ -438,140 +525,149 @@
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-22T18:55:53Z",
-                "arxiv:comment": "Paper to the blog post, published on December 2, 2026: https://iclr-blogposts.github.io/2027/blog/ai-influence-on-iclr-submissions/",
+                "published": "2026-12-23T18:53:21Z",
+                "arxiv:comment": "ICLR 2027",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": [
+                    {
+                        "name": "Hongbo Zhao"
+                    },
+                    {
+                        "name": "Fanhu Zeng"
+                    },
+                    {
+                        "name": "Mingkun Yang"
+                    },
+                    {
+                        "name": "Fei Zhu"
+                    },
+                    {
+                        "name": "Zhibo Yang"
+                    },
+                    {
+                        "name": "Shuai Bai"
+                    },
+                    {
+                        "name": "Gaofeng Meng"
+                    },
+                    {
+                        "name": "Zhaoxiang Zhang"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.39739v1",
+                "title": "The Harness: One Agent Harness for Anything that Acts",
+                "updated": "2026-12-23T18:52:51Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.39739v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.39739v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react at every step without querying the model; and a fixed shield checks every command. Models, skills, tools, embodiments, and benchmarks enter through configuration. In its Max setting, The Harness reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks in four dimensions using compiled skill programs with SAM 3 perception and joint control, and achieves 59.4% success on OSWorld (+13.0 pp over 46.4% for the GUI policy alone). In Minecraft, starting from an empty inventory on an unseen seed with zero game commands, The Harness defeats the Ender Dragon in a single run in 46 min 02 s with zero deaths, with its reflex tree responding in 0.001 s median against 2.25 s for a median model reply.",
+                "category": [
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.CV",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-23T18:52:51Z",
+                "arxiv:comment": "37 pages, 9 figures, 22 tables. Code: https://github.com/EvolvingLMMs-Lab/the-harness",
                 "arxiv:primary_category": {
                     "@term": "cs.AI"
                 },
                 "author": [
                     {
-                        "name": "Mona Schirmer"
+                        "name": "Sihan Xu"
                     },
                     {
-                        "name": "Edward Eichhorn"
+                        "name": "Zilin Wang"
                     },
                     {
-                        "name": "Metod Jazbec"
+                        "name": "Hui Shen"
                     },
                     {
-                        "name": "Eric Nalisnick"
+                        "name": "Zhengjie Xu"
                     },
                     {
-                        "name": "Michael Muthukrishna"
+                        "name": "Weiyang Jin"
+                    },
+                    {
+                        "name": "Yuwei Niu"
+                    },
+                    {
+                        "name": "Ye Li"
+                    },
+                    {
+                        "name": "Jiechen Zhang"
+                    },
+                    {
+                        "name": "Yinpei Dai"
+                    },
+                    {
+                        "name": "Yunhao Luo"
+                    },
+                    {
+                        "name": "Wenhao Chai"
+                    },
+                    {
+                        "name": "Xuweiyi Chen"
+                    },
+                    {
+                        "name": "Ziwei Liu"
+                    },
+                    {
+                        "name": "Stella X. Yu"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.37723v1",
-                "title": "CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps",
-                "updated": "2026-12-22T18:55:27Z",
+                "id": "http://arxiv.org/abs/2612.39738v1",
+                "title": "Design of microstructure families with targeted homogenized properties from few-shot low-rank adaptation of pretrained foundation models",
+                "updated": "2026-12-23T18:52:37Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.37723v1",
+                        "@href": "https://arxiv.org/abs/2612.39738v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.37723v1",
+                        "@href": "https://arxiv.org/pdf/2612.39738v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Video compositing aims to seamlessly integrate foreground (FG) and background (BG) footage captured under different conditions. Achieving realistic composites requires modeling bidirectional FG-BG photometric interactions: the BG lighting determines how different parts of the FG appear, while the FG induces effects such as shadows and reflections on the BG. Existing methods often focus on one direction or implicitly rely on generative priors, without explicitly modeling or controlling these interactions. We propose CompSteer, a unified framework for temporally coherent video compositing that learns and controls these interactions through a shared representation, the spatiotemporal interaction map (SIM). This continuous-valued map characterizes where and how much a rough composite should change, spanning both the FG and its effect regions. SIM serves two complementary roles: (i) it provides auxiliary supervision to guide interaction learning while preserving unrelated content, and (ii) enables fine-grained editing by allowing users to locally adjust interaction strengths after generation. We construct bidirectional training pairs from real videos and establish a real-world benchmark covering both directions, coupled with an evidence-based, ground-truth-free evaluation protocol. Extensive experiments show that CompSteer outperforms general-purpose video editing models and specialized compositing methods, while enabling fine-grained control over compositing results.",
+                "summary": "Designing microstructures with prescribed effective properties requires generative models that produce realistic structures on demand. Such generative models are usually trained on tens of thousands of microstructures labeled with their properties. For a new material system, however, the data for the new microstructure family is limited, i.e., a set of microstructures that share a characteristic morphology may be known only from a few tens of images. Large pretrained image generators, trained on vast collections of natural images, provide strong visual priors and can be adapted to new image classes from few examples. Such text-to-image diffusion models, however, are conditioned only on text: adapted to a microstructure family, they reproduce its appearance but provide no control over the properties of the generated structures. We extend such a model to property-targeted microstructure design by adapting it in two stages with low-rank adapters: property conditioning is learned once from labeled microstructures of other families, and the appearance of a new family is learned from twenty of its images. Generated candidates are evaluated with a fast FFT-based homogenization solver, and the best candidate is selected. For two-phase microstructures from the MICRO2D dataset, the generated structures reproduce the morphology of the new family and closely follow prescribed homogenized elastic properties, and the approach transfers to other families without changes. Separating property learning from appearance learning is essential for this result. The approach therefore enables property-targeted design for microstructure families for which only a few images are available.",
                 "category": {
-                    "@term": "cs.CV",
+                    "@term": "cs.CE",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-22T18:55:27Z",
-                "arxiv:comment": "Project page: https://pq-yang.github.io/projects/CompSteer/",
+                "published": "2026-12-23T18:52:37Z",
+                "arxiv:comment": "42 pages, 18 figures, 15 tables",
                 "arxiv:primary_category": {
-                    "@term": "cs.CV"
+                    "@term": "cs.CE"
                 },
                 "author": [
                     {
-                        "name": "Peiqing Yang"
+                        "name": "Kai Feng"
                     },
                     {
-                        "name": "Yijun Li"
-                    },
-                    {
-                        "name": "Qing Liu"
-                    },
-                    {
-                        "name": "Soo Ye Kim"
-                    },
-                    {
-                        "name": "Tianyu Wang"
-                    },
-                    {
-                        "name": "Yuqian Zhou"
-                    },
-                    {
-                        "name": "Shaoteng Liu"
-                    },
-                    {
-                        "name": "Zhe Lin"
-                    },
-                    {
-                        "name": "Shangchen Zhou"
-                    },
-                    {
-                        "name": "Chen Change Loy"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.37718v1",
-                "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-                "updated": "2026-12-22T18:53:32Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.37718v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.37718v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and optimization error affect origin recovery and prediction. DReg avoids specifying a parametric longitudinal biomarker model. In simulations, it outperforms mixed-model landmarking, joint-model and machine-learning competitors in most settings, and nearly always when the mixed and joint models use misspecified longitudinal working models. In the Multicenter AIDS Cohort Study, calibrated landmarking substantially improves discrimination relative to landmarking on the recorded clock. The approach is most useful when origin-time error affects prediction and the biomarker history contains information about biological progression.",
-                "category": [
-                    {
-                        "@term": "stat.ML",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "stat.AP",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "stat.ME",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "stat.OT",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-22T18:53:32Z",
-                "arxiv:comment": "51 pages plus 25 pages of supplementary material, 5 figures, 13 tables",
-                "arxiv:primary_category": {
-                    "@term": "stat.ML"
-                },
-                "author": [
-                    {
-                        "name": "Mehrdad Mohammadi"
-                    },
-                    {
-                        "name": "Douglas G. Simpson"
+                        "name": "Nikolaos N. Vlassis"
                     }
                 ]
             }
