@@ -5,168 +5,438 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-25T02:02:44Z",
+        "updated": "2026-12-25T09:45:33Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "662396",
+        "opensearch:totalResults": "662799",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.40287v1",
-                "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
-                "updated": "2026-12-24T04:18:56Z",
+                "id": "http://arxiv.org/abs/2612.41457v1",
+                "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+                "updated": "2026-12-24T18:59:57Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.40287v1",
+                        "@href": "https://arxiv.org/abs/2612.41457v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.40287v1",
+                        "@href": "https://arxiv.org/pdf/2612.41457v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular temporal intervals ($\u0394t_n$). Unfortunately, existing methods suffer from major conceptual limitations. Standard numerical integrators incur step-size stiffness or operator-splitting errors across coarse irregular intervals. Heuristic neural sequence layers conflate oscillatory phase mixing with dissipative amplitude decay. In this paper, we attack these limitations by introducing Dual-Interaction Wave Dynamics (DIWD). The guiding idea is to decouple wave evolution into two complementary operators: (1) an internal phase-coherent interference operator (PadongInterference), motivated by unitary superposition, that modulates modal squared-modulus intensities across coupled sub-waves without collapsing wave amplitudes; and (2) an external continuous-time integration operator (DAWINLinear) based on exact zero-order-hold (ZOH) propagation under a non-Hermitian effective generator. We establish exact norm-preservation conditions for the interference kernel. We also prove sampling-independent spectral boundedness and perturbation contraction for the exact ZOH recurrence, and formalize its correspondence to driven conditional non-Hermitian wave equations. Numerical experiments across a 32-mode stiff linear lattice and an independent spatially coupled nonlinear wave lattice with heterogeneous damping demonstrate stable exact propagation for the specified linear dynamics and lower prediction error than classical Strang operator splitting and complex-valued recurrent baselines.",
-                "category": [
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "physics.comp-ph",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "quant-ph",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-24T04:18:56Z",
-                "arxiv:comment": "12 pages, 2 figures, 4 tables. Code and benchmarks: https://github.com/yumakemore/DIWM (Zenodo Concept DOI: 10.5281/zenodo.25557870)",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "author": {
-                    "name": "Byunggu Yu"
-                }
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.40286v1",
-                "title": "The cost of repeated robot reconfiguration: an experimental comparison of imitation learning and conventional programming",
-                "updated": "2026-12-24T04:18:49Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.40286v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.40286v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "The cost of reprogramming robots limits automation in small-batch production. Imitation learning (IL) has been proposed to reduce this cost by letting operators demonstrate new tasks instead of programming them. However, a short demonstration need not mean a short changeover, and manufacturers have little evidence on how much operator time IL saves over adapting an existing program, or how IL affects cell availability. In this paper, we directly compare IL with conventional programming (CP) on operator time, changeover time, and cost, over two sequences of 27 jobs. Our findings show that IL requires 63% less operator time but 38% more changeover time than CP, because the cell waits during training. Whether the labour saving becomes a cost saving depends on what operators do during training and on the period over which costs are assessed. Counting only labour and computing, IL would cost 48% and 69% less if operators did other work throughout training, but costs more when operators are idle, as in our experiment. Even then, IL costs 30% less over the last 18 jobs of one sequence, but 7% more over all 27. We derive break-even conditions against which manufacturers can compare their programming times, staffing, and cell value.",
+                "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
                 "category": {
-                    "@term": "cs.RO",
+                    "@term": "cs.CV",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-24T04:18:49Z",
-                "arxiv:comment": "27 pages, 11 figures, 6 tables",
+                "published": "2026-12-24T18:59:57Z",
+                "arxiv:comment": "74 pages, 29 figures, 13 tables. Project page: https://scene-graph.github.io/survey/",
                 "arxiv:primary_category": {
-                    "@term": "cs.RO"
+                    "@term": "cs.CV"
                 },
                 "author": [
                     {
-                        "name": "Joung Min Choi"
+                        "name": "Shengqiong Wu"
                     },
                     {
-                        "name": "In Seon Jang"
+                        "name": "Michael Ying Yang"
                     },
                     {
-                        "name": "Hyun Jong Na"
+                        "name": "Long Chen"
                     },
                     {
-                        "name": "Jin Young Suh"
+                        "name": "Angela Dai"
                     },
                     {
-                        "name": "Si Chan Yang"
+                        "name": "Ranjay Krishna"
+                    },
+                    {
+                        "name": "Hao Fei"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.40285v1",
-                "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
-                "updated": "2026-12-24T04:17:52Z",
+                "id": "http://arxiv.org/abs/2612.41450v1",
+                "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+                "updated": "2026-12-24T18:59:37Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.40285v1",
+                        "@href": "https://arxiv.org/abs/2612.41450v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.40285v1",
+                        "@href": "https://arxiv.org/pdf/2612.41450v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
-                    },
-                    {
-                        "@rel": "related",
-                        "@href": "https://doi.org/10.1109/LRA.2025.3598666",
-                        "@title": "doi"
                     }
                 ],
-                "summary": "The secure operation of Unmanned Aerial Vehicle (UAV) systems requires assurance of safety and reliability. However, their security aspect can be challenged by various unexpected anomalies, which can significantly compromise a UAV's performance or lead to catastrophic failures. The UAV's runtime safety assurance in dynamic environments remains an open problem. To address this challenge, we propose a novel physics-informed anomaly detection framework called Physics-informed Prediction for Detection (PIPD) and instantiate the framework into two specific models, PIPD$_{\\text{all}}$ and PIPD$_{\\text{res}}$. The proposed framework efficiently integrates the knowledge of physical dynamics into a deep anomaly detection model, exhibiting significantly better detection accuracies and a superior generalization ability to unseen anomalies. Unlike typical physics-informed frameworks, which often sharpen the loss landscape, our framework further smoothens it, thereby facilitating an efficient training process. We validate our framework using emulated Global Navigation Satellite System (GNSS) spoofing attacks with linear and sinusoidal profiles, which are covered under different noise levels. The simulation results present a performance improvement of up to 17.77% in the ROC-AUC score of our models compared to the baselines. Through real-world experiments, we confirm the effectiveness of our framework against multi-noise GNSS spoofing attacks and extend our validation to other complex scenarios, including aperiodic GNSS attacks and wind disturbance.",
+                "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+                "category": {
+                    "@term": "cs.CL",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-24T18:59:37Z",
+                "arxiv:comment": "Project page: https://rsigym.org/",
+                "arxiv:primary_category": {
+                    "@term": "cs.CL"
+                },
+                "author": [
+                    {
+                        "name": "Yuxuan Zhang"
+                    },
+                    {
+                        "name": "Haoxiang Cao"
+                    },
+                    {
+                        "name": "Weicheng Gu"
+                    },
+                    {
+                        "name": "Weichu Xie"
+                    },
+                    {
+                        "name": "Hao Zhang"
+                    },
+                    {
+                        "name": "Yiwen Xie"
+                    },
+                    {
+                        "name": "Zhishang Xiang"
+                    },
+                    {
+                        "name": "Junwen Miao"
+                    },
+                    {
+                        "name": "Dingjie Song"
+                    },
+                    {
+                        "name": "Zining Huang"
+                    },
+                    {
+                        "name": "Liya Zhu"
+                    },
+                    {
+                        "name": "Jiarong Liang"
+                    },
+                    {
+                        "name": "Cong Wei"
+                    },
+                    {
+                        "name": "Rui-Jie Zhu"
+                    },
+                    {
+                        "name": "Ruoxi Ning"
+                    },
+                    {
+                        "name": "Haohang Huang"
+                    },
+                    {
+                        "name": "Xuan Lu"
+                    },
+                    {
+                        "name": "Wenlong Deng"
+                    },
+                    {
+                        "name": "Jingzhe Ding"
+                    },
+                    {
+                        "name": "Yifu Luo"
+                    },
+                    {
+                        "name": "Zehao Jin"
+                    },
+                    {
+                        "name": "Zelin Zhao"
+                    },
+                    {
+                        "name": "Hao Yu"
+                    },
+                    {
+                        "name": "Shukai Liu"
+                    },
+                    {
+                        "name": "Siwei Wu"
+                    },
+                    {
+                        "name": "Zhiheng Lyu"
+                    },
+                    {
+                        "name": "Jiajun Shi"
+                    },
+                    {
+                        "name": "Yu Wang"
+                    },
+                    {
+                        "name": "Yueyang Wang"
+                    },
+                    {
+                        "name": "Yuxuan Wu"
+                    },
+                    {
+                        "name": "Jingyuan Zhang"
+                    },
+                    {
+                        "name": "Han Zhou"
+                    },
+                    {
+                        "name": "Penghui Du"
+                    },
+                    {
+                        "name": "Xingwei Qu"
+                    },
+                    {
+                        "name": "Haodong Duan"
+                    },
+                    {
+                        "name": "Ziyang Wu"
+                    },
+                    {
+                        "name": "Cheng Luo"
+                    },
+                    {
+                        "name": "Jun Feng"
+                    },
+                    {
+                        "name": "Yuyu Zhang"
+                    },
+                    {
+                        "name": "Mohan Zhang"
+                    },
+                    {
+                        "name": "Xiaoyu Shen"
+                    },
+                    {
+                        "name": "Yaxin Du"
+                    },
+                    {
+                        "name": "Chengyi Yang"
+                    },
+                    {
+                        "name": "Zhiling Yan"
+                    },
+                    {
+                        "name": "Yuwen Li"
+                    },
+                    {
+                        "name": "Haotian Luo"
+                    },
+                    {
+                        "name": "Xian Wu"
+                    },
+                    {
+                        "name": "Jiajun Wu"
+                    },
+                    {
+                        "name": "Shaoyong Li"
+                    },
+                    {
+                        "name": "Yipeng Zhu"
+                    },
+                    {
+                        "name": "Zhengkang Guo"
+                    },
+                    {
+                        "name": "Tuney Zheng"
+                    },
+                    {
+                        "name": "Jian Yang"
+                    },
+                    {
+                        "name": "Yuhao Wu"
+                    },
+                    {
+                        "name": "Chenghua Lin"
+                    },
+                    {
+                        "name": "Ge Zhang"
+                    },
+                    {
+                        "name": "Dongfu Jiang"
+                    },
+                    {
+                        "name": "Ping Nie"
+                    },
+                    {
+                        "name": "Rui Meng"
+                    },
+                    {
+                        "name": "Wenhu Chen"
+                    },
+                    {
+                        "name": "Shen Yan"
+                    },
+                    {
+                        "name": "Kelsey R. Allen"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.41448v1",
+                "title": "Motion World Models for Robot Control",
+                "updated": "2026-12-24T18:59:23Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.41448v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.41448v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
                 "category": {
                     "@term": "cs.RO",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-24T04:17:52Z",
+                "published": "2026-12-24T18:59:23Z",
                 "arxiv:primary_category": {
                     "@term": "cs.RO"
                 },
-                "arxiv:journal_ref": "Guo, Yifan, Kartik A. Pant, and Inseok Hwang. \"Physics-informed anomaly detection for unmanned aerial vehicles.\" IEEE Robotics and Automation Letters (2025)",
                 "author": [
                     {
-                        "name": "Yifan Guo"
+                        "name": "Xiang Li"
                     },
                     {
-                        "name": "Kartik A. Pant"
+                        "name": "Yichi Zhang"
                     },
                     {
-                        "name": "Inseok Hwang"
+                        "name": "Kanchana Ranasinghe"
+                    },
+                    {
+                        "name": "Ryan Burgert"
+                    },
+                    {
+                        "name": "Michael S. Ryoo"
                     }
-                ],
-                "arxiv:doi": "10.1109/LRA.2025.3598666"
+                ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.40282v1",
-                "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
-                "updated": "2026-12-24T04:13:54Z",
+                "id": "http://arxiv.org/abs/2612.41446v1",
+                "title": "Calabi's Conjectures for Hypersurfaces",
+                "updated": "2026-12-24T18:59:11Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.40282v1",
+                        "@href": "https://arxiv.org/abs/2612.41446v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.40282v1",
+                        "@href": "https://arxiv.org/pdf/2612.41446v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple future horizons and softly routes them through Stable, Conflict, and Fade polarity branches to construct compact planner-facing interaction tokens. We integrate PAIR into a latent-reasoning VLA framework and evaluate it on nuScenes and NAVSIM V2 using paired bootstrap analysis. Relative to exposing latent world states alone, explicit dynamic-geometry interaction modeling recovers most of the trajectory and compliance degradation on nuScenes, and polarity-aware routing adds scene-dependent gains in drivable-area compliance and in Stop-and-Go and risk-sensitive groups, at the cost of reduced motion comfort. On NAVSIM V2, PAIR consistently increases ego progress under both zero-shot and fine-tuned protocols, but trades off safety, compliance, and comfort and does not improve the overall score over generic interaction modeling. Routing and occlusion analyses indicate that the learned branches do not behave as a static mixture: routing mass shifts from Stable toward Conflict as interaction and risk increase, and the branches exhibit different visual sensitivities and spatial support patterns. These results suggest that structured polarity-aware ego-scene interaction is a viable alternative to purely implicit fusion, with benefits that are scene-dependent rather than uniform.",
+                "summary": "In 1965, Calabi conjectured that all complete smooth minimal hypersurfaces $\u03a3^n$ in $\\mathbb{R}^{n+1}$ are unbounded, and if nonflat have unbounded projections on every $(n-1)$-dimensional subspace of $\\mathbb{R}^{n+1}$, later known as the Calabi-Yau problem for hypersurfaces. For surfaces, $n=2$, Jorge-Xavier in 1980 and Nadirashvili in 1996 gave counterexamples, via holomorphic functions, but the general hypersurface case has remained open.\n  For all $n \\ge 3$, in this paper we construct complete smooth minimal immersions of $D \\times \\mathbb{S}^{n-2}$, where $D \\subset \\mathbb{R}^2$ is the unit disk, into the unit ball in $\\R^{n+1}$, yielding counterexamples to both of Calabi's conjectures.\n  The most technical of the constructions were discovered with the help of publicly available AI models, and Lean formalization of the results is made available.",
+                "category": [
+                    {
+                        "@term": "math.DG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.AP",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-24T18:59:11Z",
+                "arxiv:comment": "29 pages; Lean code available",
+                "arxiv:primary_category": {
+                    "@term": "math.DG"
+                },
+                "author": {
+                    "name": "Niels Martin M\u00f8ller"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.41443v1",
+                "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+                "updated": "2026-12-24T18:59:08Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.41443v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.41443v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+                "category": {
+                    "@term": "cs.CV",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-24T18:59:08Z",
+                "arxiv:comment": "Technical Report; 15 pages, 10 figures, 5 tables; Project page at https://enderfga.cn/PixRenderer Code at https://github.com/Enderfga/PixRenderer",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "author": [
+                    {
+                        "name": "Guian Fang"
+                    },
+                    {
+                        "name": "Dongyue Lu"
+                    },
+                    {
+                        "name": "Shengju Qian"
+                    },
+                    {
+                        "name": "Hanlin Chen"
+                    },
+                    {
+                        "name": "Dixuan Lin"
+                    },
+                    {
+                        "name": "Junchao Huang"
+                    },
+                    {
+                        "name": "Lutao Jiang"
+                    },
+                    {
+                        "name": "Yuchao Gu"
+                    },
+                    {
+                        "name": "Xin Wang"
+                    },
+                    {
+                        "name": "Mike Zheng Shou"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.41439v1",
+                "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+                "updated": "2026-12-24T18:58:21Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.41439v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.41439v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
                 "category": [
                     {
                         "@term": "cs.RO",
@@ -177,38 +447,237 @@
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-24T04:13:54Z",
-                "arxiv:comment": "8 pages, 4 figures, 4 tables",
+                "published": "2026-12-24T18:58:21Z",
+                "arxiv:comment": "Project page: https://seasoned-place.github.io",
                 "arxiv:primary_category": {
                     "@term": "cs.RO"
                 },
                 "author": [
                     {
-                        "name": "Xin Li"
+                        "name": "Jonguk Cheon"
                     },
                     {
-                        "name": "Changmook Kang"
+                        "name": "Jeonghwa Heo"
+                    },
+                    {
+                        "name": "Seokjin Park"
+                    },
+                    {
+                        "name": "Yeonsoo Park"
+                    },
+                    {
+                        "name": "Gyeongrak Choe"
+                    },
+                    {
+                        "name": "H. Jin Kim"
+                    },
+                    {
+                        "name": "Youngseok Jang"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.40277v1",
-                "title": "Improving Attacks on Agents with Adversarial Decision Support",
-                "updated": "2026-12-24T04:10:04Z",
+                "id": "http://arxiv.org/abs/2612.41437v1",
+                "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+                "updated": "2026-12-24T18:58:11Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.40277v1",
+                        "@href": "https://arxiv.org/abs/2612.41437v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.40277v1",
+                        "@href": "https://arxiv.org/pdf/2612.41437v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to manipulation via an email inbox. Contemporary approaches to this problem, including open-ended generation and heuristic search, rely on well-defined heuristics or tuned agent priors. The proposed Adversarial Decision Support Harness (ADSH) provides a reusable, learnable abstraction for LLM agents to construct prompt injections using sets of adversarial tools. By constraining each attack to a series of decisions with fixed sets of tools, ADSH-supported agents demonstrate state-of-the-art adversarial performance against frontier reasoning models on popular prompt injection benchmarks, increasing the attack success rate of GPT-4o against large models (e.g. GPT-6-Luna, Gemini-2.5-Pro) from under 30\\% to over 95\\% with the harness in AgentDojo and MCPTox environments. Further, we demonstrate that after ADSH critics are trained, the harness can be applied to other attacker LLMs and against new target agents with similar success.",
+                "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+                "category": [
+                    {
+                        "@term": "cs.RO",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-24T18:58:11Z",
+                "arxiv:comment": "45 pages, 16 figures, 16 tables. Project page: https://rua-r1.github.io ; Code: https://github.com/RLinf/RLinf/tree/reproduce/rua-r1 ; Model: https://huggingface.co/RLinf/RUA-R1",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Zhexuan Xu"
+                    },
+                    {
+                        "name": "Yuchen Yan"
+                    },
+                    {
+                        "name": "Zuojun Li"
+                    },
+                    {
+                        "name": "Ke Cheng"
+                    },
+                    {
+                        "name": "Changwei Peng"
+                    },
+                    {
+                        "name": "Hao Lin"
+                    },
+                    {
+                        "name": "Chunyang Zhu"
+                    },
+                    {
+                        "name": "Zhen Guo"
+                    },
+                    {
+                        "name": "Zhanpeng Huang"
+                    },
+                    {
+                        "name": "Ranwen Jia"
+                    },
+                    {
+                        "name": "Caizimu Shen"
+                    },
+                    {
+                        "name": "Jialin Zhang"
+                    },
+                    {
+                        "name": "Xu Fu"
+                    },
+                    {
+                        "name": "Lei Ke"
+                    },
+                    {
+                        "name": "Zhijun Chen"
+                    },
+                    {
+                        "name": "Yanghao Li"
+                    },
+                    {
+                        "name": "Wenhao Tang"
+                    },
+                    {
+                        "name": "Wenbo Li"
+                    },
+                    {
+                        "name": "Yinuo Chen"
+                    },
+                    {
+                        "name": "Qi Yao"
+                    },
+                    {
+                        "name": "Ke Yang"
+                    },
+                    {
+                        "name": "Weiyang Wang"
+                    },
+                    {
+                        "name": "Shengbang Liu"
+                    },
+                    {
+                        "name": "Yufan Chen"
+                    },
+                    {
+                        "name": "Haoyang Yu"
+                    },
+                    {
+                        "name": "Tianlin Li"
+                    },
+                    {
+                        "name": "Quanlu Zhang"
+                    },
+                    {
+                        "name": "Boxun Li"
+                    },
+                    {
+                        "name": "Feng Gao"
+                    },
+                    {
+                        "name": "Chao Yu"
+                    },
+                    {
+                        "name": "Yu Wang"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.41432v1",
+                "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+                "updated": "2026-12-24T18:56:31Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.41432v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.41432v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+                "category": [
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.CL",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-24T18:56:31Z",
+                "arxiv:comment": "29 pages",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": [
+                    {
+                        "name": "Abdelrahman Elsayed"
+                    },
+                    {
+                        "name": "Ahmed Heakl"
+                    },
+                    {
+                        "name": "Abdelrahman Shaker"
+                    },
+                    {
+                        "name": "Fahad Khan"
+                    },
+                    {
+                        "name": "Salman Khan"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.41428v1",
+                "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+                "updated": "2026-12-24T18:55:17Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.41428v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.41428v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
                 "category": [
                     {
                         "@term": "cs.AI",
@@ -219,267 +688,58 @@
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-24T04:10:04Z",
+                "published": "2026-12-24T18:55:17Z",
+                "arxiv:comment": "Accepted by MultiRobust@AAAI-2027",
                 "arxiv:primary_category": {
                     "@term": "cs.AI"
                 },
                 "author": [
                     {
-                        "name": "Roman Belaire"
+                        "name": "Shabnam Hassani"
                     },
                     {
-                        "name": "Ramayya Krishnan"
+                        "name": "Amin Nikanjam"
+                    },
+                    {
+                        "name": "Soroosh Shahtalebi"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.40275v1",
-                "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
-                "updated": "2026-12-24T04:09:08Z",
+                "id": "http://arxiv.org/abs/2612.41425v1",
+                "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+                "updated": "2026-12-24T18:54:45Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.40275v1",
+                        "@href": "https://arxiv.org/abs/2612.41425v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.40275v1",
+                        "@href": "https://arxiv.org/pdf/2612.41425v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimization. We identify four striking phenomena: (i) the learning rate multiplied by the maximal Hessian eigenvalue can remain far above the classical stability threshold of 2, while its directional counterpart continues to oscillate around 2; (ii) projecting out the leading Hessian eigenvector to suppress oscillations either triggers severe loss spikes or fails to accelerate optimization; (iii) moving along the leading Hessian eigenvector achieves surprisingly little loss reduction; and (iv) model merging fails to replace learning rate decay despite its superior asymptotic convergence rate on noisy quadratic models. To understand these phenomena, we turn to one of the simplest nonquadratic models, logistic regression with only two training examples. We prove that gradient descent can sustain arbitrarily large supercritical sharpness over any prescribed horizon while more than halving the loss. The key insight is that while sharpness remains high, the samples dominating the local curvature change at every step, inducing dramatic Hessian rotation. We further discover a strong dependence of Hessian rotation on the learning rate in LLM pretraining. Under full-batch gradient descent, the sharpest Hessian eigendirection remains nearly fixed at small learning rates but rotates by up to $79.2^\\circ$ per step at large learning rates. We conjecture that rapid Hessian rotation at large learning rates poses a fundamental challenge to developing second-order optimizers that outperform large-step first-order methods.",
+                "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target circuit. For a given circuit, a learned selector chooses a bounded set of short probes, and a graph neural network combines their measured responses with circuit structure to select legal correction actions and angles. The model supports end-to-end training from measured circuit-quality feedback, without requiring noise-model parameters or oracle probe/correction labels. Its learned policy is device-specific but shared across target circuits, amortizing training across workloads and enabling correction of unseen circuits without per-circuit retraining. We evaluate the full method using hardware-derived local training followed by fixed-weight deployment on three IBM Heron r2 QPUs under later hardware states. On 32 held-out 11-qubit circuits per device, the method reduces mean residual state infidelity by factors of $1.7\\times$ to $3.0\\times$ relative to no correction and achieves higher mean fidelity than dynamical decoupling and the tested CA-EC implementation. Separately, a reduced-budget experiment demonstrates that live QPU measurements can train the model from random initialization, improving fidelity over no correction on all 32 held-out circuits.",
                 "category": {
-                    "@term": "cs.LG",
+                    "@term": "quant-ph",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-24T04:09:08Z",
-                "arxiv:comment": "34 pages, 14 figures",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "author": [
-                    {
-                        "name": "Huanran Chen"
-                    },
-                    {
-                        "name": "Kaiyue Wen"
-                    },
-                    {
-                        "name": "Haodong Wen"
-                    },
-                    {
-                        "name": "Ke Shen"
-                    },
-                    {
-                        "name": "Kaifeng Lyu"
-                    },
-                    {
-                        "name": "Jun Zhu"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.40272v1",
-                "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
-                "updated": "2026-12-24T04:01:55Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.40272v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.40272v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require neither. For an $n$-dimensional Hamiltonian $H$ with $\\|H\\|\\le\u03b1$, accessed through Hamiltonian evolution, our algorithm prepares a unique ground state using $\\tilde{O}(\u03b1\\sqrt{d_{\\rm eff}}/\u0394)$ queries, where $\u0394$ is the unknown spectral gap and $d_{\\rm eff}\\le n-1$ is an effective excitation dimension that weights each excited level by its inverse squared distance from the ground energy. For a class of Hamiltonians, we prove lower bound $\u03a9(\u03b1\\sqrt{d_{\\rm eff}}/\u0394)$ matching this dependence up to polylogarithmic factors. This upper bound is never worse than the cold-start baseline $\\tilde{O}(\u03b1\\sqrt{n}/\u0394)$ and can be quadratically better. Without any uniqueness promise, we prepare a state whose energy is at most $\\varepsilon$ above the ground energy using $\\tilde{O}(\u03b1\\sqrt{n}/\\varepsilon)$ queries, which is optimal up to polylogarithmic factors. When a guiding state with $\u03b3>0$ overlap with the ground state is available, our methods exploit it while still requiring no gap bound, achieving an instance-dependent upper bound $\\tilde{O}((\u03b1/\u03b3)\\sqrt{\\mathcal{L}_H})$, where $\\mathcal{L}_H$ depends on all excitation levels of $H$. The leading term in this bound never exceeds that of prior gap-free algorithms. Our starting point is a reduction from ground-state preparation to best-arm identification in a new model of hidden-basis quantum multi-armed bandits, in which the arms are unknown orthonormal states rather than named basis states. The same approach also gives improved bounds for preparing the stationary state of reversible Markov chains.",
-                "category": [
-                    {
-                        "@term": "quant-ph",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-24T04:01:55Z",
-                "arxiv:comment": "44 pages",
+                "published": "2026-12-24T18:54:45Z",
+                "arxiv:comment": "22 pages, 7 figures, 10 tables",
                 "arxiv:primary_category": {
                     "@term": "quant-ph"
                 },
                 "author": [
                     {
-                        "name": "Mohsen Heidari"
+                        "name": "Zian Wang"
                     },
                     {
-                        "name": "Mehrdad Moharrami"
-                    },
-                    {
-                        "name": "Alireza Tavakoli"
-                    },
-                    {
-                        "name": "Qin Zhang"
+                        "name": "Himanshu Gupta"
                     }
                 ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.40271v1",
-                "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
-                "updated": "2026-12-24T03:59:43Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.40271v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.40271v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certified robustness represents a more powerful method, as it offers a theoretical guarantee that ensures reliability across all possible perturbations within a predefined bound, while empirical methods provide evidence only for evaluated attack instances and do not guarantee robustness against all admissible perturbations. Existing surveys on robust DRL either treat certification only in passing or conflate it with empirical robustness, leaving the field without a dedicated taxonomy or analysis. This motivates us to conduct a comprehensive survey that focuses exclusively on certified robustness in DRL. Particularly, we propose the first systematic taxonomy of certified robustness strategies in DRL, organizing methods by their certification mechanisms and analyzing their characteristics, strengths, limitations, and applicability; establish the first systematic taxonomy of certification criteria, organizing them by strictness and targets and analyzing their characteristics, limitations, and trade-offs to guide selection; and identify five major challenges and outline five corresponding future research directions.",
-                "category": [
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CR",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-24T03:59:43Z",
-                "arxiv:comment": "This survey paper has been accepted by ACM Computing Surveys",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "author": [
-                    {
-                        "name": "Zhongrui Zhao"
-                    },
-                    {
-                        "name": "Yanan Cai"
-                    },
-                    {
-                        "name": "Zhigang Lu"
-                    },
-                    {
-                        "name": "Ickjai Lee"
-                    },
-                    {
-                        "name": "Longkun Guo"
-                    },
-                    {
-                        "name": "Shuchao Pang"
-                    },
-                    {
-                        "name": "Minhui Xue"
-                    },
-                    {
-                        "name": "Quan Z. Sheng"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.40264v1",
-                "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
-                "updated": "2026-12-24T03:53:22Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.40264v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.40264v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts are plausible, a foundation model acts as a policy over a constrained set of structural choices. The engine redraws the circuit and checks the result against the input netlist and the verified draft. GUARD passed connectivity and geometry checks on all 152 circuits. On the 85 circuits where both GUARD and Weave passed and drew all eligible connections explicitly, GUARD produced 80.7% fewer crossings and 77.8% fewer bends in total. GPT-6.2-Sol passed on 89.5% of circuits when drawing directly. With deterministic routing, all three models tested in both modes exceeded 91%. On 113 circuits with unresolved choices, the gate prevented 26 regressions and yielded improvements on 23 circuits with GPT-6.3-Astra. GUARD exports interactive SVG and generates editable OpenAccess schematics in Cadence Virtuoso via SKILL given the target PDK symbols.",
-                "category": {
-                    "@term": "cs.AI",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-24T03:53:22Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.AI"
-                },
-                "author": {
-                    "name": "Nova-Silicon Team"
-                }
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.40257v1",
-                "title": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning",
-                "updated": "2026-12-24T03:46:07Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.40257v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.40257v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    },
-                    {
-                        "@rel": "related",
-                        "@href": "https://doi.org/10.1109/JIOT.2026.3733382",
-                        "@title": "doi"
-                    }
-                ],
-                "summary": "Selecting an optimal transfer path, defined by which intermediate domains to visit and in what order, is crucial yet underexplored in Gradual Domain Adaptation (GDA), as it strongly influences stability, efficiency, and final accuracy. Prior works typically fix both the number and the ordering of domains, leading to a tradeoff between adaptation efficiency and cumulative error. To address this limitation, we formulate path learning as a sequential decision problem and propose a reinforcement learning (RL) framework that dynamically selects intermediate domains during training. Our method uses an unsupervised surrogate reward based on Wasserstein distances between disentangled latent embeddings, enabling policy learning without target labels. We estimate the optimal number of intermediate domains via inter-domain Wasserstein distances and encode this estimate as a reward prior, discouraging both overly sparse and overly dense paths. A continuous self-training mechanism further refines the model on each selected domain, jointly improving path quality and predictive performance. Extensive experiments on both a simple dataset (Rotated MNIST) and two real-world benchmarks (ADNI for medical imaging and a battery capacity dataset) show consistent gains over GDA baselines. Across classification and regression tasks, our method attains high predictive accuracy and yields compact, effective transfer paths, indicating that path-aware RL improves continuous adaptation.",
-                "category": {
-                    "@term": "cs.LG",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-24T03:46:07Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "arxiv:journal_ref": "IEEE Internet of Things Journal (Volume: 13, Issue: 23, 01 December 2026)",
-                "author": [
-                    {
-                        "name": "Hanbing Liu"
-                    },
-                    {
-                        "name": "Huaze Tang"
-                    },
-                    {
-                        "name": "Yansong Du"
-                    },
-                    {
-                        "name": "Xun Guan"
-                    },
-                    {
-                        "name": "Yang Cao"
-                    },
-                    {
-                        "name": "Xuan Zhang"
-                    },
-                    {
-                        "name": "Jian Song"
-                    },
-                    {
-                        "name": "Xiao-Ping Zhang"
-                    },
-                    {
-                        "name": "Yang Li"
-                    }
-                ],
-                "arxiv:doi": "10.1109/JIOT.2026.3733382"
             }
         ]
     }
