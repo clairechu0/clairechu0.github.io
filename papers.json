@@ -5,629 +5,379 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-28T20:30:50Z",
+        "updated": "2026-12-29T03:23:21Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "662799",
+        "opensearch:totalResults": "663103",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.41457v1",
-                "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-                "updated": "2026-12-24T18:59:57Z",
+                "id": "http://arxiv.org/abs/2612.42512v1",
+                "title": "LLMs and Formal Grammar",
+                "updated": "2026-12-26T03:42:25Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.41457v1",
+                        "@href": "https://arxiv.org/abs/2612.42512v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.41457v1",
+                        "@href": "https://arxiv.org/pdf/2612.42512v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
-                "category": {
-                    "@term": "cs.CV",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-24T18:59:57Z",
-                "arxiv:comment": "74 pages, 29 figures, 13 tables. Project page: https://scene-graph.github.io/survey/",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Shengqiong Wu"
-                    },
-                    {
-                        "name": "Michael Ying Yang"
-                    },
-                    {
-                        "name": "Long Chen"
-                    },
-                    {
-                        "name": "Angela Dai"
-                    },
-                    {
-                        "name": "Ranjay Krishna"
-                    },
-                    {
-                        "name": "Hao Fei"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.41450v1",
-                "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-                "updated": "2026-12-24T18:59:37Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.41450v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.41450v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+                "summary": "Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of an LLM is faithfully described as a finite automaton; internally, we argue, the Transformer is best understood as implementing a bounded parser for context-free grammars (CFGs). We defend this position by drawing together four methodologically independent lines of evidence: complexity-theoretic bounds on Transformers with and without Chain-of-Thought, formal learning theory for CFGs and multiple CFGs, a mechanistic account of CFG parsing via Rotary Position Embedding, and behavioral results---although not conclusive---on the limited generalization of Transformers to MCFG-recognizable languages. We then sketch the research program that the hypothesis defines: each aspect on which it is deliberately silent---the semantic and pragmatic computation that would accompany such parsing, the empirical verification of the parsing mechanism in production-scale LLMs, the possibility of raising the CFG ceiling to mildly context-sensitive grammars, and the asymmetry between comprehension and generation---opens a problem of its own.",
                 "category": {
                     "@term": "cs.CL",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-24T18:59:37Z",
-                "arxiv:comment": "Project page: https://rsigym.org/",
+                "published": "2026-12-26T03:42:25Z",
+                "arxiv:comment": "19 pages",
                 "arxiv:primary_category": {
                     "@term": "cs.CL"
                 },
-                "author": [
-                    {
-                        "name": "Yuxuan Zhang"
-                    },
-                    {
-                        "name": "Haoxiang Cao"
-                    },
-                    {
-                        "name": "Weicheng Gu"
-                    },
-                    {
-                        "name": "Weichu Xie"
-                    },
-                    {
-                        "name": "Hao Zhang"
-                    },
-                    {
-                        "name": "Yiwen Xie"
-                    },
-                    {
-                        "name": "Zhishang Xiang"
-                    },
-                    {
-                        "name": "Junwen Miao"
-                    },
-                    {
-                        "name": "Dingjie Song"
-                    },
-                    {
-                        "name": "Zining Huang"
-                    },
-                    {
-                        "name": "Liya Zhu"
-                    },
-                    {
-                        "name": "Jiarong Liang"
-                    },
-                    {
-                        "name": "Cong Wei"
-                    },
-                    {
-                        "name": "Rui-Jie Zhu"
-                    },
-                    {
-                        "name": "Ruoxi Ning"
-                    },
-                    {
-                        "name": "Haohang Huang"
-                    },
-                    {
-                        "name": "Xuan Lu"
-                    },
-                    {
-                        "name": "Wenlong Deng"
-                    },
-                    {
-                        "name": "Jingzhe Ding"
-                    },
-                    {
-                        "name": "Yifu Luo"
-                    },
-                    {
-                        "name": "Zehao Jin"
-                    },
-                    {
-                        "name": "Zelin Zhao"
-                    },
-                    {
-                        "name": "Hao Yu"
-                    },
-                    {
-                        "name": "Shukai Liu"
-                    },
-                    {
-                        "name": "Siwei Wu"
-                    },
-                    {
-                        "name": "Zhiheng Lyu"
-                    },
-                    {
-                        "name": "Jiajun Shi"
-                    },
-                    {
-                        "name": "Yu Wang"
-                    },
-                    {
-                        "name": "Yueyang Wang"
-                    },
-                    {
-                        "name": "Yuxuan Wu"
-                    },
-                    {
-                        "name": "Jingyuan Zhang"
-                    },
-                    {
-                        "name": "Han Zhou"
-                    },
-                    {
-                        "name": "Penghui Du"
-                    },
-                    {
-                        "name": "Xingwei Qu"
-                    },
-                    {
-                        "name": "Haodong Duan"
-                    },
-                    {
-                        "name": "Ziyang Wu"
-                    },
-                    {
-                        "name": "Cheng Luo"
-                    },
-                    {
-                        "name": "Jun Feng"
-                    },
-                    {
-                        "name": "Yuyu Zhang"
-                    },
-                    {
-                        "name": "Mohan Zhang"
-                    },
-                    {
-                        "name": "Xiaoyu Shen"
-                    },
-                    {
-                        "name": "Yaxin Du"
-                    },
-                    {
-                        "name": "Chengyi Yang"
-                    },
-                    {
-                        "name": "Zhiling Yan"
-                    },
-                    {
-                        "name": "Yuwen Li"
-                    },
-                    {
-                        "name": "Haotian Luo"
-                    },
-                    {
-                        "name": "Xian Wu"
-                    },
-                    {
-                        "name": "Jiajun Wu"
-                    },
-                    {
-                        "name": "Shaoyong Li"
-                    },
-                    {
-                        "name": "Yipeng Zhu"
-                    },
-                    {
-                        "name": "Zhengkang Guo"
-                    },
-                    {
-                        "name": "Tuney Zheng"
-                    },
-                    {
-                        "name": "Jian Yang"
-                    },
-                    {
-                        "name": "Yuhao Wu"
-                    },
-                    {
-                        "name": "Chenghua Lin"
-                    },
-                    {
-                        "name": "Ge Zhang"
-                    },
-                    {
-                        "name": "Dongfu Jiang"
-                    },
-                    {
-                        "name": "Ping Nie"
-                    },
-                    {
-                        "name": "Rui Meng"
-                    },
-                    {
-                        "name": "Wenhu Chen"
-                    },
-                    {
-                        "name": "Shen Yan"
-                    },
-                    {
-                        "name": "Kelsey R. Allen"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.41448v1",
-                "title": "Motion World Models for Robot Control",
-                "updated": "2026-12-24T18:59:23Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.41448v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.41448v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
-                "category": {
-                    "@term": "cs.RO",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-24T18:59:23Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.RO"
-                },
-                "author": [
-                    {
-                        "name": "Xiang Li"
-                    },
-                    {
-                        "name": "Yichi Zhang"
-                    },
-                    {
-                        "name": "Kanchana Ranasinghe"
-                    },
-                    {
-                        "name": "Ryan Burgert"
-                    },
-                    {
-                        "name": "Michael S. Ryoo"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.41446v1",
-                "title": "Calabi's Conjectures for Hypersurfaces",
-                "updated": "2026-12-24T18:59:11Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.41446v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.41446v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "In 1965, Calabi conjectured that all complete smooth minimal hypersurfaces $\u03a3^n$ in $\\mathbb{R}^{n+1}$ are unbounded, and if nonflat have unbounded projections on every $(n-1)$-dimensional subspace of $\\mathbb{R}^{n+1}$, later known as the Calabi-Yau problem for hypersurfaces. For surfaces, $n=2$, Jorge-Xavier in 1980 and Nadirashvili in 1996 gave counterexamples, via holomorphic functions, but the general hypersurface case has remained open.\n  For all $n \\ge 3$, in this paper we construct complete smooth minimal immersions of $D \\times \\mathbb{S}^{n-2}$, where $D \\subset \\mathbb{R}^2$ is the unit disk, into the unit ball in $\\R^{n+1}$, yielding counterexamples to both of Calabi's conjectures.\n  The most technical of the constructions were discovered with the help of publicly available AI models, and Lean formalization of the results is made available.",
-                "category": [
-                    {
-                        "@term": "math.DG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "math.AP",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-24T18:59:11Z",
-                "arxiv:comment": "29 pages; Lean code available",
-                "arxiv:primary_category": {
-                    "@term": "math.DG"
-                },
                 "author": {
-                    "name": "Niels Martin M\u00f8ller"
+                    "name": "Daisuke Bekki"
                 }
             },
             {
-                "id": "http://arxiv.org/abs/2612.41443v1",
-                "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-                "updated": "2026-12-24T18:59:08Z",
+                "id": "http://arxiv.org/abs/2612.42509v1",
+                "title": "Experimentally Calibrated Agentic TCAD Simulation for Field-Plate Geometric Optimization in Vertical $\u03b2$-$\\mathrm{Ga}_{2}\\mathrm{O}_{3}$ Schottky Barrier Diodes",
+                "updated": "2026-12-26T03:38:51Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.41443v1",
+                        "@href": "https://arxiv.org/abs/2612.42509v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.41443v1",
+                        "@href": "https://arxiv.org/pdf/2612.42509v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+                "summary": "Can autonomous AI agents replace expert-intensive workflows that rely on commercially licensed TCAD software to optimize semiconductor devices? To address this question, an AI agent was tasked with optimizing the geometry of a double-field-plate (FP) termination in vertical $\u03b2$-$\\mathrm{Ga}_{2}\\mathrm{O}_{3}$ Schottky barrier diodes. A custom two-dimensional finite element method (FEM) solver was verified against Silvaco ATLAS, and two breakdown models were calibrated using single-FP measurements. Given the design space and objective specified by the researchers, the agent chose to couple differential evolution with the local FEM solver, selected three seeding strategies, and autonomously determined the optimal double-FP geometry without commercial TCAD software. All 15 independently initialized searches converged on the same design, with successive dielectric thickness increments of 140 and 550 nm and lateral spacings of 7 and 8 $\u03bc\\mathrm{m}$. The double-FP design showed an approximately 14% increase in mean breakdown voltage over the best single-FP design during experimental validation. Such an autonomous workflow could extend to more complex TCAD design problems and reduce the number of costly experimental trials.",
                 "category": {
-                    "@term": "cs.CV",
+                    "@term": "physics.app-ph",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-24T18:59:08Z",
-                "arxiv:comment": "Technical Report; 15 pages, 10 figures, 5 tables; Project page at https://enderfga.cn/PixRenderer Code at https://github.com/Enderfga/PixRenderer",
+                "published": "2026-12-26T03:38:51Z",
                 "arxiv:primary_category": {
-                    "@term": "cs.CV"
+                    "@term": "physics.app-ph"
                 },
                 "author": [
                     {
-                        "name": "Guian Fang"
+                        "name": "Ke Zeng"
                     },
                     {
-                        "name": "Dongyue Lu"
-                    },
-                    {
-                        "name": "Shengju Qian"
-                    },
-                    {
-                        "name": "Hanlin Chen"
-                    },
-                    {
-                        "name": "Dixuan Lin"
-                    },
-                    {
-                        "name": "Junchao Huang"
-                    },
-                    {
-                        "name": "Lutao Jiang"
-                    },
-                    {
-                        "name": "Yuchao Gu"
-                    },
-                    {
-                        "name": "Xin Wang"
-                    },
-                    {
-                        "name": "Mike Zheng Shou"
+                        "name": "Nafis Imtiaz Rahman"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.41439v1",
-                "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
-                "updated": "2026-12-24T18:58:21Z",
+                "id": "http://arxiv.org/abs/2612.42503v1",
+                "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
+                "updated": "2026-12-26T03:20:57Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.41439v1",
+                        "@href": "https://arxiv.org/abs/2612.42503v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.41439v1",
+                        "@href": "https://arxiv.org/pdf/2612.42503v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
-                "category": [
-                    {
-                        "@term": "cs.RO",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-24T18:58:21Z",
-                "arxiv:comment": "Project page: https://seasoned-place.github.io",
-                "arxiv:primary_category": {
-                    "@term": "cs.RO"
-                },
-                "author": [
-                    {
-                        "name": "Jonguk Cheon"
-                    },
-                    {
-                        "name": "Jeonghwa Heo"
-                    },
-                    {
-                        "name": "Seokjin Park"
-                    },
-                    {
-                        "name": "Yeonsoo Park"
-                    },
-                    {
-                        "name": "Gyeongrak Choe"
-                    },
-                    {
-                        "name": "H. Jin Kim"
-                    },
-                    {
-                        "name": "Youngseok Jang"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.41437v1",
-                "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-                "updated": "2026-12-24T18:58:11Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.41437v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.41437v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
-                "category": [
-                    {
-                        "@term": "cs.RO",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-24T18:58:11Z",
-                "arxiv:comment": "45 pages, 16 figures, 16 tables. Project page: https://rua-r1.github.io ; Code: https://github.com/RLinf/RLinf/tree/reproduce/rua-r1 ; Model: https://huggingface.co/RLinf/RUA-R1",
-                "arxiv:primary_category": {
-                    "@term": "cs.RO"
-                },
-                "author": [
-                    {
-                        "name": "Zhexuan Xu"
-                    },
-                    {
-                        "name": "Yuchen Yan"
-                    },
-                    {
-                        "name": "Zuojun Li"
-                    },
-                    {
-                        "name": "Ke Cheng"
-                    },
-                    {
-                        "name": "Changwei Peng"
-                    },
-                    {
-                        "name": "Hao Lin"
-                    },
-                    {
-                        "name": "Chunyang Zhu"
-                    },
-                    {
-                        "name": "Zhen Guo"
-                    },
-                    {
-                        "name": "Zhanpeng Huang"
-                    },
-                    {
-                        "name": "Ranwen Jia"
-                    },
-                    {
-                        "name": "Caizimu Shen"
-                    },
-                    {
-                        "name": "Jialin Zhang"
-                    },
-                    {
-                        "name": "Xu Fu"
-                    },
-                    {
-                        "name": "Lei Ke"
-                    },
-                    {
-                        "name": "Zhijun Chen"
-                    },
-                    {
-                        "name": "Yanghao Li"
-                    },
-                    {
-                        "name": "Wenhao Tang"
-                    },
-                    {
-                        "name": "Wenbo Li"
-                    },
-                    {
-                        "name": "Yinuo Chen"
-                    },
-                    {
-                        "name": "Qi Yao"
-                    },
-                    {
-                        "name": "Ke Yang"
-                    },
-                    {
-                        "name": "Weiyang Wang"
-                    },
-                    {
-                        "name": "Shengbang Liu"
-                    },
-                    {
-                        "name": "Yufan Chen"
-                    },
-                    {
-                        "name": "Haoyang Yu"
-                    },
-                    {
-                        "name": "Tianlin Li"
-                    },
-                    {
-                        "name": "Quanlu Zhang"
-                    },
-                    {
-                        "name": "Boxun Li"
-                    },
-                    {
-                        "name": "Feng Gao"
-                    },
-                    {
-                        "name": "Chao Yu"
-                    },
-                    {
-                        "name": "Yu Wang"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.41432v1",
-                "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-                "updated": "2026-12-24T18:56:31Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.41432v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.41432v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+                "summary": "Car-following (CF) models are the core of microscopic traffic simulation, which is used to evaluate traffic management and automated driving before deployment. On multi-lane freeways, drivers adjust their car following to surrounding vehicles. Existing hybrid CF models do not attribute the influence of surrounding vehicles to each factor through an interpretable behavioral parameter, and they are trained with one simulated vehicle following a recorded leader, whereas in simulation vehicles follow simulated leaders. This paper proposes the Dynamic Perception Model (DPM), a hybrid CF model in which perceivable surrounding traffic factors adjust the desired time headway of the Intelligent Driver Model (IDM) with Shapley attribution to each factor, and the perceived gap and speed difference pass gradually to a new leader. DPM is trained in closed loop with whole lanes simulated. On NGSIM I-80 and US-101 data, the learned effects agree with empirical findings on the anticipation and relaxation around lane changes. In whole-lane simulations, DPM achieves the lowest NRMSE on both sites, 15% to 22% lower than that of the IDM and PERL, and 0.7% and 1.6% of the followers of recorded cut-ins brake harder than 3 m/s$^2$, against 4.5% to 11.0% for both baselines. This research offers a direction for microscopic traffic simulation and driving-behavior modeling in which learned models remain empirically verifiable and support reliable evaluations of traffic management and automated driving.",
                 "category": [
                     {
                         "@term": "cs.LG",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
+                    {
+                        "@term": "eess.SY",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-26T03:20:57Z",
+                "arxiv:comment": "22 pages, 7 figures, 8 tables",
+                "arxiv:primary_category": {
+                    "@term": "cs.LG"
+                },
+                "author": [
+                    {
+                        "name": "Yan Chen"
+                    },
+                    {
+                        "name": "Yunmei Liu"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.42500v1",
+                "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
+                "updated": "2026-12-26T03:16:03Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.42500v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.42500v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Peer review relies on a few experts judging a manuscript within weeks, yet how closely those early judgments align with later scientific attention and methodological scrutiny remains unclear. This study links open peer-review records for 8,915 submissions to the International Conference on Learning Representations (ICLR, 2020-2022) with 409,596 citations over the following 3 years. Reviewer ratings identify future highly cited papers well above chance, yet 44.7-47.7% of the top 10% of submissions by citations fall outside the top 20% by rating; adding reviewers yields diminishing returns (still leaving 30.1-33.6% missed even with unlimited reviewers in a Spearman-Brown model), and closer reviewer agreement shows no consistent benefit. When selecting the same number of papers as actually accepted each year, actual conference decisions miss fewer highly cited papers than mean ratings alone (21.4% versus 26.2%), yet more than one-fifth are still rejected. Beyond scores and decisions, reviews match methodological weaknesses later raised by citing papers far more often than other reviews in the same field. Yet 60.8% of these methodological weaknesses are not raised in the original reviews. Unlike selecting papers by rating, however, adding a fourth reviewer still substantially broadens problem detection because most matched weaknesses are spotted by only a single reviewer. These gaps suggest structural limits of relying on a few experts within weeks, supporting evaluation systems that revisit early verdicts as community evidence grows.",
+                "category": {
+                    "@term": "cs.AI",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-26T03:16:03Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.AI"
+                },
+                "author": [
+                    {
+                        "name": "Jiacheng Yao"
+                    },
+                    {
+                        "name": "Xiaoqian Zhang"
+                    },
+                    {
+                        "name": "Jinquan Zheng"
+                    },
+                    {
+                        "name": "Chenyang Gu"
+                    },
+                    {
+                        "name": "Pujun Zheng"
+                    },
+                    {
+                        "name": "Meicong Zhang"
+                    },
+                    {
+                        "name": "Yufeng Duan"
+                    },
+                    {
+                        "name": "Guoxiu He"
+                    },
+                    {
+                        "name": "Qi Zhang"
+                    },
+                    {
+                        "name": "Aixin Sun"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.42499v1",
+                "title": "USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset",
+                "updated": "2026-12-26T03:13:50Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.42499v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.42499v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    },
+                    {
+                        "@rel": "related",
+                        "@href": "https://doi.org/10.52202/079017-1735",
+                        "@title": "doi"
+                    }
+                ],
+                "summary": "In this paper, we introduce the USCILab3D dataset, a large-scale, annotated outdoor dataset designed for versatile applications across multiple domains, including computer vision, robotics, and machine learning. The dataset was acquired using a mobile robot equipped with 5 cameras and a 32-beam, $360^{\\circ}$ scanning LIDAR. The robot was teleoperated, over the course of a year and under a variety of weather and lighting conditions, through a rich variety of paths within the USC campus (229 acres = $\\sim 92.7$ hectares). The raw data was annotated using state-of-the-art large foundation models, and processed to provide multi-view imagery, 3D reconstructions, semantically-annotated images and point clouds (267 semantic categories), and text descriptions of images and objects within. The dataset also offers a diverse array of complex analyses using pose-stamping and trajectory data. In sum, the dataset offers 1.4M point clouds and 10M images ($\\sim 6$TB of data). Despite covering a narrower geographical scope compared to a whole-city dataset, our dataset prioritizes intricate intersections along with denser multi-view scene images and semantic point clouds, enabling more precise 3D labelling and facilitating a broader spectrum of 3D vision tasks. For dataset access and project details, see https://sites.google.com/view/uscilab3d/",
+                "category": {
+                    "@term": "cs.CV",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-26T03:13:50Z",
+                "arxiv:comment": "Published at NeurIPS 2024, Datasets and Benchmarks Track. 14 pages plus 7 pages of supplementary material. Updated dataset links",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "arxiv:journal_ref": "Advances in Neural Information Processing Systems 37 (2024), 54734-54747",
+                "author": [
+                    {
+                        "name": "Kiran Lekkala"
+                    },
+                    {
+                        "name": "Henghui Bao"
+                    },
+                    {
+                        "name": "Peixu Cai"
+                    },
+                    {
+                        "name": "Wei Zer Lim"
+                    },
+                    {
+                        "name": "Chen Liu"
+                    },
+                    {
+                        "name": "Laurent Itti"
+                    }
+                ],
+                "arxiv:doi": "10.52202/079017-1735"
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.42498v1",
+                "title": "The finite basis problem for semirings is hard",
+                "updated": "2026-12-26T03:11:54Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.42498v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.42498v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We present an encoding of directed graph homomorphism problems into additively idempotent semirings that is sufficiently tight to control axiomatisability properties of homomorphism classes equationally. Two consequences are that it is \\texttt{NP}-hard within the class of semirings to determine when a finite ai-semiring admits a finite axiomatisation for its identities and to determine when a finite ai-semiring generates a variety with tractable membership problem. These results hold even when the addition operation is idempotent and the multiplication is $4$-nilpotent: all products of length $4$ are equal.",
+                "category": [
+                    {
+                        "@term": "math.LO",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.RA",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-26T03:11:54Z",
+                "arxiv:primary_category": {
+                    "@term": "math.LO"
+                },
+                "author": {
+                    "name": "Marcel Jackson"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.42497v1",
+                "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
+                "updated": "2026-12-26T03:09:21Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.42497v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.42497v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Urban spatial reasoning typically relies on external tools to acquire spatial evidence and on multi-step derivations to reach final decisions. However, answer correctness does not imply derivation faithfulness: models may produce correct answers despite misusing spatial evidence or making errors in intermediate derivations. Outcome-only evaluation and training cannot distinguish these trajectories from faithful ones yielding the same answer. To address this, we propose UrbanSDF (Urban Spatial Derivation Faithfulness), a framework for faithful urban spatial reasoning. UrbanSDF explicitly models how entity bindings determine tool arguments, how returned observations support spatial computations, and how these computations determine final decisions. To verify these dependencies, we construct executable derivation certificates that assess derivation faithfulness separately from outcome correctness. The resulting feedback guides a progressive training strategy: after tool-protocol supervision, we address detected errors via targeted process supervision with faithful demonstrations, improving faithful trajectory generation under limited sampling. Building on this supervision, Conditional-Dual GRPO separates outcome and process feedback during online interaction to favor faithful derivations among answer-correct trajectories. Across four spatial reasoning tasks, UrbanSDF maintains task accuracy while increasing the proportion of faithful trajectories among correct answers by an average of 31.0% relatively over the strongest baseline. Our code is available at https://github.com/yiiixuan12/urbansdf_v2.",
+                "category": [
+                    {
+                        "@term": "cs.AI",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-26T03:09:21Z",
+                "arxiv:comment": "Accepted to ICLR 2027. 24 pages, 8 figures, 22 tables",
+                "arxiv:primary_category": {
+                    "@term": "cs.AI"
+                },
+                "author": [
+                    {
+                        "name": "Yixuan Wang"
+                    },
+                    {
+                        "name": "Pengyang Wang"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.42494v1",
+                "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
+                "updated": "2026-12-26T03:00:07Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.42494v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.42494v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wireless links; conventional magnitude-based compression ignores loss curvature and erroneously discards action-critical parameters, causing embodied task failures; and time-varying fading channels render static compression budgets either wasteful or deadline-violating. To address this, we propose CAFE (Curvature-Aware Federated Edge Fine-Tuning), a sparse uplink framework built on two complementary mechanisms. On the compression side, a Fisher-information-based selection rule scores each LoRA (Low-Rank Adaptation) update by curvature-weighted information density, preventing the convergence collapse caused by magnitude-based compression in embodied multi-agent federated learning. On the transmission side, a 3GPP-compliant channel-adaptive protocol dynamically translates instantaneous uplink capacity into a per-round compression budget $K(t)$ under hard latency constraints. Evaluations on a 40-client federated network running OpenVLA across three representative wireless regimes show that CAFE reduces communication overhead while improving accuracy by 8.9 percentage points over the full-communication baseline, achieving over 91% of the centralized performance ceiling and validating the joint effectiveness of curvature-aware selection and channel-adaptive budget allocation across diverse channel conditions.",
+                "category": {
+                    "@term": "cs.AI",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-26T03:00:07Z",
+                "arxiv:comment": "6 pages, 3 figures, 3 tables. Accepted for publication in the 2026 IEEE Global Communications Conference (GLOBECOM)",
+                "arxiv:primary_category": {
+                    "@term": "cs.AI"
+                },
+                "author": [
+                    {
+                        "name": "Lin Li"
+                    },
+                    {
+                        "name": "Lixin Li"
+                    },
+                    {
+                        "name": "Wensheng Lin"
+                    },
+                    {
+                        "name": "Yufeng Zheng"
+                    },
+                    {
+                        "name": "Zhu Han"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.42486v1",
+                "title": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
+                "updated": "2026-12-26T02:38:35Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.42486v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.42486v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Agentic AI tools could help K-12 teachers adapt reading passages and math word problems for learners with dyslexia and dyscalculia. In low-resource schools, such a tool may have to run offline on a shared laptop, so it would need a small model. We ask how much review work such a tool leaves for the teacher. We turn rules that a teacher could state in plain words, such as \"at most 15 words per sentence\" or \"keep every number\", into automatic checks. The agent checks its own output, revises it using the failed checks, and sends what it still cannot fix to the teacher. We tested three open models with 1 to 3 billion parameters on a laptop, each on 40 reading passages and 40 word problems from public benchmarks. We set the rules ourselves and no teachers took part. After up to two revisions, the checks still left 15%-82.5% of reading items and 17.5%-40% of math items for the teacher, depending on the model. In math, more items passed with feedback from the checks than with a plain retry; in reading, the models differed. Some accepted items were still wrong. A larger local model, used as an auditor, got a different answer on 18 of 74 accepted rewrites of math problems it had solved, and flagged 5 of 53 accepted reading rewrites. A teacher would still need to spot-check accepted items.",
+                "category": [
                     {
                         "@term": "cs.AI",
                         "@scheme": "http://arxiv.org/schemas/atom"
@@ -637,107 +387,99 @@
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-24T18:56:31Z",
-                "arxiv:comment": "29 pages",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "author": [
-                    {
-                        "name": "Abdelrahman Elsayed"
-                    },
-                    {
-                        "name": "Ahmed Heakl"
-                    },
-                    {
-                        "name": "Abdelrahman Shaker"
-                    },
-                    {
-                        "name": "Fahad Khan"
-                    },
-                    {
-                        "name": "Salman Khan"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.41428v1",
-                "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-                "updated": "2026-12-24T18:55:17Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.41428v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.41428v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
-                "category": [
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-24T18:55:17Z",
-                "arxiv:comment": "Accepted by MultiRobust@AAAI-2027",
+                "published": "2026-12-26T02:38:35Z",
                 "arxiv:primary_category": {
                     "@term": "cs.AI"
                 },
                 "author": [
                     {
-                        "name": "Shabnam Hassani"
+                        "name": "Jack Liu"
                     },
                     {
-                        "name": "Amin Nikanjam"
+                        "name": "Wen Huang"
                     },
                     {
-                        "name": "Soroosh Shahtalebi"
+                        "name": "Jiaqi Liu"
                     }
                 ]
             },
             {
-                "id": "http://arxiv.org/abs/2612.41425v1",
-                "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
-                "updated": "2026-12-24T18:54:45Z",
+                "id": "http://arxiv.org/abs/2612.42483v1",
+                "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+                "updated": "2026-12-26T02:31:14Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.41425v1",
+                        "@href": "https://arxiv.org/abs/2612.42483v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.41425v1",
+                        "@href": "https://arxiv.org/pdf/2612.42483v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target circuit. For a given circuit, a learned selector chooses a bounded set of short probes, and a graph neural network combines their measured responses with circuit structure to select legal correction actions and angles. The model supports end-to-end training from measured circuit-quality feedback, without requiring noise-model parameters or oracle probe/correction labels. Its learned policy is device-specific but shared across target circuits, amortizing training across workloads and enabling correction of unseen circuits without per-circuit retraining. We evaluate the full method using hardware-derived local training followed by fixed-weight deployment on three IBM Heron r2 QPUs under later hardware states. On 32 held-out 11-qubit circuits per device, the method reduces mean residual state infidelity by factors of $1.7\\times$ to $3.0\\times$ relative to no correction and achieves higher mean fidelity than dynamical decoupling and the tested CA-EC implementation. Separately, a reduced-budget experiment demonstrates that live QPU measurements can train the model from random initialization, improving fidelity over no correction on all 32 held-out circuits.",
+                "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, and team-agent task. We distinguish the number of human users from the number of software agents and organize the literature around six themes. Second, we compare mechanisms for information sharing, team memory, requirement processing and task planning, collaborative execution, privacy and permission governance, and result verification and feedback reuse. We distinguish evidence from real teams, single-human studies, simulated multi-user settings, and pure-agent benchmarks, and catalog selected code and data resources. Third, we examine how locally successful mechanisms can fail across stages and outline open problems in decision-state tracking, permission continuity, commitment stability under replanning, and joint human--machine cost evaluation. This synthesis provides a basis for designing, governing, and evaluating team agents. All the related resources, including research papers, open-source data, and projects, are collected for the community in https://github.com/hw082/awesome-team-agents.",
                 "category": {
-                    "@term": "quant-ph",
+                    "@term": "cs.AI",
                     "@scheme": "http://arxiv.org/schemas/atom"
                 },
-                "published": "2026-12-24T18:54:45Z",
-                "arxiv:comment": "22 pages, 7 figures, 10 tables",
+                "published": "2026-12-26T02:31:14Z",
                 "arxiv:primary_category": {
-                    "@term": "quant-ph"
+                    "@term": "cs.AI"
                 },
                 "author": [
                     {
-                        "name": "Zian Wang"
+                        "name": "Jianxing Liu"
                     },
                     {
-                        "name": "Himanshu Gupta"
+                        "name": "Wan Huang"
+                    },
+                    {
+                        "name": "Siqi Meng"
+                    },
+                    {
+                        "name": "Yilin Xiao"
+                    },
+                    {
+                        "name": "Yu Liu"
+                    },
+                    {
+                        "name": "Lihong Wang"
+                    },
+                    {
+                        "name": "Xixi Rao"
+                    },
+                    {
+                        "name": "Xiangkun Wang"
+                    },
+                    {
+                        "name": "Chaofan Pan"
+                    },
+                    {
+                        "name": "Xuemei Cao"
+                    },
+                    {
+                        "name": "Chuang Zhou"
+                    },
+                    {
+                        "name": "Junnan Dong"
+                    },
+                    {
+                        "name": "Shengyuan Chen"
+                    },
+                    {
+                        "name": "Qinggang Zhang"
+                    },
+                    {
+                        "name": "Xiao Huang"
+                    },
+                    {
+                        "name": "Xin Yang"
+                    },
+                    {
+                        "name": "Lingfei Ren"
                     }
                 ]
             }
