@@ -5,556 +5,480 @@
         "@xmlns": "http://www.w3.org/2005/Atom",
         "id": "https://arxiv.org/api/GYXgOfCBQdW2qz4J20yiNWanGQo",
         "title": "arXiv Query: search_query=all:machine OR all:learning, OR all:AI, OR all:deep OR all:learning&id_list=&start=0&max_results=10",
-        "updated": "2026-12-31T19:22:10Z",
+        "updated": "2027-01-01T09:08:09Z",
         "link": {
             "@href": "https://arxiv.org/api/query?search_query=all:machine+OR+(all:learning,+OR+(all:AI,+OR+(all:deep+OR+all:learning)))&start=0&max_results=10&id_list=",
             "@type": "application/atom+xml"
         },
         "opensearch:itemsPerPage": "10",
-        "opensearch:totalResults": "664909",
+        "opensearch:totalResults": "665474",
         "opensearch:startIndex": "0",
         "entry": [
             {
-                "id": "http://arxiv.org/abs/2612.49157v1",
-                "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-                "updated": "2026-12-30T18:59:49Z",
+                "id": "http://arxiv.org/abs/2612.51197v1",
+                "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+                "updated": "2026-12-31T18:59:43Z",
                 "link": [
                     {
-                        "@href": "https://arxiv.org/abs/2612.49157v1",
+                        "@href": "https://arxiv.org/abs/2612.51197v1",
                         "@rel": "alternate",
                         "@type": "text/html"
                     },
                     {
-                        "@href": "https://arxiv.org/pdf/2612.49157v1",
+                        "@href": "https://arxiv.org/pdf/2612.51197v1",
                         "@rel": "related",
                         "@type": "application/pdf",
                         "@title": "pdf"
                     }
                 ],
-                "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+                "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene and revises the earlier content it overlaps. A generator trained in a closed loop reads the scene, taking the layout of the world from it and repairing its local errors instead of reproducing them. The same scene serves as a 3D output that can be explored during generation. Experiments on DL3DV and RealEstate10K show that WorldRW outperforms recent world models in both consistency and realism. The advantage holds on out-of-domain scenes from Mip-NeRF 360 and Tanks and Temples. A distilled four-step student keeps this consistency at 7 fps, and on real video, the updater alone outperforms existing online feed-forward 3D Gaussian reconstruction methods. Together, these results make a revisable 3D Gaussian scene a practical memory for consistent long-range world generation. The project page is available at https://worldrw.github.io/.",
+                "category": {
+                    "@term": "cs.CV",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-31T18:59:43Z",
+                "arxiv:primary_category": {
+                    "@term": "cs.CV"
+                },
+                "author": [
+                    {
+                        "name": "Jiahua Dong"
+                    },
+                    {
+                        "name": "Shuai Tang"
+                    },
+                    {
+                        "name": "Yu-Xiong Wang"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51173v1",
+                "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+                "updated": "2026-12-31T18:55:33Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51173v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51173v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diffusion bridge for recovering full-count whole-body PET images: sampling starts from the low-count image itself, and the injected noise is scaled by the pixel-wise residual between the low-count and full-count images, a heuristic proxy for spatially varying degradation. Approach: ReSPET learns the conditional distribution of the full-count image given the low-count image, and sampling starts from the low-count image. We used whole-body $^{18}$F-FDG PET scans of 961 patients from the Ultra-low Dose PET (UDPET) challenge, acquired on two total-body scanners (Quadra and uExplorer). Low-count images (five levels, 1%-25% of full count) were generated from the same acquisition. We trained one 2D coronal model per count level, with patient-level splitting and 177 test patients. ReSPET was compared with U-Net, SwinIR, CycleGAN and the generalized Ornstein-Uhlenbeck bridge (GOUB) using patient-level peak signal-to-noise ratio (PSNR), structural similarity index (SSIM) and normalized mean absolute error (NMAE). Main results: ReSPET achieved the best PSNR, SSIM and NMAE at every count level. At 1%, its PSNR and SSIM were 1.72 dB and 0.019 higher than the strongest baseline (SwinIR), and NMAE was about 24% lower. Margins shrank at higher counts; at 25%, the PSNR difference from U-Net (0.02 dB) was not statistically significant. Significance: ReSPET improved fidelity, mainly at very low counts, with few sampling steps. Quantitative accuracy and lesion detectability were not assessed and need further evaluation before clinical use.",
+                "category": [
+                    {
+                        "@term": "physics.med-ph",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.CV",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-31T18:55:33Z",
+                "arxiv:comment": "19 pages, 4 figures, 2 tables",
+                "arxiv:primary_category": {
+                    "@term": "physics.med-ph"
+                },
+                "author": [
+                    {
+                        "name": "Zibing Wang"
+                    },
+                    {
+                        "name": "Mojtaba Safari"
+                    },
+                    {
+                        "name": "Shansong Wang"
+                    },
+                    {
+                        "name": "Mingzhe Hu"
+                    },
+                    {
+                        "name": "Xiaofeng Yang"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51172v1",
+                "title": "Cross-solver multibody modelling and verification with language-model agents",
+                "updated": "2026-12-31T18:55:31Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51172v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51172v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia conventions, and constraint representations differ substantially. When language-model agents write or convert solver inputs directly from memory, they often introduce syntax errors, convention mismatches, and unverified dynamics. Existing neutral formats provide neither machine-checkable approximation assumptions nor agent lookup guidance, whereas recent multibody language-model studies focus on single-solver code generation. This article presents a cross-solver multibody domain skill organizing modelling, translation, and verification into a closed four-stage workflow. Rather than emitting solver-specific files directly, the agent queries a read-only semantic catalogue, authors a solver-neutral rigid-body model checked for initial kinematic closure, projects it forward under explicit realization contracts and refusal boundaries, and verifies centre-of-mass positions and spatial orientations. The conversion layer achieves sub-micrometre median agreement on exact-contract elementary laws and meets position, orientation, and archival energy criteria across multibody assemblies and IFToMM benchmarks spanning five solvers. Agent evaluations combining component removals, an open-weight sweep, and failure analyses confirm the value of catalogue and workflow guidance while identifying multi-step tool execution and spatial assembly as the main open-weight bottlenecks.",
+                "category": {
+                    "@term": "cs.RO",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-31T18:55:31Z",
+                "arxiv:comment": "24 pages, 6 figures, 8 tables",
+                "arxiv:primary_category": {
+                    "@term": "cs.RO"
+                },
+                "author": [
+                    {
+                        "name": "Zhilu Qi"
+                    },
+                    {
+                        "name": "Zhiwen Xiao"
+                    },
+                    {
+                        "name": "Gexue Ren"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51164v1",
+                "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+                "updated": "2026-12-31T18:53:58Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51164v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51164v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.",
+                "category": [
+                    {
+                        "@term": "stat.ML",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.CE",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-31T18:53:58Z",
+                "arxiv:primary_category": {
+                    "@term": "stat.ML"
+                },
+                "author": [
+                    {
+                        "name": "Dhruv V. Patel"
+                    },
+                    {
+                        "name": "Jonghyun Lee"
+                    },
+                    {
+                        "name": "Matthew W. Farthing"
+                    },
+                    {
+                        "name": "Peter K. Kitanidis"
+                    },
+                    {
+                        "name": "Eric F. Darve"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51148v1",
+                "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+                "updated": "2026-12-31T18:50:58Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51148v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51148v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.",
+                "category": [
+                    {
+                        "@term": "cond-mat.str-el",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "cs.LG",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "physics.comp-ph",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "quant-ph",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-31T18:50:58Z",
+                "arxiv:comment": "8 pages; 4 figures",
+                "arxiv:primary_category": {
+                    "@term": "cond-mat.str-el"
+                },
+                "author": [
+                    {
+                        "name": "Shouvik Sur"
+                    },
+                    {
+                        "name": "Sayan Mitra"
+                    },
+                    {
+                        "name": "Chandan Setty"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51147v1",
+                "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise",
+                "updated": "2026-12-31T18:50:45Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51147v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51147v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community into sub-clusters whose grouping is unidentifiable from features alone, requiring a second source such as labels or an interaction network. Yet fusing features with a network raises a core challenge: when the noise tails are unknown, the relative reliability of the two sources cannot be calibrated in advance. We address both challenges for community detection in the Degree-Corrected Contextual Stochastic Block Model with feature dimension sublinear in sample size, where community-specific centers, covariances, and noise tails are unknown. First, we establish a supervision barrier: whereas well-separated communities under Gaussian noise allow unsupervised recovery, labels or graph edges are necessary under sub-Gaussian noise at any separation. Second, we design an efficient adaptive fusion algorithm that resolves feature ambiguity via the network or labels and calibrates the feature-to-network weight without knowing the tails or model parameters. Above a sharp threshold in a combined graph-feature signal, our algorithm achieves exact recovery without labels even when neither source alone can, and below it attains an error rate decaying exponentially in this signal with sufficient labels. We further show that when tails can be heavier than a variance-matched Gaussian, this threshold and error exponent are minimax optimal even against an oracle knowing the noise law and model parameters. In the worst case, such tails weaken the feature signal and erase the covariance-difference gains of Gaussian models, yet adapting to unknown tails with our algorithm is asymptotically costless. Our theoretical findings are validated by extensive numerical experiments.",
+                "category": [
+                    {
+                        "@term": "math.ST",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.PR",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "stat.ME",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "stat.ML",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-31T18:50:45Z",
+                "arxiv:comment": "73 pages, 12 figures",
+                "arxiv:primary_category": {
+                    "@term": "math.ST"
+                },
+                "author": {
+                    "name": "Hai-Xiao Wang"
+                }
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51146v1",
+                "title": "Proof of the Belinski-Khalatnikov-Lifshitz conjecture",
+                "updated": "2026-12-31T18:50:38Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51146v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51146v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We establish the Belinski-Khalatnikov-Lifshitz (BKL) conjecture for the vacuum Einstein equations. This conjecture describes the generic fate of observers approaching a cosmological singularity. On a spatial ball, we construct a probability measure on initial data with Gevrey regularity by projecting a Gaussian measure onto the set of solutions to the Hamiltonian and momentum constraints. We prove that these data admit a Gevrey-regular Cauchy development in which, with positive probability: a positive fraction (in spatial dimension at least 4) or a maximal-dimensional set (in spatial dimension 3) of future-directed timelike geodesic observers reach a curvature singularity in finite proper time. Along these worldlines the geometry exhibits the predicted BKL behavior and there exists a frame which diagonalizes the spatial metric and has a non-degenerate limit in spatial coordinates transported by the normal flow. In the causal past of each such worldline, the terms involving spatial derivatives become subleading and the geometry is described by successive approximate Kasner epochs and Bianchi II bounces, as predicted by physicists. The BKL map governs the transitions across gravitational bounces, which occur infinitely many times in spatial dimensions between 3 and 9 and only finitely many times in higher dimensions. Moreover, for dimensions 4 to 9, the fraction of observers tends to one when initial data is restricted to be deep in the rolling regime, which we define. We estimate the expected fraction of excluded observers by relying on sensitivity of billiard trajectories to their initial data. For all observers who avoid these non-generic phenomena, our method relies on Gevrey estimates for existence and stability, both at the linearized and nonlinear levels.",
+                "category": [
+                    {
+                        "@term": "gr-qc",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    },
+                    {
+                        "@term": "math.AP",
+                        "@scheme": "http://arxiv.org/schemas/atom"
+                    }
+                ],
+                "published": "2026-12-31T18:50:38Z",
+                "arxiv:comment": "677 pages",
+                "arxiv:primary_category": {
+                    "@term": "gr-qc"
+                },
+                "author": [
+                    {
+                        "name": "Bruno Le Floch"
+                    },
+                    {
+                        "name": "Philippe G. LeFloch"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51144v1",
+                "title": "A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data",
+                "updated": "2026-12-31T18:50:24Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51144v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51144v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We select 18 strong LRD candidates in this redshift range, over an area of $452 \\mathrm{arcmin}^2$ with full imaging coverage from all facilities. To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting. Our results show that SED fitting is particularly effective because it captures both the V-shaped UV-optical continuum and the near-infrared turnover characteristic of high-redshift LRDs. We emphasize the necessity of deep photometry beyond 2 microns to constrain the pseudo-blackbody optical emission of LRDs and the deficit of hot dust emission that most crucially distinguish LRDs from dust-reddened active galactic nuclei. Using spectroscopic coverage from Roman prism and grism, JWST NIRCam WFSS and NIRSpec PRISM, and Euclid NISP grism, we confirm redshifts for 14 of the 18 candidates. Four LRD candidates show evidence of broad H$\u03b1$ emission, while the remaining candidates are either too faint or lack H$\u03b1$ coverage for broad-line identification. At cosmic noon ($1<z<3$), the depth of the JWST NIRCam imaging allows us to trace the rest-frame optical luminosity function down to $M_{5500}=-19$ mag. For sources brighter than this limit, we measure preliminary completeness-corrected comoving number densities of $1.13^{+2.60}_{-0.94}\\times10^{-6}$ $\\mathrm{cMpc}^{-3}$ at $1\\leq z<2$ and $11.28^{+6.37}_{-4.46}\\times10^{-6}$ $\\mathrm{cMpc}^{-3}$ at $2\\leq z<3$. We discuss the limitations of photometric LRD selection with Roman data and compare with recent results of similar LRD searches using Roman.",
+                "category": {
+                    "@term": "astro-ph.GA",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-31T18:50:24Z",
+                "arxiv:comment": "24 pages, 13 figures. Comments are welcome!",
+                "arxiv:primary_category": {
+                    "@term": "astro-ph.GA"
+                },
+                "author": [
+                    {
+                        "name": "Zhiwei Pan"
+                    },
+                    {
+                        "name": "Yue Shen"
+                    },
+                    {
+                        "name": "Ming-Yang Zhuang"
+                    },
+                    {
+                        "name": "Qiaoya Wu"
+                    },
+                    {
+                        "name": "Jason Reeves"
+                    },
+                    {
+                        "name": "Feige Wang"
+                    },
+                    {
+                        "name": "Yilun Ma"
+                    },
+                    {
+                        "name": "Alex Kiely"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51135v1",
+                "title": "The Brightness Distribution of Faint Trans-Neptunian Object Candidates (F146 $\\approx 28$ AB) from a Single Deep, Wide-Field Roman Space Telescope Visit",
+                "updated": "2026-12-31T18:47:30Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51135v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51135v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Serendipitous detections of distant solar system objects in space-based surveys can constrain the faint end of the trans-Neptunian luminosity function and the radial extent of the Kuiper belt. A single Nancy Grace Roman Space Telescope visit near the ecliptic yielded 153 trans-Neptunian object candidates as faint as F146 = 28.99 AB. Counts roughly double per magnitude from F146 = 26 to 28 ($\u03b1= 0.32 \\pm 0.09$ mag$^{-1}$). We detect 59 candidates at F146 $\\geq 28$, but declining completeness leaves any turnover unresolved. Assuming a geometric albedo of 0.10, we estimate diameters of 25--155 km (median 53 km) for the 21 candidates with distances constrained to 30--60 au. At $28 \\leq \\mathrm{F146} < 28.5$, the 95% upper limit on the fraction beyond 60 au ranges from 22% to 41%, depending on the radial model. A separate multiday Roman survey places eight brighter candidates beyond 60 au, including three at 91--100 au with estimated diameters of 160--264 km for the same albedo.",
+                "category": {
+                    "@term": "astro-ph.EP",
+                    "@scheme": "http://arxiv.org/schemas/atom"
+                },
+                "published": "2026-12-31T18:47:30Z",
+                "arxiv:comment": "30 pages, 16 figures, 14 tables. Electronic tables included as ancillary files",
+                "arxiv:primary_category": {
+                    "@term": "astro-ph.EP"
+                },
+                "author": [
+                    {
+                        "name": "Bryce T. Bolin"
+                    },
+                    {
+                        "name": "Michael W. Coughlin"
+                    },
+                    {
+                        "name": "Antoine Le Calloch"
+                    },
+                    {
+                        "name": "Argyro Sasli"
+                    }
+                ]
+            },
+            {
+                "id": "http://arxiv.org/abs/2612.51133v1",
+                "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+                "updated": "2026-12-31T18:46:39Z",
+                "link": [
+                    {
+                        "@href": "https://arxiv.org/abs/2612.51133v1",
+                        "@rel": "alternate",
+                        "@type": "text/html"
+                    },
+                    {
+                        "@href": "https://arxiv.org/pdf/2612.51133v1",
+                        "@rel": "related",
+                        "@type": "application/pdf",
+                        "@title": "pdf"
+                    }
+                ],
+                "summary": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any global marker, including eccentric mounts on deforming six-degree-of-freedom (6-DOF) structural finite-element nodes, across product-of-exponentials pairs, principal-ball-rebased $\\mathrm{SO}(3)$ spherical joints, affine couplings, $t_0$ rank-revealing QR loop closures, and six-component subtree reaction recovery. A generation-stamped preorder window isolates perturbed evaluations while providing constant-time nominal marker lookup, and a moving-point spatial composite seven-tuple assembles the exact implicit backward differentiation formula tangent across rigid and eccentric 6-DOF finite-element roots in one $O((d_u+m_0)N_u+m_0^2)$ Newton-Euler sweep. On a spatial deployable truss with two pre-twisted Timoshenko ribs, the DAE contracts from $375$ to $119$ unknowns with root reaction norms recovered to $3.20\\times 10^{-5}$ normalized root-mean-square deviation. Preorder lookup accelerates loaded-chain residuals by $15.11\\times$, while shallow and deep spanning trees of a closed-loop ladder differ by $13.55\\times$ in runtime at identical $257$-equation dimension.",
                 "category": [
                     {
                         "@term": "cs.RO",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     },
                     {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CV",
+                        "@term": "cs.CE",
                         "@scheme": "http://arxiv.org/schemas/atom"
                     }
                 ],
-                "published": "2026-12-30T18:59:49Z",
-                "arxiv:comment": "Project Page: https://galaxygeneralrobotics.github.io/anthrovla/",
+                "published": "2026-12-31T18:46:39Z",
+                "arxiv:comment": "44 pages (28-page main paper with 5 figures and 6 tables, followed by 16-page Supplementary Information with 2 algorithms, 2 figures, and 14 tables); standalone Lean 4 formal verification package (P04LeanVerify on Mathlib v4.36.0) included as ancillary files in anc/",
                 "arxiv:primary_category": {
                     "@term": "cs.RO"
                 },
                 "author": [
                     {
-                        "name": "Xuchuan Chen"
+                        "name": "Zhiwen Xiao"
                     },
                     {
-                        "name": "Zekun Qi"
+                        "name": "Zhilu Qi"
                     },
                     {
-                        "name": "Yintianrun Zhang"
+                        "name": "Jiayi Zhou"
                     },
                     {
-                        "name": "Ruixi Yu"
-                    },
-                    {
-                        "name": "Dairu Liu"
-                    },
-                    {
-                        "name": "Luyang Niu"
-                    },
-                    {
-                        "name": "Yuxuan Wan"
-                    },
-                    {
-                        "name": "Weiheng Liu"
-                    },
-                    {
-                        "name": "Zekai Li"
-                    },
-                    {
-                        "name": "Chenghuai Lin"
-                    },
-                    {
-                        "name": "Yingsheng Zhang"
-                    },
-                    {
-                        "name": "Zhuo Cao"
-                    },
-                    {
-                        "name": "He Wang"
-                    },
-                    {
-                        "name": "Li Yi"
+                        "name": "Gexue Ren"
                     }
                 ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49156v1",
-                "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-                "updated": "2026-12-30T18:59:37Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49156v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49156v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activity with movement, an in-context estimator infers a functional descriptor independently for each unit or channel. A temporal decoder then performs population functional inversion, combining incoming neural activity with the calibration context to predict continuous movement in a single forward pass. Pretrained solely on macaque motor-execution recordings and simulated trajectories, PANEA transferred directly to unseen macaques, novel effectors and clinical human motor imagery. Across all nine offline velocity benchmarks, it ranked first with ten calibration trials and widened its lead under 75% channel loss. Crucially, calibration takes under 2s, orders of magnitude faster than fine-tuning competing neural decoders. PANEA also generalized to unobserved movement directions and reoriented the output coordinate frame using calibration labels alone. Without explicit supervision, the inferred descriptors combined with linear probing reproduced the directional tuning of actual neural responses across species, while population states aligned macaques and humans in a shared low-dimensional subspace. By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.",
-                "category": [
-                    {
-                        "@term": "q-bio.NC",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-30T18:59:37Z",
-                "arxiv:comment": "Project page: https://ezacngm.github.io/PANEA/",
-                "arxiv:primary_category": {
-                    "@term": "q-bio.NC"
-                },
-                "author": [
-                    {
-                        "name": "Mu Nan"
-                    },
-                    {
-                        "name": "Changmin Chen"
-                    },
-                    {
-                        "name": "Chenghan Xie"
-                    },
-                    {
-                        "name": "Yujie Sun"
-                    },
-                    {
-                        "name": "Yiheng Zhang"
-                    },
-                    {
-                        "name": "Chunfeng Song"
-                    },
-                    {
-                        "name": "Michael H\u00e4usser"
-                    },
-                    {
-                        "name": "Zhiguo Zhang"
-                    },
-                    {
-                        "name": "He Cui"
-                    },
-                    {
-                        "name": "Andrew F. Luo"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49152v1",
-                "title": "Threat Protection Configuration for AI-Assisted Programming",
-                "updated": "2026-12-30T18:58:26Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49152v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49152v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, we developed Threat Protection Configurations (TPCs), a framework in which stakeholders define threat models and connect them with interventions and responses. Our design process identified two classes of threats: knowledge threats, which concern what programmers should retain or understand, and implementation threats, which concern software properties that demand human judgment. We operationalized these findings in a toolkit for authoring and testing TPCs. In a first-use study, 12 participants built threat models from their goals, prior problems, workflow boundaries, and ways programmers might circumvent protections. The results suggest that stakeholders can use TPCs to express context-dependent protections, while also revealing deployment challenges around circumvention and privacy.",
-                "category": [
-                    {
-                        "@term": "cs.HC",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.AI",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.SE",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-30T18:58:26Z",
-                "arxiv:comment": "33 pages, 10 figures, 5 tables. Lightning video: https://youtu.be/uq2pTRV2Cck and demo video: https://youtu.be/b0VQKnXnalA",
-                "arxiv:primary_category": {
-                    "@term": "cs.HC"
-                },
-                "author": [
-                    {
-                        "name": "Chao Zhang"
-                    },
-                    {
-                        "name": "Abe Davis"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49151v1",
-                "title": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
-                "updated": "2026-12-30T18:58:25Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49151v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49151v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    },
-                    {
-                        "@rel": "related",
-                        "@href": "https://doi.org/10.1145/3856830.3875985",
-                        "@title": "doi"
-                    }
-                ],
-                "summary": "Artificial intelligence (AI) companions are increasingly entering children's lives, offering learning, emotional, health, and companionship support while raising concerns about influence, privacy, and over-reliance. We conducted a vignette-based survey with 488 parents in the U.S. to examine how parents evaluate AI companions across children's age groups, companion appearances, and memory retention conditions. Parents of younger children perceived both greater benefits and greater concerns. Human-like companions raised concerns about influence and relational boundaries, whereas puppy-like companions appeared safer but less appropriate for some support functions. We found no significant differences in parents' overall evaluations across memory conditions, although their responses revealed a tension between privacy and maintaining coherent and personalized interactions over time. Parents also expected clear relational roles, safeguards around generation and memory, and parental oversight features that respect children's privacy. Our findings highlight the importance of aligning functional and relational design to support appropriate child-AI relationships.",
-                "category": {
-                    "@term": "cs.HC",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-30T18:58:25Z",
-                "arxiv:comment": "Accepted for publication at the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27). 15 pages, 1 figure, 2 tables",
-                "arxiv:primary_category": {
-                    "@term": "cs.HC"
-                },
-                "author": [
-                    {
-                        "name": "Lanjing Liu"
-                    },
-                    {
-                        "name": "Yaman Yu"
-                    },
-                    {
-                        "name": "Haojian Jin"
-                    },
-                    {
-                        "name": "Yaxing Yao"
-                    }
-                ],
-                "arxiv:doi": "10.1145/3856830.3875985"
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49149v1",
-                "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-                "updated": "2026-12-30T18:58:13Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49149v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49149v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron scenes. Our best supervised weight-space reader encodes each feature plane with a separate ImageNet-initialized ResNet-50, concatenates the three embeddings with a class \"query\", and predicts the box with a single head. Across three seeds it reaches $0.301\\pm0.002$ mean 3D IoU on 2,514 test scenes, with 60.2% of predictions above 0.25 IoU and 14.4% above 0.50. We compare this direct readout with two ways of using the fitted field itself. Render-and-detect runs MediaPipe, the image-based 3D detector released with Objectron, on 2 to 32 rendered views. On the 1,288 test scenes in the four supported categories, our reader takes 11.5 ms per scene. At four views, render-and-detect achieves higher mean 3D IoU (0.351 versus 0.301) but takes 450 ms, 39 times as long as reading the planes. At 32 views it takes about 3 s. At every view budget we test, our reader places more boxes above 0.25 IoU than render-and-detect, though fewer above 0.50. Query-and-detect instead samples the field's density on a dense grid and trains a PointNet to localize the object from those points. Our reader beats PointNet on every accuracy metric at a similar speed. The field's MLP weights also support localization, although adding an MLP reader to a shared plane encoder yields little change in mean IoU. These results quantify the tradeoff between fast localization from stored feature planes and tighter boxes from rendered views.",
-                "category": [
-                    {
-                        "@term": "cs.CV",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-30T18:58:13Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.CV"
-                },
-                "author": [
-                    {
-                        "name": "Azeez Abdikarim"
-                    },
-                    {
-                        "name": "Simon Matern"
-                    },
-                    {
-                        "name": "Olaf Hellwich"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49148v1",
-                "title": "Steering and certified editing with nearest prototypes",
-                "updated": "2026-12-30T18:58:07Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49148v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49148v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the vector of the nearest one. Each point's radius is half its distance to the closest reference text whose predictions must not change, so no radius is trained or tuned. One run of the unedited model shows which prompts are reached by an edit. All others are certified: up to rounding, their predictions stay the same, so only the reached ones need a new test. After $2{,}000$ CounterFact edits, Llama-3-8B-Instruct prefers the new answer to the old one on $96\\%$ of rephrased questions, and its score on questions about related subjects falls by two percentage points. Only two of the published editors we compare match both scores, and they change the model's weights. The edits also work in three mixture-of-experts models. To steer a model that sorts texts into classes, we push its hidden states, so that chosen texts get a new label while the others keep theirs. Here the prototypes are the average hidden states of the classes, and a text's distances to them predict the strongest push that leaves its label unchanged. In two 7B models, with $95\\%$ of these labels kept on average, this prediction and the model's confidence together allow more of the harmless pushes than the confidence alone.",
-                "category": [
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.CL",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-30T18:58:07Z",
-                "arxiv:primary_category": {
-                    "@term": "cs.LG"
-                },
-                "author": {
-                    "name": "Akshay Balsubramani"
-                }
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49145v1",
-                "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-                "updated": "2026-12-30T18:57:17Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49145v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49145v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all places on the globe, and two convolutional blocks that refine the fine detail. It predicts 69 variables on a global 1.4\u00b0 grid with only 9.9 million parameters. In controlled experiments, training the loop with a fixed number of passes gives 3 to 5% lower errors than drawing the number at random. At equal size, the looped model is about 2% more accurate than one without shared weights. Letting the loop also work at full grid resolution lowers the error by a further 6% without additional parameters. One small noise layer, with 0.7% of the parameters, acts in every pass and turns the deterministic forecast into an ensemble. On WeatherBench 2 for 2020, the 50-member ensemble has a lower CRPS than the operational IFS-ENS for 96% of the evaluated variables and lead times from day 1 to 10, and its CRPS is about 5% lower on average. The deterministic forecast has a lower RMSE than IFS-HRES for all of these variables and lead times. For the Atlantic hurricanes of 2020, the ensemble's track errors are 16 to 32% smaller than those of IFS-ENS during the first three days. Loocas lies on the Pareto frontier of size, speed and skill: every model in our comparison that is more accurate is also larger and slower. It computes 50 ten-day forecasts in 23 seconds on one Nvidia A100 GPU, or in 12 seconds with our custom inference engine. Project page: https://zhanxianghua.github.io/loocas/",
-                "category": [
-                    {
-                        "@term": "physics.ao-ph",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "cs.LG",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-30T18:57:17Z",
-                "arxiv:comment": "Project repo: https://github.com/ZhanxiangHua/loocas; 34 pages, 18 figures",
-                "arxiv:primary_category": {
-                    "@term": "physics.ao-ph"
-                },
-                "author": [
-                    {
-                        "name": "Zhanxiang Hua"
-                    },
-                    {
-                        "name": "Chengqian Ma"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49142v1",
-                "title": "Predictions and Constraints for the First Roman Coronagraph Target Planets in Reflected-Light: Implications for Detections and Non-Detections",
-                "updated": "2026-12-30T18:57:13Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49142v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49142v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "The Nancy Grace Roman Space Telescope Coronagraph Instrument aims to image the first mature giant exoplanets in reflected light. First semester operations include observations of the planets $\u03b5$ Eri b, $\\upsilon$ And d, and 14 Her b, which have been confirmed with radial velocity but whose atmospheric compositions are unknown. We model their reflected-light spectra with the radiative transfer code PICASO for a range of intrinsic temperatures, sedimentation efficiencies, and masses. We compare the predicted Roman Coronagraph Band 1 (0.575 $\u03bc$m) planet--star flux contrasts with conservative and optimistic performance predictions of the instrument. We find water clouds substantially improve detectability, and models with water clouds are 2-4$\\times$ brighter than clear models. $\u03b5$ Eri b is the most favorable target: several cloudy scenarios exceed the predicted conservative contrast limit, and even a cloud-free scenario exceeds the predicted optimistic contrast limit. No modeled scenario for $\\upsilon$ And d or 14 Her b exceeds the conservative limit, and only a subset of cloudy scenarios exceed the optimistic limits. Regardless of planet brightness, detection is not guaranteed because the planets may fall outside the Coronagraph's field of view, and the true on-sky performance of the instrument is still unknown. At the optimistic contrast limit, a non-detection of $\u03b5$ Eri b would suggest a high intrinsic temperature, an absence of water clouds, or deep compact clouds, whereas for the other two planets it would disfavor some water cloud scenarios, with no constraint on their modeled atmospheres at the conservative limit.",
-                "category": [
-                    {
-                        "@term": "astro-ph.EP",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    },
-                    {
-                        "@term": "astro-ph.IM",
-                        "@scheme": "http://arxiv.org/schemas/atom"
-                    }
-                ],
-                "published": "2026-12-30T18:57:13Z",
-                "arxiv:comment": "15 pages, 3 figures, 4 tables, Submitted to ApJ",
-                "arxiv:primary_category": {
-                    "@term": "astro-ph.EP"
-                },
-                "author": [
-                    {
-                        "name": "Isabela G. Huckabee"
-                    },
-                    {
-                        "name": "Dmitry Savransky"
-                    },
-                    {
-                        "name": "Nikole K. Lewis"
-                    },
-                    {
-                        "name": "Sarah E. Moran"
-                    },
-                    {
-                        "name": "Mark S. Marley"
-                    },
-                    {
-                        "name": "Samantha N. Hasler"
-                    },
-                    {
-                        "name": "Aneesh Baburaj"
-                    },
-                    {
-                        "name": "Bruce Macintosh"
-                    },
-                    {
-                        "name": "Brianna Lacy"
-                    },
-                    {
-                        "name": "\u00d3scar Carri\u00f3n-Gonz\u00e1lez"
-                    },
-                    {
-                        "name": "Jorge Llop-Sayson"
-                    },
-                    {
-                        "name": "Vanessa P. Bailey"
-                    },
-                    {
-                        "name": "Ellis Bogat"
-                    },
-                    {
-                        "name": "Wolfgang Brandner"
-                    },
-                    {
-                        "name": "Julien H. Girard"
-                    },
-                    {
-                        "name": "Justin Hom"
-                    },
-                    {
-                        "name": "Clarissa Do \u00d3"
-                    },
-                    {
-                        "name": "Laurent Pueyo"
-                    },
-                    {
-                        "name": "Jason J. Wang"
-                    },
-                    {
-                        "name": "Schuyler Wolff"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49133v1",
-                "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
-                "updated": "2026-12-30T18:55:11Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49133v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49133v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through offline multi-agent collaboration. By tracing failures along graph dependencies and jointly revising skill interfaces, completion criteria, and recovery branches, agents iteratively refine the graph while keeping all underlying models frozen. At deployment, the graph remains fixed, yet its execution path adapts to real-time observations without online agent calls. Using only 5\\% of the R2R-CE training split, A2G achieves a success rate of \\textbf{82.1\\%} on monocular R2R-CE Val-Unseen, surpassing all prior methods with \\textbf{zero online planning-agent calls}. To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released.",
-                "category": {
-                    "@term": "cs.RO",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-30T18:55:11Z",
-                "arxiv:comment": "https://Liwei-Zhu.github.io/A2G/",
-                "arxiv:primary_category": {
-                    "@term": "cs.RO"
-                },
-                "author": [
-                    {
-                        "name": "Liwei Zhu"
-                    },
-                    {
-                        "name": "Sen Wang"
-                    },
-                    {
-                        "name": "Leyan Zhou"
-                    },
-                    {
-                        "name": "Yunfei Bao"
-                    },
-                    {
-                        "name": "Miao Kang"
-                    },
-                    {
-                        "name": "Jie Wang"
-                    },
-                    {
-                        "name": "Sanping Zhou"
-                    }
-                ]
-            },
-            {
-                "id": "http://arxiv.org/abs/2612.49132v1",
-                "title": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
-                "updated": "2026-12-30T18:54:52Z",
-                "link": [
-                    {
-                        "@href": "https://arxiv.org/abs/2612.49132v1",
-                        "@rel": "alternate",
-                        "@type": "text/html"
-                    },
-                    {
-                        "@href": "https://arxiv.org/pdf/2612.49132v1",
-                        "@rel": "related",
-                        "@type": "application/pdf",
-                        "@title": "pdf"
-                    }
-                ],
-                "summary": "Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A family of benchmarks now reports how often models earn that evidence. When they report cost, it is usually a total bill, not the price of an accepted function. We measure that price on a 30-task, difficulty-stratified pilot of the vericoding benchmark's three verifier ecosystems (Dafny, Verus, Lean 4), across seven hosted models and three prompting regimes, under list-price token metering with every interval task-clustered. Three findings order the spending. Showing the model the formal specification is the cheapest intervention in the study: prompting from the natural-language description alone almost never produced verifier-accepted Verus or Lean code, and every apparent Lean success under that regime had silently dropped the required theorem, a failure a spec-integrity audit catches and acceptance rates alone do not. Verifier-feedback repair prices as a ladder with a cheap top rung: the first repair round buys more acceptance per dollar than all deeper rounds together. And the posted price list is an unreliable guide to delivered cost: on the six Lean tasks both models completed, the model listed at 1.7x its sibling's per-token rate delivered each accepted function 2.8x cheaper, a gap carried by acceptance, all six accepted against two. Separately, hidden reasoning tokens dominate billed output where providers expose them, so the meter, not the menu, sets the bill. We propose cost per verifier-accepted function, reasoning tokens included, as the quantity benchmarks should report beside acceptance: it prices a repair round against the acceptance it buys, and it ranks models in the order their delivered dollars fall rather than the order the price list assigns.",
-                "category": {
-                    "@term": "cs.SE",
-                    "@scheme": "http://arxiv.org/schemas/atom"
-                },
-                "published": "2026-12-30T18:54:52Z",
-                "arxiv:comment": "12 pages, 3 figures, 3 tables. Accepted as a poster (non-archival) at the NeurIPS 2026 Workshop on AI for Verifiable Coding (VeriCodeGen); this version revises the related work and updates references. Data and code: https://doi.org/10.5281/zenodo.23827927",
-                "arxiv:primary_category": {
-                    "@term": "cs.SE"
-                },
-                "author": {
-                    "name": "Aditi Patodiya"
-                }
             }
         ]
     }
